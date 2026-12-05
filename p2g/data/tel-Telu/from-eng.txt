@@ -1,0 +1,6 @@
+% English into Telugu: ɑ and æ are ఆ (కాఫీ, డాక్టర్, టాక్సీ); schwa stays the
+% inherent ə
+ɑ -> a / _
+ɒ -> a / _
+æ -> a / _
+ɔ -> a / _

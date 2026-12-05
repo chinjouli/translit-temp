@@ -1,0 +1,5 @@
+% English into Hindi, after default/eng-to-indic.txt: ɑ आ (काफी, डाक्टर, कालेज), æ ऐ (बैंक)
+ɑ -> aː / _
+ɒ -> aː / _
+æ -> æː / _
+ɔ -> aː / _

@@ -16,7 +16,7 @@ import unicodedata
 from functools import lru_cache
 
 from engine import DATA, FALLBACK, Target, closest
-from phones import MODIFIERS, is_vowel
+from phones import LENGTH, MODIFIERS, TIE, is_vowel
 
 FRONT = set("ieɪɛ")
 NASAL_MARK, NASALS = "\u0303", set("mnŋɲɱɳ")
@@ -33,12 +33,14 @@ class Roman:
         with open(DATA / code / "roman.csv", encoding="utf-8") as f:
             self.table = {_nfd(r["Phon"]): r["Letters"] for r in csv.DictReader(f)}
         self.target, self.code = Target(code), "eng-Latn"  # code: G2P reader
+        self.keep_length = any("ː" in p for p in self.table)  # Indic: aː = aa
         listed = [p for p in self.table if len(p) == 1]
         self.vowels = tuple(p for p in listed if is_vowel(p))
         self.consonants = tuple(p for p in listed if not is_vowel(p))
 
     def phones(self, ipa):
-        return self.target.prepare(ipa, secondary={"ʲ": "ʲ", "ʷ": "ʷ"})
+        return self.target.prepare(ipa, keep_length=self.keep_length,
+                                   secondary={"ʲ": "ʲ", "ʷ": "ʷ"})
 
     @lru_cache(maxsize=None)
     def letters(self, p):
@@ -50,8 +52,8 @@ class Roman:
             return vowel if vowel.endswith("r") else vowel + "r"
         if BREATHY in p:  # Hindi breathy-voiced stops: ध = dh, घ = gh, भ = bh
             return self.letters(p.replace(BREATHY, "")) + "h"
-        base = "".join(c for c in p if not unicodedata.combining(c)
-                       and c not in MODIFIERS) or p
+        base = "".join(c for c in p if (not unicodedata.combining(c) or c in TIE)
+                       and c not in MODIFIERS and c not in LENGTH) or p  # t͡ɕʰ = t͡ɕ
         if base in self.table:
             return self.table[base]
         if base.isascii():

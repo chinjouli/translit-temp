@@ -16,6 +16,10 @@ from pathlib import Path
 
 WIKIPRON = Path(__file__).parents[1] / "wikipron/data/scrape/tsv"
 K = 0.1  # add-k smoothing
+WIKIPRON_ALIAS = {"hrv-Latn": "hbs_latn", "srp-Latn": "hbs_latn",  # same language
+                  "srp-Cyrl": "hbs_cyrl", "pbu-Arab": "pus_arab",  # and script
+                  "npi-Deva": "nep_deva"}  # (scripts/wikipron_check.py)
+NOT_WIKIPRON = {"cmn-Latn", "yue-Latn"}  # their Latin files are initialisms, loans
 MIN_WORDS = 1000  # smaller WikiPron files are used only if nothing else exists
 MIN_SHARE = 1.5e-4  # rarer letters are loanword-only (French ö, Turkish w)
 MAP_SHARE = 5e-5  # floor for letters epitran's map also has (Italian ì ù)
@@ -60,8 +64,11 @@ def is_word(text):
 def word_list(code):
     """WikiPron TSV for an epitran code (broad over narrow, filtered first; a file
     under MIN_WORDS lines, like Catalan's 175-word broad one, goes last), or None."""
+    if code in NOT_WIKIPRON:
+        return None
     iso, script = code.split("-")[:2]
-    files = sorted(WIKIPRON.glob(f"{iso}_{script.lower()}_*.tsv"),
+    prefix = WIKIPRON_ALIAS.get(code, f"{iso}_{script.lower()}")
+    files = sorted(WIKIPRON.glob(f"{prefix}_*.tsv"),
                    key=lambda f: (_lines(f) < MIN_WORDS, "narrow" in f.name,
                                   "filtered" not in f.name, f.name))
     return files[0] if files else None

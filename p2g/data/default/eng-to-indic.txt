@@ -1,0 +1,27 @@
+% English source into an Indic script, after default/eng-source.txt and before
+% data/<target>/from-eng.txt: the loanword conventions of Hindi, Bengali, Tamil, ... (कंप्यूटर, কম্পিউটার, கம்ப்யூட்டர்)
+% English aspiration is not phonemic: plain stops (computer क, not ख)
+ʰ -> 0 / _
+% English tense i u are long (school स्कूल, video वीडियो)
+i -> iː / _ (?!ː)
+u -> uː / _ (?!ː)
+% i before another vowel is short i + y (radio रेडियो, video वीडियो)
+iː -> ij / _ (?=[aeouɔəɑæɛɪʊ])
+% diphthongs ou ei are long o e (video वीडियो, train ट्रेन)
+oʊ -> oː / _
+eɪ -> eː / _
+% English alveolar t d are written retroflex (doctor डॉक्टर, internet इंटरनेट)
+t -> ʈ / _ (?!͡)
+d -> ɖ / _ (?!͡)
+% r-coloured vowels are ər (-टर, -টার); th is थ द; w is v (व, வ, ভ)
+ɜ˞ -> əɹ / _
+ə˞ -> əɹ / _
+ɚ -> əɹ / _
+ɝ -> əɹ / _
+θ -> tʰ / _
+ð -> d / _
+w -> v / _
+% English r is a tap (Tamil ர, not the trill ற)
+ɹ -> ɾ / _
+% final schwa is aa: camera कैमरा, pizza پیتزا
+ə -> aː / _ #

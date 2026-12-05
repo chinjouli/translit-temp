@@ -1,0 +1,9 @@
+% English source into any other script (translit.converter with src = English), first:
+% undo two features of our English data that are not English sounds to a listener
+% English vowels nasalized before a nasal are oral (bank æ̃ŋk, banana)
+̃ -> 0 / _
+% the data cleaning devoices word-initial b d g: an unaspirated initial stop is one
+% (doctor tɑktɜ˞ = доктор, डॉक्टर; bus = バス, बस)
+p -> b / # _ (?![ʰsʃ͡])
+t -> d / # _ (?![ʰsʃ͡])
+k -> ɡ / # _ (?![ʰsʃ͡])

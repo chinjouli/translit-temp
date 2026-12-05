@@ -19,14 +19,23 @@ Usage: python translit.py TARGET IPA [IPA ...]   (one word per argument)
 """
 
 import argparse
+import csv
+import unicodedata
 from functools import lru_cache
 
 import alphabet
 import roman
 import source
 import syllabary
-from engine import DATA
+from engine import DATA, _rules
 
+SOURCE_ROMAN = {**{s: "eng-Indic" for s in alphabet.BRAHMIC},
+                "Hira": "eng-Jpan", "Kana": "eng-Jpan",  # source script -> eng table
+                "Hang": "eng-Hang", "Arab": "eng-Arab"}
+ENG_SOURCE = _rules(DATA / "default/eng-source.txt")  # English into any script
+ENG_TO_INDIC = _rules(DATA / "default/eng-to-indic.txt")  # English loans in Indic
+CONJUNCT = 0.05  # per silent inherent vowel, English loans only (कम्प over कमप)
+HIATUS = 0.1  # per independent vowel after a consonant, English loans only (ডঅ)
 ALIASES = {"kor": "kor-Hang", "pinyin": "cmn-Latn2", "bopomofo": "cmn-Bopo2",
            "eng": "eng-Roman", "jpn": "jpn-Kana"}
 
@@ -46,9 +55,60 @@ def reader(name):
 
 
 @lru_cache(maxsize=None)
-def converter(target):
-    """Callable IPA -> spelling for `target` (code or alias)."""
+def romanizer(src):
+    """IPA from `src` -> its standard romanization, for English output:
+    Indic, Japanese (Hepburn), Korean (Revised) and Arabic-script (ALA-LC style)
+    tables on the IPA; Mandarin pinyin without tones, joined; a Latin-script
+    language's own spelling; Serbian Latin; Cyrillic and Georgian spelled natively,
+    then data/romanize/<code>.csv (BGN/PCGN Russian, national Ukrainian, Georgian).
+    English and the rest: the phonetic table (eng-Roman)."""
+    code = resolve(src)
+    lang, script = code.split("-")[0], code.split("-")[-1]
+    if script in SOURCE_ROMAN:
+        return roman.converter(SOURCE_ROMAN[script])
+    if lang == "cmn":
+        pinyin = converter("pinyin")
+        return lambda ipa: pinyin(ipa).replace(" ", "")
+    if code == "srp-Cyrl":
+        return converter("srp-Latn")
+    table = DATA / "romanize" / f"{code}.csv"
+    if table.exists():
+        with open(table, encoding="utf-8") as f:
+            latin = {r["Letter"]: r["Latin"] for r in csv.DictReader(f)}
+        native = converter(code)
+        return lambda ipa: "".join(latin.get(c, c) for c in native(ipa).lower())
+    built = (DATA / code / "ngrams.tsv").exists()
+    if script == "Latn" and code != "eng-Latn" and built:
+        return converter(code)  # the language's own spelling
+    return roman.converter("eng-Roman")
+
+
+@lru_cache(maxsize=None)
+def converter(target, src=None):
+    """Callable IPA -> spelling for `target` (code or alias). With a `src`, English
+    is that language's standard romanization (romanizer); an English source gets
+    data/default/eng-source.txt (initial b d g, no nasalization), the Indic loanword
+    conventions (eng-to-indic.txt) and the target's data/<code>/from-eng.txt."""
     code = resolve(target)
+    if code == "eng-Roman" and src:
+        return romanizer(src)
+    if src and reader(src) == "eng-Latn" and not code.startswith("eng-"):
+        indic = code.split("-")[-1] in alphabet.BRAHMIC
+        conv = alphabet.Alphabet(code) if indic else converter(code)
+        if indic:  # its own instance: conjuncts, vowel signs
+            conv.implicit = CONJUNCT if code.endswith("-Deva") else 0.0
+            conv.hiatus = HIATUS
+        hindustani = indic or code == "urd-Arab"  # Urdu loans follow Hindi: ڈاکٹر
+        rules = [ENG_SOURCE, ENG_TO_INDIC if hindustani else None,
+                 _rules(DATA / code / "from-eng.txt")]
+        rules = [r for r in rules if r]
+
+        def english(ipa):
+            ipa = unicodedata.normalize("NFD", ipa)
+            for r in rules:
+                ipa = r.apply(ipa)
+            return conv(ipa)
+        return english
     if code == "kor-Hang":
         from korean import to_hangul
         return to_hangul
@@ -68,7 +128,7 @@ if __name__ == "__main__":
     ap.add_argument("--no-stress", action="store_true", help="English --orth only: "
                     "aspirate word-initial stops only, as the training data does")
     args = ap.parse_args()
-    conv = converter(args.target)
+    conv = converter(args.target, args.orth)
     for word in args.words:
         ipa = (source.to_ipa(reader(args.orth), word, not args.no_stress)
                if args.orth else word)

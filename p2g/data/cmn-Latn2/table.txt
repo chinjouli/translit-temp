@@ -3,3 +3,5 @@
 z̩ -> ɨ / _
 ʐ̩ -> ʐɨ / _
 ɻ̩ -> ə˞ / _
+% bo po mo fo have no w glide (ㄅㄛ = pɔ in the Bopomofo map; epitran: bo = pu̯ɔ)
+u̯ -> 0 / (?<=[pbmf])ʰ? _ (?=ɔ)

@@ -1,0 +1,8 @@
+% English into Bengali: ɑ and schwa are the inherent vowel ɔ (কফি, কম্পিউটার), but a
+% before r (ডাক্তার, ইন্টারনেট); æ is the ya-phala ্যা (ব্যাংক, ট্যাক্সি), which epitran
+% reads as d͡za
+ɑ -> ɔ / _
+ɒ -> ɔ / _
+ə -> a / _ (?=ɾ)
+ə -> ɔ / _
+æ -> d͡za / _

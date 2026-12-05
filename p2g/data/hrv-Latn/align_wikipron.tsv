@@ -1,0 +1,383 @@
+phones	letters	context	count
+a	a	C_C	19674
+i	i	C_C	14796
+e	e	C_C	11290
+o	o	C_C	10713
+t	t	V_V	7208
+i	i	C_#	6793
+a	a	C_#	5317
+r	r	C_V	4920
+u	u	C_C	4303
+s	s	V_C	3652
+v	v	V_V	3433
+n	n	V_V	3148
+r	r	V_V	3073
+n	n	C_V	2955
+l	l	V_V	2857
+t	t	C_V	2822
+n	n	V_#	2518
+k	k	C_V	2420
+j	j	V_V	2261
+l	l	C_V	2157
+n	n	V_C	1982
+o	o	C_#	1875
+d	d	V_V	1861
+m	m	V_V	1730
+t͡s	c	V_V	1662
+r	r	V_C	1644
+p	p	#_V	1643
+n	n	#_V	1623
+p	p	#_C	1525
+z	z	V_V	1464
+k	k	V_V	1364
+j	j	C_V	1317
+o	o	#_C	1310
+s	s	#_C	1297
+v	v	C_V	1278
+s	s	C_C	1264
+p	p	V_V	1259
+k	k	#_V	1254
+t͡ʃ	č	V_V	1162
+b	b	#_V	1155
+t	t	C_#	1136
+d	d	V_C	1128
+b	b	V_V	1109
+s	s	#_V	1092
+z	z	V_C	1086
+r	r	#_V	1080
+k	k	V_#	1058
+i	i	#_C	1051
+s	s	V_V	1032
+k	k	V_C	1019
+r	r	V_#	996
+t	t	V_C	992
+k	g	V_V	992
+a	a	#_C	966
+m	m	#_V	929
+e	e	C_#	901
+v	v	V_C	851
+ʃ	š	V_C	843
+d	d	#_V	838
+t	t	C_C	821
+k	k	#_C	817
+u	u	#_C	811
+ʎ	lj	C_V	766
+p	p	V_C	763
+r	r	C_C	735
+z	z	#_V	691
+p	p	C_V	685
+m	m	V_C	682
+t	t	#_V	650
+t͡ʃ	č	V_C	649
+v	v	V_#	643
+m	m	C_V	599
+ɲ	nj	V_V	598
+ʃ	š	V_V	593
+l	l	#_V	593
+d	d	C_V	564
+l	l	V_C	558
+k	g	V_C	552
+t͡s	c	V_#	552
+t	t	V_#	548
+o	o	V_C	546
+j	j	V_C	538
+v	v	#_V	522
+ʎ	lj	V_V	517
+b	b	V_C	514
+ʒ	ž	V_V	508
+m	m	V_#	500
+b	b	C_V	475
+t͡ɕ	ć	V_V	459
+ʃ	š	#_C	447
+j	j	#_V	445
+e	e	C_V	434
+t͡ɕ	ć	V_#	404
+t	t	#_C	382
+u	u	V_C	377
+k	g	#_V	339
+t͡s	c	C_V	339
+x	h	#_V	318
+k	g	#_C	315
+f	f	V_V	302
+ɲ	nj	C_V	296
+ʃ	š	#_V	292
+i	i	C_V	285
+f	f	#_V	279
+s	s	C_V	279
+t͡ʃ	č	#_V	278
+e	e	#_C	278
+x	h	V_V	275
+b	b	#_C	272
+a	a	C_V	268
+k	g	C_V	260
+d	d	V_#	257
+p	p	C_C	255
+z	z	#_C	254
+d͡ʑ	đ	V_V	253
+k	k	C_C	236
+v	v	#_C	235
+t͡ʃ	č	C_V	234
+d	d	#_C	225
+o	o	C_V	214
+s	s	V_#	213
+ʒ	ž	V_C	209
+t͡ʃ	č	V_#	201
+z	z	C_V	192
+l	l	V_#	192
+v	v	C_C	185
+j	j	V_#	183
+a	a	V_C	177
+i	i	V_C	177
+t͡s	c	#_V	177
+ʒ	ž	#_V	169
+k	g	C_C	151
+k	g	V_#	151
+d	d	C_C	151
+x	h	V_C	143
+f	f	C_V	128
+m	m	#_C	126
+ʎ	lj	V_#	125
+x	h	C_V	121
+ʃ	š	V_#	114
+ʎ	lj	V_C	105
+f	f	V_C	104
+ʃ	š	C_V	102
+u	u	C_V	99
+z	z	V_#	96
+p	p	V_#	93
+f	f	#_C	91
+a	a	#_V	91
+ʎ	lj	#_V	87
+x	h	#_C	87
+t͡ɕ	ć	#_V	86
+ʃ	š	C_C	85
+o	o	V_#	83
+t͡s	c	#_C	83
+m	m	C_C	81
+t͡ɕ	ć	C_V	79
+x	h	V_#	75
+b	b	C_C	65
+r	ri	C_C	64
+e	e	V_C	59
+b	b	V_#	59
+d͡ʒ	dž	V_V	52
+t͡s	c	V_C	52
+ɲ	nj	#_V	51
+u	u	C_#	51
+t͡ɕ	ć	V_C	48
+f	f	V_#	48
+d͡ʑ	đ	C_V	45
+ɲ	nj	V_#	45
+ʒ	ž	#_C	44
+ʒ	ž	C_V	43
+d͡ʑ	đ	#_V	41
+d͡ʒ	dž	C_V	40
+s	s	C_#	37
+ʒ	ž	V_#	37
+d	d	C_#	36
+d͡ʒ	dž	#_V	35
+k	g	C_#	31
+l	l	C_#	30
+ɲ	nj	V_C	27
+x	h	C_C	25
+z	z	C_C	23
+k	k	C_#	21
+l	li	C_C	20
+u	u	#_V	18
+f	f	C_C	18
+t͡s	c	C_#	18
+t͡s	c	C_C	18
+r	r	#_C	17
+t͡ʃ	č	#_C	17
+n	n	C_#	15
+t͡ʃ	č	C_C	12
+e	e	#_V	11
+d͡ʒ	dž	V_C	10
+d	di	V_C	10
+v	vi	V_C	10
+v	vi	C_C	10
+l	li	#_C	9
+s	si	#_C	9
+x	h	C_#	9
+t͡s	ci	#_C	9
+d͡ʑ	đ	V_#	9
+f	f	C_#	8
+m	m	C_#	8
+b	bi	#_C	8
+ʃ	ś	#_V	8
+t ʃ	č	#_V	7
+n	n	C_C	7
+r	ri	#_C	6
+t͡ʃ	č	C_#	6
+t s	c	V_V	6
+m	mi	C_C	6
+o	o	V_V	6
+m	mi	V_C	6
+ʒ	ž	C_C	6
+t ʃ	ć	V_#	5
+n	ni	C_C	5
+r	ri	V_C	5
+ʃ	ś	V_V	5
+ʃ	š	C_#	5
+p	p	C_#	5
+n a	ć	V_#	5
+t	ti	#_C	5
+v	vi	#_C	5
+i	i	#_V	4
+t ʃ	ć	V_V	4
+t ʃ	č	V_V	4
+a	a	V_#	4
+t	ti	C_C	4
+t	d	V_C	3
+ʒ	ž	C_#	3
+z	zi	#_C	3
+l	li	V_C	3
+p	pi	#_C	3
+t͡ɕ	č	#_V	3
+d	di	#_C	3
+ʃ	ś	C_V	3
+a	a	V_V	3
+o	o	#_V	3
+z	z	C_#	3
+b	b	C_#	3
+s	si	V_C	3
+d͡ʒ	dž	V_#	3
+m	mi	#_C	3
+e	ed	C_V	2
+e	e	V_V	2
+r v	vr	C_C	2
+d ʒ	đ	#_V	2
+t ʃ	č	V_C	2
+e	je	V_C	2
+n a	ić	V_#	2
+t͡s	ci	V_C	2
+l	l	C_C	2
+i	ji	V_C	2
+t s	c	#_V	2
+t͡s	ci	C_C	2
+ʎ	lij	#_V	2
+p	pi	C_C	2
+t ʃ	ć	#_V	2
+d	di	C_C	2
+u	u	V_V	2
+t͡ʃ	ć	V_#	2
+d͡ʒ	dj	V_V	2
+u	u	V_#	1
+e	e	V_#	1
+t	t	#_#	1
+ʒ	ź	#_V	1
+z	z	#_#	1
+u z	u	C_V	1
+a n	z	C_#	1
+i s	a	C_C	1
+t	š	C_#	1
+e	e	#_#	1
+i	i	#_#	1
+e	je	C_C	1
+s ʎ	sl	V_V	1
+a	ȁ	#_#	1
+v	vi	V_#	1
+p	fra	#_C	1
+r i	jt	C_C	1
+b i	ov	V_C	1
+i	i	V_V	1
+n e	s	#_C	1
+s u	u	V_C	1
+v	vo	V_#	1
+n	ni	#_C	1
+ʒ	ź	#_#	1
+x	h	#_#	1
+r	ȓ	#_#	1
+z m	sm	C_V	1
+ʒ	z	#_V	1
+v o	na	V_C	1
+j i	id	V_C	1
+n	a	V_#	1
+t͡ɕ	ć	#_#	1
+d͡ʑ	đ	V_C	1
+e	ȇ	#_#	1
+k i	ga	V_C	1
+b	jov	V_V	1
+t͡ɕ	č	V_V	1
+i	ik	C_V	1
+m p	np	V_V	1
+a n	ni	C_#	1
+b	bi	V_C	1
+n u	ni	C_C	1
+i	vi	V_C	1
+l	ll	V_V	1
+ʎ	lj	#_#	1
+m	m	#_#	1
+d͡ʑ	đ	C_#	1
+i	ȉ	#_#	1
+r	r	C_#	1
+u	ȗ	#_#	1
+o	os	#_C	1
+t s	c	#_C	1
+p r	ja	#_V	1
+i b	nj	C_V	1
+d	d	#_#	1
+t͡ʃ	č	#_#	1
+p r	s	#_V	1
+i b	ar	C_V	1
+k a	k	V_#	1
+e	ek	C_V	1
+ɲ	nj	#_#	1
+i t͡ʃ	č	C_V	1
+a m	im	C_#	1
+p r	ta	#_V	1
+i	n	C_C	1
+b	kov	V_V	1
+t	ti	V_C	1
+l	l	#_#	1
+p	p	#_#	1
+n i	an	C_#	1
+ɲ	nij	#_V	1
+r	r	#_#	1
+o	oo	C_C	1
+t ʃ	č	V_#	1
+t s	c	V_#	1
+k	k	#_#	1
+k	g	#_#	1
+ʒ	ž	#_#	1
+n	n	#_#	1
+i	ȋ	#_#	1
+u	ȕ	#_#	1
+j	j	#_#	1
+p	mit	#_C	1
+i b	ov	C_V	1
+o	ȍ	#_#	1
+u x	uv	C_V	1
+b o	ba	V_C	1
+u	u	#_#	1
+e	ȅ	#_#	1
+ʃ	ś	#_#	1
+s	s	#_#	1
+d ʒ	đ	C_V	1
+r	ȑ	#_#	1
+t͡ʃ	ć	#_V	1
+ʃ	š	#_#	1
+p r	ra	#_V	1
+i b	ki	C_V	1
+i	t	C_C	1
+s n	šn	V_V	1
+o	o	#_#	1
+t s	cz	V_V	1
+f	f	#_#	1
+o	ȏ	#_#	1
+t͡ʃ e	ce	V_#	1
+i k	jg	V_V	1
+m o	do	#_C	1
+r	d	V_V	1
+u t͡ʃ	uš	C_V	1
+a	ȃ	#_#	1
+v	v	#_#	1
+j	r	V_V	1
+r e	je	V_C	1
+t͡s	c	#_#	1
+m a	m	#_C	1
+j k	ic	V_C	1
+e	elj	C_C	1
+ʎ	ica	V_#	1
+b	b	#_#	1
+d͡ʑ	đ	#_#	1

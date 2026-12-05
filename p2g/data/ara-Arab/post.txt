@@ -1,0 +1,3 @@
+% foreign words end in alif, not alif maqsura: كاميرا, ساكورا
+ى -> ا / _ #
+ة -> ا / _ #

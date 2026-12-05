@@ -1,0 +1,12 @@
+% English into Urdu, after default/eng-source.txt and eng-to-indic.txt (Urdu loans
+% follow Hindi: ڈاکٹر, ٹیکسی): æ is ے/ی (بینک), ɑ ɔ are ا (ڈاکٹر, آفس)
+æ -> eː / _
+ɑ -> aː / _
+ɔ -> aː / _
+% lax vowels are not written inside a word (کالج, فلم, انترنت); r-coloured vowels are r
+ə -> aː / _ #
+ə -> 0 / . _
+ɪ -> 0 / . _
+ʊ -> 0 / . _
+ʌ -> 0 / . _
+ə -> 0 / . _ (?=ɾ)

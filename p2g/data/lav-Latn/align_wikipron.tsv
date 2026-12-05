@@ -1,64 +1,64 @@
 phones	letters	context	count
-s	s	C_#	316
-i	i	C_C	282
-a	a	C_C	265
-a	a	C_#	164
-s	s	V_#	161
+s	s	C_#	319
+i	i	C_C	283
+a	a	C_C	266
+a	a	C_#	166
+s	s	V_#	163
+u	u	C_C	138
 r	r	V_C	138
-u	u	C_C	137
 ɛ	e	C_C	122
-a	ā	C_C	117
-t	t	V_#	99
+a	ā	C_C	118
+t	t	V_#	101
+t	t	C_V	99
 k	k	V_C	98
-t	t	C_V	97
 s	s	V_C	97
+a	a	#_C	96
 i	ī	C_C	94
-a	a	#_C	94
+r	r	C_V	92
 ɛ	e	C_#	92
-r	r	C_V	91
 ɛ	e	V_C	86
 i	i	C_V	85
-l	l	C_V	75
-a	a	C_V	75
+l	l	C_V	76
+a	a	C_V	76
 n̪	n	V_V	74
+l	l	V_C	74
 r	r	V_V	73
-l	l	V_C	73
-s	s	#_C	72
+s	s	#_C	73
+ɛ	ē	C_C	67
 m	m	#_V	66
-ɛ	ē	C_C	65
 n̪	n	V_C	64
+l	l	V_V	60
 t	t	C_#	60
-l	l	V_V	59
 t	t	C_C	59
 v	v	#_V	57
 p	p	#_V	57
 t	t	V_V	54
 s	s	C_C	49
+t	t	V_C	49
 u a	o	C_C	47
-t	t	V_C	47
 m	m	V_C	47
 k	k	#_V	47
+d	d	V_V	46
+i	i	V_C	46
 s	s	#_V	46
+u	ū	C_C	46
 u	u	V_C	45
-d	d	V_V	45
-i	i	V_C	45
-u	ū	C_C	45
-b	b	#_V	43
+b	b	#_V	44
 p	p	V_C	43
 l	l	#_V	41
-æ	e	C_C	39
+æ	e	C_C	40
 k	k	V_V	39
 ɔ	o	C_C	38
+d	d	#_V	38
 n̪	n	C_V	38
-d	d	#_V	37
 k	g	V_C	36
 t	t	#_V	36
 m	m	C_V	34
-r	r	#_V	32
+r	r	#_V	33
 p	p	C_V	32
 t s	c	V_V	32
+k	k	#_C	31
 v	v	C_V	31
-k	k	#_C	30
 s	s	V_V	30
 k	k	C_V	30
 v	v	V_V	29
@@ -66,11 +66,11 @@ m	m	V_V	28
 k	k	C_C	27
 z	z	C_V	27
 r	r	C_C	26
+z	z	#_V	25
+n̪	n	C_C	25
 t s	c	#_V	25
-z	z	#_V	24
 b	b	V_V	24
 ǣ	ē	C_C	24
-n̪	n	C_C	24
 p	p	V_V	23
 p	p	#_C	22
 k	g	C_C	21
@@ -82,42 +82,42 @@ d	d	#_C	20
 n̪	n	#_V	20
 j	j	#_V	20
 k	g	#_V	19
+j	i	V_C	19
 s	s	C_V	19
+u ɔ	o	C_C	19
 k	g	V_V	19
 iː	ī	C_C	18
 i	i	C_#	18
-u ɔ	o	C_C	18
 u	v	V_C	17
-j	i	V_C	17
 d	d	C_V	17
-ʃ	š	C_#	15
+ʃ	š	C_#	16
 a	ē	C_C	14
 k	g	#_C	14
 l	l	C_C	13
 ɛ	e	C_V	13
 j	j	V_C	13
+b	b	#_C	12
 c	ķ	#_V	12
 a	a	#_V	12
 i	i	#_C	12
-b	b	#_C	11
+k	g	C_V	12
 c	ķ	C_V	11
 b	b	C_V	11
-k	g	C_V	11
+t s	c	C_V	11
 a	ā	#_C	11
 ɲ	ņ	V_V	11
 z	z	V_C	11
+ɛ	e	#_C	11
 b	b	V_C	10
-t s	c	C_V	10
 c	ķ	V_V	10
-ɛ	e	#_C	10
+l	ļ	V_C	9
 ʃ	š	#_C	9
+s	ss	V_#	9
 l	ļ	C_V	8
-l	ļ	V_C	8
 ɛː	ē	C_#	8
 ɛ	ē	#_C	8
 t͡s	ts	C_#	8
 t	d	V_C	8
-s	ss	V_#	8
 ʃ	š	V_V	8
 ʃ	š	#_V	7
 t͡s	c	V_V	7
@@ -126,6 +126,7 @@ i	i	#_V	7
 ʒ	ž	#_V	7
 d	d	C_C	7
 ɲ	n	V_C	6
+z	z	C_C	6
 t ʃ	č	#_V	6
 r	r	V_#	6
 s	z	V_C	6
@@ -136,7 +137,6 @@ v	v	#_C	5
 i	ī	C_V	5
 s	ss	C_#	5
 a	ā	C_#	5
-z	z	C_C	5
 ʒ	ž	V_V	5
 ʃ	šs	V_#	5
 ɛː	ē	C_C	5
@@ -161,9 +161,11 @@ u	ū	#_C	3
 t͡s	ds	V_#	3
 l	ļ	#_V	3
 m	m	C_C	3
+t	d	C_C	3
 n̪	n	V_#	3
 ɲ ɟ	ņģ	V_V	3
 l	ļ	V_#	2
+m ǣ	me	#_C	2
 m	m	#_C	2
 t͡s	c	C_V	2
 l	l	C_#	2
@@ -180,7 +182,6 @@ f	f	C_V	2
 v ǣ	ve	#_C	2
 ʃ	žs	V_#	2
 a p	āb	C_C	2
-t	d	C_C	2
 a	a	V_C	2
 u	u	C_#	2
 j	j	#_C	2
@@ -194,7 +195,6 @@ z	z	V_#	2
 k	k	#_#	1
 r p	rb	V_C	1
 ɟ	ģ	#_#	1
-m ǣ	me	#_C	1
 z a	ze	C_C	1
 aː	a	#_C	1
 ɲ	ņ	#_#	1
@@ -299,3 +299,6 @@ iː	ī	#_#	1
 a	e	C_C	1
 ǣ	ē	#_C	1
 j s	iz	V_#	1
+ʃ	š	V_#	1
+r	r	#_#	1
+j uː	jū	#_C	1

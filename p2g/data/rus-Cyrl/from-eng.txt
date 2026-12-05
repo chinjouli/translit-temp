@@ -1,0 +1,16 @@
+% English into Russian, after default/eng-source.txt: ɑ ɔ are о (доктор, кофе), æ is а
+% (банан, такси), schwa а, r-coloured vowels ер (интернет, компьютер)
+ɑ -> o / _
+ɒ -> o / _
+ɔ -> o / _
+æ -> a / _
+ɜ˞ -> er / _
+ə˞ -> er / _
+ɚ -> er / _
+ɝ -> er / _
+ə -> a / _
+% no aspiration (it hides consonant + j: computer пью); ou is о (отель); ŋk ŋg are нк нг
+ʰ -> 0 / _
+oʊ -> o / _
+ŋ -> n / _ (?=[kɡ])
+eɪ -> ej / _

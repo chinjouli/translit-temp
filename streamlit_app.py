@@ -25,7 +25,8 @@ from translit import ALIASES, converter, reader  # noqa: E402
 IPA = "IPA (type IPA directly)"
 HIDDEN = {"cmn-Bopo", "cmn-Latn"}  # superseded by the "2" maps
 BUILT = ("align_wikipron.tsv", "roman.csv", "syllables.txt")  # as translit.converter
-SKIP = HIDDEN | set(ALIASES.values())
+TABLES = {"eng-Arab", "eng-Hang", "eng-Indic", "eng-Jpan"}  # romanizer's, not targets
+SKIP = HIDDEN | TABLES | set(ALIASES.values())
 TARGETS = list(ALIASES) + sorted(d.name for d in DATA.iterdir() if d.name not in SKIP
                                  and any((d / f).exists() for f in BUILT))
 COLS = ["source", "target", "word", "IPA", "output", "correct", "comment"]
@@ -50,8 +51,8 @@ def flite():
 
 
 @st.cache_resource(show_spinner="Building the target model (first use only)...")
-def target(name):
-    return converter(name)
+def target(name, src):
+    return converter(name, None if src == IPA else src)  # src: English romanization
 
 
 def version():
@@ -80,7 +81,7 @@ def submit(reviewer, rows):
 
 
 def run(src, tgt, words, stress):
-    conv, rows = target(tgt), []
+    conv, rows = target(tgt, src), []
     for word in words:
         try:
             ipa = word if src == IPA else source.to_ipa(reader(src), word, stress)

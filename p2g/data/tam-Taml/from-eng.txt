@@ -1,0 +1,10 @@
+% English into Tamil: ɑ ஆ (காபி, டாக்டர்), æ ஏ (பேங்க்); a single voiceless stop
+% between vowels is written double, since single க ட ப there are voiced (டிக்கெட்)
+ɑ -> aː / _
+ɒ -> aː / _
+æ -> eː / _
+k -> kk / (?<=[aeiouɪʊəɛɔæɑɒʌ]ː?) _ (?=[aeiouɪʊəɛɔæɑɒʌ]ː?)
+ʈ -> ʈʈ / (?<=[aeiouɪʊəɛɔæɑɒʌ]ː?) _ (?=[aeiouɪʊəɛɔæɑɒʌ]ː?)
+p -> pp / (?<=[aeiouɪʊəɛɔæɑɒʌ]ː?) _ (?=[aeiouɪʊəɛɔæɑɒʌ]ː?)
+ɔ -> aː / _
+ʃ -> ʂ / (?<!͡) _

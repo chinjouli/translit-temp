@@ -1,0 +1,16 @@
+% English into Persian, after default/eng-source.txt: no aspiration; English a-sounds
+% are ā (کافی, تاکسی, بانک), ɛ is the short e, which Persian does not write (هتل)
+ʰ -> 0 / _
+ɑ -> ɒ / _
+æ -> ɒ / _
+ɛ -> 0 / . _
+% Persian writes ɪ ʊ in loans (فیلم, پلاستیک, فوتبال), not schwa; r-coloured vowels r
+ɪ -> i / _
+ʊ -> u / _
+ə -> aː / _ #
+ə -> 0 / . _
+ʌ -> 0 / . _
+ɜ˞ -> r / _
+ə˞ -> r / _
+ɚ -> r / _
+ɝ -> r / _

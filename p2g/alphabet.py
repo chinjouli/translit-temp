@@ -126,6 +126,19 @@ def _fits(prev, letters):
     return True
 
 
+def _implicit(text):
+    """Consonant letters directly followed by a consonant letter: an inherent vowel
+    the reader must delete (कमप), where a conjunct (कम्प) writes the cluster."""
+    kinds = [_kind(c) for c in text if _kind(c) != "nukta"]
+    return sum(a == b == "consonant" for a, b in zip(kinds, kinds[1:]))
+
+
+def _hiatus(text):
+    """Independent vowel letters right after a consonant letter (ডঅ, कई)."""
+    kinds = [_kind(c) for c in text]
+    return sum(a == "consonant" and b == "vowel" for a, b in zip(kinds, kinds[1:]))
+
+
 def _letters(text):
     return all(unicodedata.category(c)[0] in "LM" for c in text)
 
@@ -137,6 +150,8 @@ class Alphabet:
             raise ValueError(f"{code}: {script} needs its own module, not alphabet.py")
         self.code, self.target = code, Target(code)
         self.brahmic = script in BRAHMIC
+        self.implicit = 0.0  # per silent inherent vowel (English loans: म्प, not मप)
+        self.hiatus = 0.0  # per independent vowel after a consonant (ডঅ for ড)
         rows = defaultdict(list)  # phone tuple -> spellings, map order
         base = MAP_DIR / f"{code}.csv"
         with open(base if base.exists() else DATA / code / "base.csv",
@@ -195,10 +210,13 @@ class Alphabet:
                 for o in v:
                     if len(k) > 1 and len(o) == 1 and _kind(o) == "consonant":
                         rows[k[:1]] += [o] * (o not in rows[k[:1]])
+                        alone = forward(code, o)  # placeholder maps: শ = ɕV, read ɕɔ
+                        rows[alone] += [o] * (o not in rows[alone])
         if self.brahmic:  # a vowel sign never spells a consonant (ृ for r: थृएन)
             for k, v in [*rows.items(), *final.items()]:
                 if k and not any(map(is_vowel, k)):
-                    v[:] = [o for o in v if any(_kind(c) != "sign" for c in o)]
+                    v[:] = [o for o in v  # nor a vowel letter (ऋ for r: साकुऋअ)
+                            if any(_kind(c) not in ("sign", "vowel") for c in o)]
         self.table = {k: sorted(v, key=lambda o: order(k, o))  # stable: map order on
                       for k, v in rows.items() if v}  # ties; filtering may empty a key
         self.final = {k: sorted(v, key=lambda o: order(k, o))
@@ -310,12 +328,14 @@ class Alphabet:
         return out
 
     def substitute(self, p):
-        """Known phone for `p`: itself, its first known fallback, or the nearest."""
+        """Known phone for `p`: itself, its first known fallback, or the nearest; a
+        vowel the script only writes long (Arabic و = uː) takes its long form."""
         if p in self.known:
             return p
         if p in FALLBACK and not FALLBACK[p]:
             return None  # empty list: drop the phone (ʔ)
-        known = [f for f in FALLBACK.get(p, []) if f in self.known]
+        known = [g for f in [p, *FALLBACK.get(p, [])] for g in (f, f + "ː")
+                 if g in self.known]
         return known[0] if known else closest(p, self.consonants, self.vowels)
 
     def alternatives(self, phones, i):
@@ -360,8 +380,9 @@ class Alphabet:
         return tuple(out)
 
     def _brahmic_probe(self):
-        """A bare consonant letter ending the word (Hindi र = r): the prefix's last
-        inherent ə is then read as a word-internal one (कम + र, not कम alone = kəm).
+        """A bare consonant letter ending the word (Hindi र = r; Bengali, which keeps a
+        final inherent vowel, র = rɔ): the prefix's last inherent vowel is then read
+        as a word-internal one (कम + र, not कम alone = kəm).
         Native recovery 0.48, against 0.39 adding consonant + vowel sign (रा, which
         deletes it: कमरा kəmraː) and 0.32 with no probe."""
         letters = [g for g in self.lm.ngrams() if len(g) == 1]
@@ -371,7 +392,8 @@ class Alphabet:
             for v in signs:
                 read, alone = forward(self.code, c + v), forward(self.code, c)
                 if len(read) == 2 and read[0] == alone[0] and is_vowel(read[1]):
-                    return ((c, alone[:1]),)
+                    keeps = is_vowel(forward(self.code, c + c)[-1])  # রর rɔrɔ; रर rər
+                    return ((c, alone if keeps else alone[:1]),)
         return (("", ()),)
 
     @cached_property
@@ -423,7 +445,8 @@ class Alphabet:
         def score(k):
             s, (prior, _, _, _, frozen) = items[k]
             plausible = -self.lm.logprob(s, end=end) if self.lm else len(s)
-            cost = frozen + sound[k] + ALIGN * prior
+            cost = frozen + sound[k] + ALIGN * prior + self.implicit * _implicit(s)
+            cost += self.hiatus * _hiatus(s)
             return cost + LETTER * len(s) + SURPRISAL * plausible, plausible
         ranked = sorted(range(len(items)), key=score)[: keep or BEAM]
         return dict(items[k] for k in ranked)

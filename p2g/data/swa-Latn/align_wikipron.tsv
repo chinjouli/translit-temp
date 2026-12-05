@@ -1,87 +1,132 @@
 phones	letters	context	count
-a	a	C_#	28
-a	a	C_C	24
-i	i	C_#	16
-u	u	C_C	14
-e	e	C_C	11
-k	k	V_V	8
-ʃ	h	C_V	8
-n	n	V_V	7
-i	i	C_C	7
-t	c	#_C	7
-t	t	V_V	6
-u	u	C_#	6
-a	a	#_C	6
-s	s	#_V	4
-p	p	#_V	4
-s	s	V_V	4
-a	a	C_V	4
-ʄ	j	V_V	4
-ɾ	r	V_V	4
-l	l	V_V	4
-z	z	V_V	4
-o	o	C_#	4
-ɡ	ng	V_V	4
-ɠ	g	V_V	4
-k	k	#_V	3
-f	f	V_V	3
-e	e	C_#	3
-i	i	C_V	3
-o	o	V_#	3
-b	mb	V_V	3
+a	a	C_C	116
+a	a	C_#	77
+i	i	C_#	74
+u	u	C_C	64
+i	i	C_C	50
+e	e	C_C	38
+ɾ	r	V_V	36
+u	u	C_#	31
+k	k	V_V	30
+a	a	#_C	29
+o	o	C_#	27
+m	m	V_V	26
+l	l	V_V	24
+k	k	#_V	23
+n	n	V_V	23
+o	o	C_C	22
+ʃ	h	C_V	21
+t	t	V_V	20
+u	u	#_C	16
+d	nd	V_V	16
+s	s	V_V	14
+t	c	#_C	14
+ʄ	j	V_V	14
+z	z	V_V	14
+p	p	#_V	13
+t	t	#_V	13
+m	m	#_V	13
+m	m	#_C	13
+a	a	V_#	12
+b	mb	V_V	12
+ɡ	ng	V_V	12
+s	s	#_V	11
+f	f	V_V	11
+ɠ	g	V_V	11
+e	e	C_#	10
+p	p	V_V	10
+i	i	C_V	9
+ɓ	b	#_V	9
+h	h	#_V	8
+f	f	#_V	8
+o	o	V_#	8
+ɓ	b	V_V	8
+a	a	C_V	7
+t	c	V_C	7
+ɗ	d	V_V	7
+e	e	C_V	6
+n	n	#_V	6
+ɡ	ng	#_V	6
+z	z	#_V	6
+ð	dh	V_V	5
+w	w	V_V	5
+u	u	C_V	5
+v	v	V_V	5
+ɲ	ny	V_V	5
+ʃ	sh	V_V	5
+w	w	C_V	5
+t	t	C_V	5
+w	w	#_V	5
+b	mb	#_V	5
+a	aa	C_#	5
+a	a	V_C	4
+ɠ	g	#_V	4
+ʃ	sh	#_V	4
+u	uu	C_#	4
+v	v	#_V	4
+ʄ	j	#_V	4
+d z	nj	#_V	3
 d	nd	#_V	3
-ɠ	g	#_V	3
-t	t	#_V	3
-u	u	#_C	3
-m	m	V_V	3
-p	p	V_V	3
-m	m	#_V	3
-h	h	#_V	2
-o	o	C_C	2
-a	a	V_C	2
-d z	nj	#_V	2
-a	a	V_#	2
-f	f	#_V	2
-ɲ	ny	V_V	2
-d	nd	V_V	2
-a ʃ	sh	C_V	2
-u	uu	C_#	2
+ɲ	ny	#_V	3
+l	l	V_C	3
+k	k	C_V	3
+h	h	V_V	3
+d z	nj	V_V	3
+ɗ	d	#_V	3
+ɾ	r	#_V	2
+l	l	#_V	2
 p	p	C_V	2
-m	m	#_C	2
-k	k	C_V	2
-ɾ	ra	#_V	1
-a ð	dh	C_V	1
-l	l	#_V	1
-t	c	V_C	1
-ɾ	r	#_V	1
+i	i	V_C	2
+f j	fy	V_V	2
+s	s	#_C	2
+j	y	V_V	2
+ɠ	g	C_V	2
+k	k	V_C	2
+ɾ	r	C_V	2
+o	o	#_C	2
+l	l	C_V	2
+v	v	C_V	2
+u	u	V_V	2
+b	b	V_V	2
 x s	ks	V_V	1
-i w	iw	C_V	1
-u	u	C_V	1
-u v	uv	#_V	1
-ɓ	be	#_V	1
-e b	mb	C_V	1
-e	e	C_V	1
-ʃ	sha	#_V	1
-a ɓ	ba	C_V	1
-m	mi	#_V	1
-i ɠ	g	C_V	1
-n	n	#_V	1
-t	ch	#_C	1
-ʃ u	un	C_C	1
-ɡ w	gw	V_V	1
-ɲ	ny	#_V	1
-m z	mz	#_V	1
-l	l	V_C	1
-ɓ o	bo	#_C	1
-i	i	V_C	1
-ɓ t	bt	V_V	1
-f j	fy	V_V	1
-s	s	#_C	1
+ɡ	ng	V_C	1
+z	z	C_V	1
+ɓ	b	V_C	1
 ɣ	gh	#_V	1
-u ɓ	ub	#_V	1
-w	wa	#_V	1
-ɡ	ng	#_V	1
-m h	mh	#_V	1
-ɗ u	du	V_C	1
+h	h	C_V	1
 e	e	V_#	1
-ʃ	sh	V_V	1
+n	n	V_C	1
+i	i	#_C	1
+d	dha	#_V	1
+a b	mb	C_V	1
+j	y	#_V	1
+f	f	C_V	1
+m	mz	#_C	1
+z e	ee	C_#	1
+v j	vy	#_V	1
+p	p	#_C	1
+o	o	C_V	1
+t	ch	#_C	1
+ʃ o	oo	C_#	1
+ð	dh	#_V	1
+m	m	#_#	1
+e	e	#_C	1
+k	k	#_C	1
+a	aa	C_C	1
+m	m	V_#	1
+ɲ	ny	#_C	1
+ɡ	gh	#_V	1
+z	nz	V_V	1
+ð	adh	V_V	1
+s	s	V_C	1
+n ɡ	ng	#_V	1
+ɗ	nd	#_V	1
+ɓ	b	#_C	1
+ɾ	r	V_C	1
+ð	dh	C_V	1
+θ	th	#_V	1
+ɡ	g	#_V	1
+ɡ	g	V_V	1
+n	n	C_V	1
+m	m	C_V	1
+o	o	V_C	1

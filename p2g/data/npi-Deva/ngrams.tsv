@@ -1,0 +1,601 @@
+gram	context	phones
+ा	alone	a
+्	alone	्
+न	alone	n ʌ
+र	alone	ɾ ʌ
+ु	alone	u
+ि	alone	i
+स	alone	s ʌ
+क	alone	k ʌ
+त	alone	t ʌ
+ो	alone	o
+ी	alone	i
+ल	alone	l ʌ
+म	alone	m ʌ
+नु	alone	n u
+प	alone	p ʌ
+ब	alone	b ʌ
+े	alone	e
+ह	alone	ɦ ʌ
+्न	alone	् n ʌ
+ग	alone	ɡ ʌ
+ज	alone	d͡z ʌ
+य	alone	j ʌ
+च	alone	t͡s ʌ
+द	alone	d ʌ
+्नु	alone	् n u
+उ	alone	u
+ट	alone	ʈ ʌ
+्र	alone	् ɾ ʌ
+व	alone	b ʌ
+न्	alone	n
+ँ	alone	̃
+ख	alone	kʰ ʌ
+र्	alone	ɾ
+त्	alone	t
+्त	alone	् t ʌ
+मा	alone	m a
+का	alone	k a
+ान	alone	a n
+अ	alone	ʌ
+रा	alone	ɾ a
+ठ	alone	ʈʰ ʌ
+उन	alone	u n
+ड	alone	ɖ ʌ
+छ	alone	t͡sʰ ʌ
+ार	alone	a ɾ
+स्	alone	s
+भ	alone	b ʱ ʌ
+ाउ	alone	a u
+श	alone	s ʌ
+क्	alone	k
+ना	alone	n a
+्य	alone	् j ʌ
+ाल	alone	a l
+ै	alone	i
+ाँ	alone	ã
+िन	alone	i n
+ला	alone	l a
+ति	alone	t i
+या	alone	j a
+ध	alone	d ʱ ʌ
+ू	alone	u
+ता	alone	t a
+ाउन	alone	a u n
+इ	alone	i
+री	alone	ɾ i
+ं	alone	n
+ष	alone	s ʌ
+हा	alone	ɦ a
+उनु	alone	u n u
+पा	alone	p a
+बा	alone	b a
+को	alone	k o
+ई	alone	i
+ट्	alone	ʈ
+फ	alone	pʰ ʌ
+चा	alone	t͡s a
+रि	alone	ɾ i
+सा	alone	s a
+ुन	alone	u n
+रो	alone	ɾ o
+वा	alone	b a
+ौ	alone	u
+प्	alone	p
+ुर	alone	u ɾ
+त्र	alone	t ɾ ʌ
+ल्	alone	l
+ात	alone	a t
+िक	alone	i k
+नी	alone	n i
+न्न	alone	n n ʌ
+ती	alone	t i
+ीस	alone	i s
+आ	alone	a
+त्त	alone	t t ʌ
+ढ	alone	ɖ ʱ ʌ
+ङ	alone	ŋ ʌ
+ास	alone	a s
+ए	alone	e
+ाम	alone	a m
+्क	alone	् k ʌ
+म्	alone	m
+ाई	alone	a i
+लो	alone	l o
+थ	alone	tʰ ʌ
+ले	alone	l e
+घ	alone	ɡ ʱ ʌ
+नि	alone	n i
+िल	alone	i l
+्ट	alone	् ʈ ʌ
+्या	alone	् j a
+हि	alone	ɦ i
+्ठ	alone	् ʈʰ ʌ
+बि	alone	b i
+िर	alone	i ɾ
+जा	alone	d͡z a
+ठी	alone	ʈʰ i
+कु	alone	k u
+ने	alone	n e
+दा	alone	d a
+ेर	alone	e ɾ
+सी	alone	s i
+वि	alone	b i
+गा	alone	ɡ a
+ाह	alone	a ɦ
+र्न	alone	ɾ n ʌ
+ण	alone	ɳ ʌ
+्व	alone	् w ʌ
+िय	alone	i j
+सि	alone	s i
+ब्	alone	b
+्स	alone	् s ʌ
+गर	alone	ɡ ʌ ɾ
+ाइ	alone	a i
+्ग	alone	् ɡ ʌ
+सम	alone	s ʌ m
+ली	alone	l i
+तर	alone	t ʌ ɾ
+चि	alone	t͡s i
+ाक	alone	a k
+ाज	alone	a d͡z
+ङ्	alone	ŋ
+सु	alone	s u
+लि	alone	l i
+्ब	alone	् b ʌ
+मि	alone	m i
+रे	alone	ɾ e
+टा	alone	ʈ a
+ित	alone	i t
+ुल	alone	u l
+्म	alone	् m ʌ
+श्	alone	s
+एक	alone	e k
+्द	alone	् d ʌ
+िस	alone	i s
+हर	alone	ɦ ʌ ɾ
+प्र	alone	p ɾ ʌ
+द्	alone	d
+हु	alone	ɦ u
+खा	alone	kʰ a
+स्त	alone	s t ʌ
+ल्न	alone	l n ʌ
+न्त	alone	n t ʌ
+बे	alone	b e
+्रि	alone	् ɾ i
+ाली	alone	a l i
+्तर	alone	् t ʌ ɾ
+गु	alone	ɡ u
+पर	alone	p ʌ ɾ
+ोर	alone	o ɾ
+पु	alone	p u
+ते	alone	t e
+्ठी	alone	् ʈʰ i
+बु	alone	b u
+कि	alone	k i
+दु	alone	d u
+डा	alone	ɖ a
+दे	alone	d e
+ग्	alone	ɡ
+तीस	alone	t i s
+िम	alone	i m
+्ष	alone	् s ʌ
+सो	alone	s o
+रु	alone	ɾ u
+पन	alone	p ʌ n
+ह्	alone	ɦ
+जु	alone	d͡z u
+गो	alone	ɡ o
+ोल	alone	o l
+ान्	alone	a n
+मो	alone	m o
+ुक	alone	u k
+हाँ	alone	ɦ ã
+ङ्ग	alone	ŋ ɡ ʌ
+भा	alone	b ʱ a
+ार्	alone	a ɾ
+हो	alone	ɦ o
+झ	alone	d͡z ʱ ʌ
+क्ष	alone	t͡sʰ j ʌ
+ः	alone	ʌ h
+िया	alone	i j a
+ज्	alone	d͡z
+लाई	alone	l a i
+ष्	alone	s
+मी	alone	m i
+्च	alone	् t͡s ʌ
+यो	alone	j o
+लीस	alone	l i s
+िज	alone	i d͡z
+क्न	alone	k n ʌ
+यस	alone	j ʌ s
+दि	alone	d i
+के	alone	k e
+क्क	alone	k k ʌ
+मु	alone	m u
+अन	alone	ʌ n
+्छ	alone	् t͡sʰ ʌ
+ेख	alone	e kʰ
+चौ	alone	t͡s ʌ u
+टो	alone	ʈ o
+ुह	alone	u ɦ
+ड्	alone	ɖ
+चाल	alone	t͡s a l
+रू	alone	ɾ u
+िनु	alone	i n u
+न्द	alone	n d ʌ
+्ता	alone	् t a
+सल	alone	s ʌ l
+बार	alone	b a ɾ
+ब्ब	alone	b b ʌ
+खर	alone	kʰ ʌ ɾ
+्रो	alone	् ɾ o
+ुन्	alone	u n
+भि	alone	b ʱ i
+ट्ठ	alone	ʈ ʈʰ ʌ
+ानी	alone	a n i
+्ती	alone	् t i
+ाद	alone	a d
+जि	alone	d͡z i
+मान	alone	m a n
+कार	alone	k a ɾ
+हुन	alone	ɦ u n
+ाप	alone	a p
+च्	alone	t͡s
+्त्	alone	् t
+्री	alone	् ɾ i
+ेल	alone	e l
+टी	alone	ʈ i
+्वा	alone	् w a
+िन्	alone	i n
+रान	alone	ɾ a n
+मर	alone	m ʌ ɾ
+ख्	alone	kʰ
+ह्र	alone	ɦ ɾ ʌ
+ढा	alone	ɖ ʱ a
+ेट	alone	e ʈ
+्ल	alone	् l ʌ
+ेक	alone	e k
+ाय	alone	a j
+्रा	alone	् ɾ a
+्का	alone	् k a
+खु	alone	kʰ u
+नब	alone	n ʌ b
+नब्	alone	n ʌ b
+्बे	alone	् b e
+ुस	alone	u s
+ाट	alone	a ʈ
+ठा	alone	ʈʰ a
+ुट	alone	u ʈ
+कस	alone	k ʌ s
+्ड	alone	् ɖ ʌ
+ोग	alone	o ɡ
+िका	alone	i k a
+ाग	alone	a ɡ
+जी	alone	d͡z i
+ैं	alone	i n
+ठ्	alone	ʈʰ
+ाव	alone	a w
+िनी	alone	i n i
+मे	alone	m e
+ानब	alone	a n ʌ b
+ासी	alone	a s i
+्प	alone	् p ʌ
+स्न	alone	s n ʌ
+रत	alone	ɾ ʌ t
+उन्	alone	u n
+र्स	alone	ɾ s ʌ
+बन	alone	b ʌ n
+ाड	alone	a ɖ
+िरा	alone	i ɾ a
+ट्न	alone	ʈ n ʌ
+ोक	alone	o k
+त्य	alone	t j ʌ
+ेप	alone	e p
+पन्	alone	p ʌ n
+नुह	alone	n u ɦ
+ाख	alone	a kʰ
+ोट	alone	o ʈ
+हत	alone	ɦ ʌ t
+गर्	alone	ɡ ʌ ɾ
+ूर	alone	u ɾ
+नात	alone	n a t
+ाति	alone	a t i
+िच	alone	i t͡s
+रम	alone	ɾ ʌ m
+्ज	alone	् d͡z ʌ
+पाल	alone	p a l
+द्र	alone	d ɾ ʌ
+ँच	alone	̃ t͡s ʌ
+इन	alone	i n
+ैँ	alone	ĩ
+ृ	alone	ɾ i
+मन	alone	m ʌ n
+ुव	alone	u w
+्चा	alone	् t͡s a
+छा	alone	t͡sʰ a
+कम	alone	k ʌ m
+छु	alone	t͡sʰ u
+वर	alone	b ʌ ɾ
+लु	alone	l u
+सट	alone	s ʌ ʈ
+सट्	alone	s ʌ ʈ
+्ध	alone	् d ʱ ʌ
+शि	alone	s i
+िश	alone	i s
+िलो	alone	i l o
+ँस	alone	̃ s ʌ
+लेख	alone	l e kʰ
+तेर	alone	t e ɾ
+तो	alone	t o
+न्छ	alone	n t͡sʰ ʌ
+सन	alone	s ʌ n
+था	alone	tʰ a
+पि	alone	p i
+हरू	alone	ɦ ʌ ɾ u
+ुद	alone	u d
+जन	alone	d͡z ʌ n
+िर्	alone	i ɾ
+सं	alone	s ʌ n
+सह	alone	s ʌ ɦ
+ही	alone	ɦ i
+ाल्	alone	a l
+सत	alone	s ʌ t
+हत्	alone	ɦ ʌ t
+बै	alone	b ʌ i
+ष्ट	alone	s ʈ ʌ
+बर	alone	b ʌ ɾ
+िक्	alone	i k
+ठो	alone	ʈʰ o
+ञ	alone	n ʌ
+छो	alone	t͡sʰ o
+उँ	alone	ũ
+कुर	alone	k u ɾ
+फा	alone	pʰ a
+जे	alone	d͡z e
+पै	alone	p ʌ i
+ाष	alone	a s
+षा	alone	s a
+समा	alone	s ʌ m a
+ुत	alone	u t
+न्य	alone	n j ʌ
+ुवा	alone	u w a
+जम	alone	d͡z ʌ m
+तिर	alone	t i ɾ
+ुप	alone	u p
+ट्ट	alone	ʈ ʈ ʌ
+ाठ	alone	a ʈʰ
+ओ	alone	o
+सक	alone	s ʌ k
+भन	alone	b ʱ ʌ n
+नो	alone	n o
+ँक	alone	̃ k ʌ
+रन	alone	ɾ ʌ n
+सन्	alone	s ʌ n
+ुनु	alone	u n u
+ित्	alone	i t
+्रे	alone	् ɾ e
+िष	alone	i s
+ील	alone	i l
+्ट्	alone	् ʈ
+िप	alone	i p
+यक	alone	j ʌ k
+िह	alone	i ɦ
+राउ	alone	ɾ a u
+ुरा	alone	u ɾ a
+च्न	alone	t͡s n ʌ
+खि	alone	kʰ i
+ाब	alone	a b
+तु	alone	t u
+ेत	alone	e t
+ुख	alone	u kʰ
+ुँ	alone	ũ
+हिल	alone	ɦ i l
+सर	alone	s ʌ ɾ
+रक	alone	ɾ ʌ k
+जो	alone	d͡z o
+मत	alone	m ʌ t
+म्र	alone	m ɾ ʌ
+फु	alone	pʰ u
+ुक्	alone	u k
+पच	alone	p ʌ t͡s
+सुन	alone	s u n
+कट	alone	k ʌ ʈ
+बाँ	alone	b ã
+खो	alone	kʰ o
+पुर	alone	p u ɾ
+स्व	alone	s w ʌ
+रिय	alone	ɾ i j
+इँ	alone	ĩ
+्टा	alone	् ʈ a
+िउ	alone	i u
+हे	alone	ɦ e
+यह	alone	j ʌ ɦ
+ाँक	alone	ã k ʌ
+ेपा	alone	e p a
+यू	alone	j u
+औ	alone	u
+ण्	alone	n
+ोस	alone	o s
+पो	alone	p o
+डि	alone	ɖ i
+रब	alone	ɾ ʌ b
+योग	alone	j o ɡ
+ढ्	alone	ɖ ʱ
+छि	alone	t͡sʰ i
+जर	alone	d͡z ʌ ɾ
+अठ	alone	ʌ ʈʰ
+अन्	alone	ʌ n
+चर	alone	t͡s ʌ ɾ
+कल	alone	k ʌ l
+ची	alone	t͡s i
+्ला	alone	् l a
+कत	alone	k ʌ t
+गत	alone	ɡ ʌ t
+कर	alone	k ʌ ɾ
+सठ	alone	s ʌ ʈʰ
+सठ्	alone	s ʌ ʈʰ
+ठ्ठ	alone	ʈʰ ʈʰ ʌ
+चो	alone	t͡s o
+ँल	alone	̃ l ʌ
+प्न	alone	p n ʌ
+ग्न	alone	ɡ n ʌ
+अर	alone	ʌ ɾ
+ड्न	alone	ɖ n ʌ
+अस	alone	ʌ s
+ाक्	alone	a k
+धा	alone	d ʱ a
+तप	alone	t ʌ p
+अल	alone	ʌ l
+बी	alone	b i
+ाँच	alone	ã t͡s ʌ
+शा	alone	s a
+ट्र	alone	ʈ ɾ ʌ
+ँत	alone	̃ t ʌ
+ताल	alone	t a l
+पह	alone	p ʌ ɦ
+ुम	alone	u m
+ोर्	alone	o ɾ
+ुस्	alone	u s
+नन	alone	n ʌ n
+नन्	alone	n ʌ n
+ध्	alone	d ʱ
+्ते	alone	् t e
+बिर	alone	b i ɾ
+ाँस	alone	ã s ʌ
+ँट	alone	̃ ʈ ʌ
+ुट्	alone	u ʈ
+राम	alone	ɾ a m
+बो	alone	b o
+यहा	alone	j ʌ ɦ a
+िस्	alone	i s
+िला	alone	i l a
+ारी	alone	a ɾ i
+्मा	alone	् m a
+्थ	alone	् tʰ ʌ
+ुहो	alone	u ɦ o
+लक	alone	l ʌ k
+रह	alone	ɾ ʌ ɦ
+धि	alone	d ʱ i
+र्क	alone	ɾ k ʌ
+ढ्न	alone	ɖ ʱ n ʌ
+ंस	alone	n s ʌ
+स्क	alone	s k ʌ
+डी	alone	ɖ i
+माज	alone	m a d͡z
+हज	alone	ɦ ʌ d͡z
+्ति	alone	् t i
+ँड	alone	̃ ɖ ʌ
+सै	alone	s ʌ i
+ाहि	alone	a ɦ i
+ुर्	alone	u ɾ
+ेन	alone	e n
+काउ	alone	k a u
+ुङ	alone	u ŋ
+ुङ्	alone	u ŋ
+िद	alone	i d
+नेप	alone	n e p
+खन	alone	kʰ ʌ n
+जिल	alone	d͡z i l
+गल	alone	ɡ ʌ l
+कप	alone	k ʌ p
+राष	alone	ɾ a s
+ाष्	alone	a s
+ईं	alone	i n
+ेश	alone	e s
+ामी	alone	a m i
+श्र	alone	s ɾ ʌ
+ेत्	alone	e t
+रिन	alone	ɾ i n
+िब	alone	i b
+दार	alone	d a ɾ
+बस	alone	b ʌ s
+ईस	alone	i s
+दै	alone	d ʌ i
+ाला	alone	a l a
+तिम	alone	t i m
+भत	alone	b ʱ ʌ t
+ोज	alone	o d͡z
+िट	alone	i ʈ
+उनन	alone	u n ʌ n
+सम्	alone	s ʌ m
+म्ब	alone	m b ʌ
+डो	alone	ɖ o
+यान	alone	j a n
+नग	alone	n ʌ ɡ
+याउ	alone	j a u
+ौर	alone	u ɾ
+ोप	alone	o p
+आँ	alone	ã
+ेरि	alone	e ɾ i
+तार	alone	t a ɾ
+ाम्	alone	a m
+धर	alone	d ʱ ʌ ɾ
+र्त	alone	ɾ t ʌ
+म्म	alone	m m ʌ
+टर	alone	ʈ ʌ ɾ
+ज्य	alone	d͡z j ʌ
+्सी	alone	् s i
+घा	alone	ɡ ʱ a
+ँग	alone	̃ ɡ ʌ
+ण्ड	alone	n ɖ ʌ
+ख्न	alone	kʰ n ʌ
+ब्र	alone	b ɾ ʌ
+गी	alone	ɡ i
+ैन	alone	i n
+ाता	alone	a t a
+भिन	alone	b ʱ i n
+िना	alone	i n a
+र्म	alone	ɾ m ʌ
+ानि	alone	a n i
+सत्	alone	s ʌ t
+बना	alone	b ʌ n a
+ीन	alone	i n
+तिन	alone	t i n
+मार	alone	m a ɾ
+ेम	alone	e m
+रिक	alone	ɾ i k
+सू	alone	s u
+्यक	alone	् j ʌ k
+ाठी	alone	a ʈʰ i
+यार	alone	j a ɾ
+लाम	alone	l a m
+मिल	alone	m i l
+ीर	alone	i ɾ
+ीक	alone	i k
+ात्	alone	a t
+याँ	alone	j ã
+नक	alone	n ʌ k
+गुन	alone	ɡ u n
+ताउ	alone	t a u
+घो	alone	ɡ ʱ o
+तपा	alone	t ʌ p a
+पाई	alone	p a i
+ामा	alone	a m a
+ास्	alone	a s
+दिन	alone	d i n
+िल्	alone	i l
+की	alone	k i
+ेको	alone	e k o
+ेर्	alone	e ɾ
+इस	alone	i s
+भु	alone	b ʱ u
+्द्	alone	् d
+सला	alone	s ʌ l a
+ाईं	alone	a i n
+िहा	alone	i ɦ a
+ुरी	alone	u ɾ i
+ोड	alone	o ɖ
+ुला	alone	u l a
+देश	alone	d e s
+ग्र	alone	ɡ ɾ ʌ
+ीम	alone	i m
+हाम	alone	ɦ a m
+उस	alone	u s
+ुरो	alone	u ɾ o
+काम	alone	k a m
+पक	alone	p ʌ k
+मिन	alone	m i n
+कम्	alone	k ʌ m
+म्प	alone	m p ʌ
+रत्	alone	ɾ ʌ t

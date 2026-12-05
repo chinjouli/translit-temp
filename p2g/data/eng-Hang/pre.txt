@@ -1,0 +1,14 @@
+% Revised Romanization rules on the IPA (eng-Hang)
+% epitran writes tense ㅉ as t͈͡ɕ (mark before the tie): t͡ɕ͈
+t͈͡ɕ -> t͡ɕ͈ / _
+% ㄹ between vowels is r (사람 saram); ㄹㄹ stays ll (빨리 ppalli)
+l -> ɾ / (?<=[aeiouɔʌɯɛøy]) _ (?=[aeiouɔʌɯɛøyjw])
+% a stop before its tense twin is one sound (맛있다 masitt͈a: masitda, not masittta)
+k -> 0 / _ (?=k͈)
+t -> 0 / _ (?=t͈)
+p -> 0 / _ (?=p͈)
+s -> 0 / _ (?=s͈)
+% a plain stop closing a syllable is k t p, not g d b (한국 hanguk)
+k -> kʰ / _ (?![aeiouɔʌɯɛøyjwɰ͈ʰ])
+t -> tʰ / _ (?![aeiouɔʌɯɛøyjwɰ͈ʰ͡])
+p -> pʰ / _ (?![aeiouɔʌɯɛøyjwɰ͈ʰ])

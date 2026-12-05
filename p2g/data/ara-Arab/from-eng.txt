@@ -1,0 +1,21 @@
+% English into Arabic, after default/eng-source.txt: v is ف (فيديو, فيروس)
+v -> f / _
+% English ɑ ɔ o ou are و (دكتور, كوفي, فوتبول, فيديو), tense i u long (ي و), æ ا
+ɑ -> uː / _
+ɔ -> uː / _
+oʊ -> uː / _
+o -> uː / _
+i -> iː / _ (?!ː)
+u -> uː / _ (?!ː)
+eɪ -> iː / _
+æ -> aː / _
+% Arabic writes ɪ ʊ ʌ in loans (فيلم, فوتبول, باص), not schwa; r-coloured vowels are r
+ɪ -> iː / _
+ʊ -> uː / _
+ʌ -> aː / _
+ə -> aː / _ #
+ə -> 0 / . _
+ɜ˞ -> r / _
+ə˞ -> r / _
+ɚ -> r / _
+ɝ -> r / _

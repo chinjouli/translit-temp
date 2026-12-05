@@ -1,0 +1,9 @@
+% Hepburn rules on the IPA (eng-Jpan). epitran writes ン before s h w y and vowels as a
+% nasalized copy of the vowel (せんせい seẽseː, でんわ deẽɰa): n
+aã -> an / _
+eẽ -> en / _
+iĩ -> in / _
+oõ -> on / _
+ɯɯ̃ -> ɯn / _
+% ɲ before i is n (にほん nihon); elsewhere ny (にゃ nya)
+ɲ -> n / _ (?=i)

@@ -1,0 +1,1634 @@
+gram	context	phones
+а	between_consonants	a
+а	alone	a
+и	between_vowels	i
+и	between_consonants	i
+и	alone	i
+т	between_vowels	t
+т	between_consonants	t
+т	alone	t
+о	between_vowels	o
+о	between_consonants	o
+о	alone	o
+е	between_vowels	e
+е	between_consonants	e
+е	alone	e
+р	between_vowels	ɾ
+р	between_consonants	ɾ
+р	alone	ɾ
+н	between_vowels	n
+н	between_consonants	n
+н	alone	n
+с	between_vowels	s
+с	between_consonants	s
+с	alone	s
+к	between_vowels	k
+к	between_consonants	k
+к	alone	k
+в	between_vowels	v
+в	between_consonants	v
+в	alone	v
+ти	between_vowels	t i
+ти	between_consonants	t i
+ти	alone	t i
+л	between_vowels	l
+л	alone	l
+п	between_vowels	p
+п	between_consonants	p
+п	alone	p
+у	between_vowels	u
+у	between_consonants	u
+у	alone	u
+д	between_vowels	d
+д	between_consonants	d
+д	alone	d
+ј	between_vowels	j
+ј	between_consonants	j
+ј	alone	j
+м	between_vowels	m
+м	between_consonants	m
+м	alone	m
+ат	between_consonants	a t
+ат	alone	a t
+з	between_vowels	z
+з	between_consonants	z
+з	alone	z
+б	between_vowels	b
+б	between_consonants	b
+б	alone	b
+ра	between_consonants	ɾ a
+ра	alone	ɾ a
+ан	between_consonants	a n
+ан	alone	a n
+ати	between_consonants	a t i
+ати	alone	a t i
+ст	between_vowels	s t
+ст	between_consonants	s t
+ст	alone	s t
+ц	between_vowels	t s
+ц	between_consonants	t s
+ц	alone	t s
+г	between_vowels	ɡ
+г	between_consonants	ɡ
+г	alone	ɡ
+ч	between_vowels	t ʂ
+ч	between_consonants	t ʂ
+ч	alone	t ʂ
+ш	between_vowels	ʂ
+ш	between_consonants	ʂ
+ш	alone	ʂ
+ва	between_consonants	v a
+ва	alone	v a
+ит	between_vowels	i t
+ит	between_consonants	i t
+ит	alone	i t
+но	between_vowels	n o
+но	between_consonants	n o
+но	alone	n o
+иј	between_vowels	i j
+иј	between_consonants	i j
+иј	alone	i j
+ни	between_vowels	n i
+ни	between_consonants	n i
+ни	alone	n i
+на	between_consonants	n a
+на	alone	n a
+ри	between_vowels	ɾ i
+ри	between_consonants	ɾ i
+ри	alone	ɾ i
+ја	between_consonants	j a
+ја	alone	j a
+та	between_consonants	t a
+та	alone	t a
+ла	alone	l a
+ре	between_vowels	ɾ e
+ре	between_consonants	ɾ e
+ре	alone	ɾ e
+пр	between_vowels	p ɾ
+пр	between_consonants	p ɾ
+пр	alone	p ɾ
+је	between_vowels	j e
+је	between_consonants	j e
+је	alone	j e
+ар	between_consonants	a ɾ
+ар	alone	a ɾ
+ити	between_vowels	i t i
+ити	between_consonants	i t i
+ити	alone	i t i
+ос	between_vowels	o s
+ос	between_consonants	o s
+ос	alone	o s
+љ	between_vowels	ʎ
+љ	between_consonants	ʎ
+љ	alone	ʎ
+ив	between_vowels	i v
+ив	between_consonants	i v
+ив	alone	i v
+ки	between_vowels	k i
+ки	between_consonants	k i
+ки	alone	k i
+ка	between_consonants	k a
+ка	alone	k a
+по	between_vowels	p o
+по	between_consonants	p o
+по	alone	p o
+ер	between_vowels	e ɾ
+ер	between_consonants	e ɾ
+ер	alone	e ɾ
+ен	between_vowels	e n
+ен	between_consonants	e n
+ен	alone	e n
+ин	between_vowels	i n
+ин	between_consonants	i n
+ин	alone	i n
+ав	between_consonants	a v
+ав	alone	a v
+ија	between_consonants	i j a
+ија	alone	i j a
+за	between_consonants	z a
+за	alone	z a
+ли	between_vowels	l i
+ли	alone	l i
+ал	alone	a l
+ет	between_vowels	e t
+ет	between_consonants	e t
+ет	alone	e t
+ко	between_vowels	k o
+ко	between_consonants	k o
+ко	alone	k o
+ро	between_vowels	ɾ o
+ро	between_consonants	ɾ o
+ро	alone	ɾ o
+ск	between_vowels	s k
+ск	between_consonants	s k
+ск	alone	s k
+ор	between_vowels	o ɾ
+ор	between_consonants	o ɾ
+ор	alone	o ɾ
+ло	between_vowels	l o
+ло	alone	l o
+не	between_vowels	n e
+не	between_consonants	n e
+не	alone	n e
+ов	between_vowels	o v
+ов	between_consonants	o v
+ов	alone	o v
+ват	between_vowels	v a t
+ват	between_consonants	v a t
+ват	alone	v a t
+ис	between_vowels	i s
+ис	between_consonants	i s
+ис	alone	i s
+во	between_vowels	v o
+во	between_consonants	v o
+во	alone	v o
+ак	between_consonants	a k
+ак	alone	a k
+ма	between_consonants	m a
+ма	alone	m a
+те	between_vowels	t e
+те	between_consonants	t e
+те	alone	t e
+иц	between_vowels	i t s
+иц	between_consonants	i t s
+иц	alone	i t s
+од	between_vowels	o d
+од	between_consonants	o d
+од	alone	o d
+х	between_vowels	x
+х	between_consonants	x
+х	alone	x
+то	between_vowels	t o
+то	between_consonants	t o
+то	alone	t o
+њ	between_vowels	ɲ
+њ	between_consonants	ɲ
+њ	alone	ɲ
+тр	between_vowels	t ɾ
+тр	between_consonants	t ɾ
+тр	alone	t ɾ
+ж	between_vowels	ʐ
+ж	between_consonants	ʐ
+ж	alone	ʐ
+да	between_consonants	d a
+да	alone	d a
+ф	between_vowels	f
+ф	between_consonants	f
+ф	alone	f
+ост	between_vowels	o s t
+ост	between_consonants	o s t
+ост	alone	o s t
+он	between_vowels	o n
+он	between_consonants	o n
+он	alone	o n
+ес	between_vowels	e s
+ес	between_consonants	e s
+ес	alone	e s
+кр	between_vowels	k ɾ
+кр	between_consonants	k ɾ
+кр	alone	k ɾ
+ца	between_consonants	t s a
+ца	alone	t s a
+из	between_vowels	i z
+из	between_consonants	i z
+из	alone	i z
+ац	between_consonants	a t s
+ац	alone	a t s
+ам	between_consonants	a m
+ам	alone	a m
+ас	between_consonants	a s
+ас	alone	a s
+ци	between_vowels	t s i
+ци	between_consonants	t s i
+ци	alone	t s i
+ик	between_vowels	i k
+ик	between_consonants	i k
+ик	alone	i k
+ски	between_vowels	s k i
+ски	between_consonants	s k i
+ски	alone	s k i
+ви	between_vowels	v i
+ви	between_consonants	v i
+ви	alone	v i
+ле	between_vowels	l e
+ле	alone	l e
+ич	between_vowels	i t ʂ
+ич	between_consonants	i t ʂ
+ич	alone	i t ʂ
+па	between_consonants	p a
+па	alone	p a
+ве	between_vowels	v e
+ве	between_consonants	v e
+ве	alone	v e
+са	between_consonants	s a
+са	alone	s a
+ол	between_vowels	o l
+ол	alone	o l
+ица	between_consonants	i t s a
+ица	alone	i t s a
+ед	between_vowels	e d
+ед	between_consonants	e d
+ед	alone	e d
+ћ	between_vowels	t ɕ
+ћ	between_consonants	t ɕ
+ћ	alone	t ɕ
+ад	between_consonants	a d
+ад	alone	a d
+ме	between_vowels	m e
+ме	between_consonants	m e
+ме	alone	m e
+ча	between_consonants	t ʂ a
+ча	alone	t ʂ a
+ир	between_vowels	i ɾ
+ир	between_consonants	i ɾ
+ир	alone	i ɾ
+ди	between_vowels	d i
+ди	between_consonants	d i
+ди	alone	d i
+ива	between_consonants	i v a
+ива	alone	i v a
+ба	between_consonants	b a
+ба	alone	b a
+до	between_vowels	d o
+до	between_consonants	d o
+до	alone	d o
+аз	between_consonants	a z
+аз	alone	a z
+ут	between_vowels	u t
+ут	between_consonants	u t
+ут	alone	u t
+ом	between_vowels	o m
+ом	between_consonants	o m
+ом	alone	o m
+оп	between_vowels	o p
+оп	between_consonants	o p
+оп	alone	o p
+рат	between_vowels	ɾ a t
+рат	between_consonants	ɾ a t
+рат	alone	ɾ a t
+ек	between_vowels	e k
+ек	between_consonants	e k
+ек	alone	e k
+ми	between_vowels	m i
+ми	between_consonants	m i
+ми	alone	m i
+от	between_vowels	o t
+от	between_consonants	o t
+от	alone	o t
+об	between_vowels	o b
+об	between_consonants	o b
+об	alone	o b
+си	between_vowels	s i
+си	between_consonants	s i
+си	alone	s i
+ел	between_vowels	e l
+ел	alone	e l
+нт	between_vowels	n t
+нт	between_consonants	n t
+нт	alone	n t
+ач	between_consonants	a t ʂ
+ач	alone	a t ʂ
+шт	between_vowels	ʂ t
+шт	between_consonants	ʂ t
+шт	alone	ʂ t
+ог	between_vowels	o ɡ
+ог	between_consonants	o ɡ
+ог	alone	o ɡ
+нос	between_vowels	n o s
+нос	between_consonants	n o s
+нос	alone	n o s
+бе	between_vowels	b e
+бе	between_consonants	b e
+бе	alone	b e
+ава	between_consonants	a v a
+ава	alone	a v a
+циј	between_vowels	t s i j
+циј	between_consonants	t s i j
+циј	alone	t s i j
+ина	between_consonants	i n a
+ина	alone	i n a
+де	between_vowels	d e
+де	between_consonants	d e
+де	alone	d e
+би	between_vowels	b i
+би	between_consonants	b i
+би	alone	b i
+пре	between_vowels	p ɾ e
+пре	between_consonants	p ɾ e
+пре	alone	p ɾ e
+еп	between_vowels	e p
+еп	between_consonants	e p
+еп	alone	e p
+ру	between_vowels	ɾ u
+ру	between_consonants	ɾ u
+ру	alone	ɾ u
+ил	between_vowels	i l
+ил	alone	i l
+им	between_vowels	i m
+им	between_consonants	i m
+им	alone	i m
+ај	between_consonants	a j
+ај	alone	a j
+го	between_vowels	ɡ o
+го	between_consonants	ɡ o
+го	alone	ɡ o
+ист	between_vowels	i s t
+ист	between_consonants	i s t
+ист	alone	i s t
+сп	between_vowels	s p
+сп	between_consonants	s p
+сп	alone	s p
+мо	between_vowels	m o
+мо	between_consonants	m o
+мо	alone	m o
+ев	between_vowels	e v
+ев	between_consonants	e v
+ев	alone	e v
+љи	between_vowels	ʎ i
+љи	between_consonants	ʎ i
+љи	alone	ʎ i
+при	between_vowels	p ɾ i
+при	between_consonants	p ɾ i
+при	alone	p ɾ i
+ез	between_vowels	e z
+ез	between_consonants	e z
+ез	alone	e z
+зи	between_vowels	z i
+зи	between_consonants	z i
+зи	alone	z i
+ије	between_vowels	i j e
+ије	between_consonants	i j e
+ије	alone	i j e
+ем	between_vowels	e m
+ем	between_consonants	e m
+ем	alone	e m
+чи	between_vowels	t ʂ i
+чи	between_consonants	t ʂ i
+чи	alone	t ʂ i
+пи	between_vowels	p i
+пи	between_consonants	p i
+пи	alone	p i
+сти	between_vowels	s t i
+сти	between_consonants	s t i
+сти	alone	s t i
+се	between_vowels	s e
+се	between_consonants	s e
+се	alone	s e
+га	between_consonants	ɡ a
+га	alone	ɡ a
+ран	between_vowels	ɾ a n
+ран	between_consonants	ɾ a n
+ран	alone	ɾ a n
+ур	between_vowels	u ɾ
+ур	between_consonants	u ɾ
+ур	alone	u ɾ
+ети	between_vowels	e t i
+ети	between_consonants	e t i
+ети	alone	e t i
+ок	between_vowels	o k
+ок	between_consonants	o k
+ок	alone	o k
+гр	between_vowels	ɡ ɾ
+гр	between_consonants	ɡ ɾ
+гр	alone	ɡ ɾ
+бо	between_vowels	b o
+бо	between_consonants	b o
+бо	alone	b o
+аб	between_consonants	a b
+аб	alone	a b
+ста	between_consonants	s t a
+ста	alone	s t a
+про	between_vowels	p ɾ o
+про	between_consonants	p ɾ o
+про	alone	p ɾ o
+ира	between_consonants	i ɾ a
+ира	alone	i ɾ a
+пе	between_vowels	p e
+пе	between_consonants	p e
+пе	alone	p e
+сл	between_vowels	s l
+сл	alone	s l
+аг	between_consonants	a ɡ
+аг	alone	a ɡ
+нс	between_vowels	n s
+нс	between_consonants	n s
+нс	alone	n s
+ља	between_consonants	ʎ a
+ља	alone	ʎ a
+тан	between_vowels	t a n
+тан	between_consonants	t a n
+тан	alone	t a n
+љив	between_vowels	ʎ i v
+љив	between_consonants	ʎ i v
+љив	alone	ʎ i v
+ња	between_consonants	ɲ a
+ња	alone	ɲ a
+ап	between_consonants	a p
+ап	alone	a p
+бр	between_vowels	b ɾ
+бр	between_consonants	b ɾ
+бр	alone	b ɾ
+аци	between_consonants	a t s i
+аци	alone	a t s i
+ник	between_vowels	n i k
+ник	between_consonants	n i k
+ник	alone	n i k
+ус	between_vowels	u s
+ус	between_consonants	u s
+ус	alone	u s
+риј	between_vowels	ɾ i j
+риј	between_consonants	ɾ i j
+риј	alone	ɾ i j
+раз	between_vowels	ɾ a z
+раз	between_consonants	ɾ a z
+раз	alone	ɾ a z
+иза	between_consonants	i z a
+иза	alone	i z a
+еш	between_vowels	e ʂ
+еш	between_consonants	e ʂ
+еш	alone	e ʂ
+тра	between_consonants	t ɾ a
+тра	alone	t ɾ a
+чк	between_vowels	t ʂ k
+чк	between_consonants	t ʂ k
+чк	alone	t ʂ k
+ша	between_consonants	ʂ a
+ша	alone	ʂ a
+бу	between_vowels	b u
+бу	between_consonants	b u
+бу	alone	b u
+ича	between_consonants	i t ʂ a
+ича	alone	i t ʂ a
+ту	between_vowels	t u
+ту	between_consonants	t u
+ту	alone	t u
+ку	between_vowels	k u
+ку	between_consonants	k u
+ку	alone	k u
+ала	between_consonants	a l a
+ала	alone	a l a
+дн	between_vowels	d n
+дн	between_consonants	d n
+дн	alone	d n
+лу	between_vowels	l u
+лу	alone	l u
+уд	between_vowels	u d
+уд	between_consonants	u d
+уд	alone	u d
+оз	between_vowels	o z
+оз	between_consonants	o z
+оз	alone	o z
+ун	between_vowels	u n
+ун	between_consonants	u n
+ун	alone	u n
+вр	between_vowels	v ɾ
+вр	between_consonants	v ɾ
+вр	alone	v ɾ
+аш	between_consonants	a ʂ
+аш	alone	a ʂ
+др	between_vowels	d ɾ
+др	between_consonants	d ɾ
+др	alone	d ɾ
+ој	between_vowels	o j
+ој	between_consonants	o j
+ој	alone	o j
+пл	between_vowels	p l
+пл	alone	p l
+ниц	between_vowels	n i t s
+ниц	between_consonants	n i t s
+ниц	alone	n i t s
+тв	between_vowels	t v
+тв	between_consonants	t v
+тв	alone	t v
+ђ	between_vowels	d ʑ
+ђ	between_consonants	d ʑ
+ђ	alone	d ʑ
+ест	between_vowels	e s t
+ест	between_consonants	e s t
+ест	alone	e s t
+рн	between_vowels	ɾ n
+рн	between_consonants	ɾ n
+рн	alone	ɾ n
+лан	between_vowels	l a n
+лан	alone	l a n
+аст	between_consonants	a s t
+аст	alone	a s t
+ова	between_consonants	o v a
+ова	alone	o v a
+чки	between_vowels	t ʂ k i
+чки	between_consonants	t ʂ k i
+чки	alone	t ʂ k i
+ани	between_consonants	a n i
+ани	alone	a n i
+ну	between_vowels	n u
+ну	between_consonants	n u
+ну	alone	n u
+ук	between_vowels	u k
+ук	between_consonants	u k
+ук	alone	u k
+ум	between_vowels	u m
+ум	between_consonants	u m
+ум	alone	u m
+али	between_consonants	a l i
+али	alone	a l i
+су	between_vowels	s u
+су	between_consonants	s u
+су	alone	s u
+ши	between_vowels	ʂ i
+ши	between_consonants	ʂ i
+ши	alone	ʂ i
+оло	between_vowels	o l o
+оло	between_consonants	o l o
+оло	alone	o l o
+ера	between_consonants	e ɾ a
+ера	alone	e ɾ a
+уп	between_vowels	u p
+уп	between_consonants	u p
+уп	alone	u p
+пу	between_vowels	p u
+пу	between_consonants	p u
+пу	alone	p u
+сн	between_vowels	s n
+сн	between_consonants	s n
+сн	alone	s n
+це	between_vowels	t s e
+це	between_consonants	t s e
+це	alone	t s e
+ара	between_consonants	a ɾ a
+ара	alone	a ɾ a
+ги	between_vowels	ɡ i
+ги	between_consonants	ɡ i
+ги	alone	ɡ i
+ид	between_vowels	i d
+ид	between_consonants	i d
+ид	alone	i d
+тн	between_vowels	t n
+тн	between_consonants	t n
+тн	alone	t n
+тич	between_vowels	t i t ʂ
+тич	between_consonants	t i t ʂ
+тич	alone	t i t ʂ
+стр	between_vowels	s t ɾ
+стр	between_consonants	s t ɾ
+стр	alone	s t ɾ
+иш	between_vowels	i ʂ
+иш	between_consonants	i ʂ
+иш	alone	i ʂ
+кт	between_vowels	k t
+кт	between_consonants	k t
+кт	alone	k t
+рс	between_vowels	ɾ s
+рс	between_consonants	ɾ s
+рс	alone	ɾ s
+чан	between_vowels	t ʂ a n
+чан	between_consonants	t ʂ a n
+чан	alone	t ʂ a n
+ље	between_vowels	ʎ e
+ље	between_consonants	ʎ e
+ље	alone	ʎ e
+гл	between_vowels	ɡ l
+гл	alone	ɡ l
+зам	between_vowels	z a m
+зам	between_consonants	z a m
+зам	alone	z a m
+св	between_vowels	s v
+св	between_consonants	s v
+св	alone	s v
+ути	between_vowels	u t i
+ути	between_consonants	u t i
+ути	alone	u t i
+ван	between_vowels	v a n
+ван	between_consonants	v a n
+ван	alone	v a n
+ика	between_consonants	i k a
+ика	alone	i k a
+ио	between_vowels	i o
+ио	between_consonants	i o
+ио	alone	i o
+рав	between_vowels	ɾ a v
+рав	between_consonants	ɾ a v
+рав	alone	ɾ a v
+зн	between_vowels	z n
+зн	between_consonants	z n
+зн	alone	z n
+ег	between_vowels	e ɡ
+ег	between_consonants	e ɡ
+ег	alone	e ɡ
+рит	between_vowels	ɾ i t
+рит	between_consonants	ɾ i t
+рит	alone	ɾ i t
+ени	between_vowels	e n i
+ени	between_consonants	e n i
+ени	alone	e n i
+вн	between_vowels	v n
+вн	between_consonants	v n
+вн	alone	v n
+ћи	between_vowels	t ɕ i
+ћи	between_consonants	t ɕ i
+ћи	alone	t ɕ i
+ана	between_consonants	a n a
+ана	alone	a n a
+ње	between_vowels	ɲ e
+ње	between_consonants	ɲ e
+ње	alone	ɲ e
+уб	between_vowels	u b
+уб	between_consonants	u b
+уб	alone	u b
+кл	between_vowels	k l
+кл	alone	k l
+че	between_vowels	t ʂ e
+че	between_consonants	t ʂ e
+че	alone	t ʂ e
+нут	between_vowels	n u t
+нут	between_consonants	n u t
+нут	alone	n u t
+ош	between_vowels	o ʂ
+ош	between_consonants	o ʂ
+ош	alone	o ʂ
+жи	between_vowels	ʐ i
+жи	between_consonants	ʐ i
+жи	alone	ʐ i
+чн	between_vowels	t ʂ n
+чн	between_consonants	t ʂ n
+чн	alone	t ʂ n
+ул	between_vowels	u l
+ул	alone	u l
+жа	between_consonants	ʐ a
+жа	alone	ʐ a
+вј	between_vowels	v j
+вј	between_consonants	v j
+вј	alone	v j
+вје	between_vowels	v j e
+вје	between_consonants	v j e
+вје	alone	v j e
+иво	between_vowels	i v o
+иво	between_consonants	i v o
+иво	alone	i v o
+уш	between_vowels	u ʂ
+уш	between_consonants	u ʂ
+уш	alone	u ʂ
+ора	between_consonants	o ɾ a
+ора	alone	o ɾ a
+ељ	between_vowels	e ʎ
+ељ	between_consonants	e ʎ
+ељ	alone	e ʎ
+ичк	between_vowels	i t ʂ k
+ичк	between_consonants	i t ʂ k
+ичк	alone	i t ʂ k
+лог	between_vowels	l o ɡ
+лог	alone	l o ɡ
+кра	between_consonants	k ɾ a
+кра	alone	k ɾ a
+ета	between_consonants	e t a
+ета	alone	e t a
+тив	between_vowels	t i v
+тив	between_consonants	t i v
+тив	alone	t i v
+сто	between_vowels	s t o
+сто	between_consonants	s t o
+сто	alone	s t o
+тво	between_vowels	t v o
+тво	between_consonants	t v o
+тво	alone	t v o
+ањ	between_consonants	a ɲ
+ањ	alone	a ɲ
+нск	between_vowels	n s k
+нск	between_consonants	n s k
+нск	alone	n s k
+шк	between_vowels	ʂ k
+шк	between_consonants	ʂ k
+шк	alone	ʂ k
+нд	between_vowels	n d
+нд	between_consonants	n d
+нд	alone	n d
+ент	between_vowels	e n t
+ент	between_consonants	e n t
+ент	alone	e n t
+ип	between_vowels	i p
+ип	between_consonants	i p
+ип	alone	i p
+ари	between_consonants	a ɾ i
+ари	alone	a ɾ i
+тат	between_vowels	t a t
+тат	between_consonants	t a t
+тат	alone	t a t
+ови	between_vowels	o v i
+ови	between_consonants	o v i
+ови	alone	o v i
+уз	between_vowels	u z
+уз	between_consonants	u z
+уз	alone	u z
+фи	between_vowels	f i
+фи	between_consonants	f i
+фи	alone	f i
+тер	between_vowels	t e ɾ
+тер	between_consonants	t e ɾ
+тер	alone	t e ɾ
+њи	between_vowels	ɲ i
+њи	between_consonants	ɲ i
+њи	alone	ɲ i
+ант	between_consonants	a n t
+ант	alone	a n t
+они	between_vowels	o n i
+они	between_consonants	o n i
+они	alone	o n i
+јет	between_vowels	j e t
+јет	between_consonants	j e t
+јет	alone	j e t
+тит	between_vowels	t i t
+тит	between_consonants	t i t
+тит	alone	t i t
+лн	between_vowels	l n
+лн	alone	l n
+ери	between_vowels	e ɾ i
+ери	between_consonants	e ɾ i
+ери	alone	e ɾ i
+рас	between_vowels	ɾ a s
+рас	between_consonants	ɾ a s
+рас	alone	ɾ a s
+зо	between_vowels	z o
+зо	between_consonants	z o
+зо	alone	z o
+рт	between_vowels	ɾ t
+рт	between_consonants	ɾ t
+рт	alone	ɾ t
+ред	between_vowels	ɾ e d
+ред	between_consonants	ɾ e d
+ред	alone	ɾ e d
+гра	between_consonants	ɡ ɾ a
+гра	alone	ɡ ɾ a
+вит	between_vowels	v i t
+вит	between_consonants	v i t
+вит	alone	v i t
+еч	between_vowels	e t ʂ
+еч	between_consonants	e t ʂ
+еч	alone	e t ʂ
+дан	between_vowels	d a n
+дан	between_consonants	d a n
+дан	alone	d a n
+кри	between_vowels	k ɾ i
+кри	between_consonants	k ɾ i
+кри	alone	k ɾ i
+лит	between_vowels	l i t
+лит	alone	l i t
+тор	between_vowels	t o ɾ
+тор	between_consonants	t o ɾ
+тор	alone	t o ɾ
+јед	between_vowels	j e d
+јед	between_consonants	j e d
+јед	alone	j e d
+му	between_vowels	m u
+му	between_consonants	m u
+му	alone	m u
+јер	between_vowels	j e ɾ
+јер	between_consonants	j e ɾ
+јер	alone	j e ɾ
+нит	between_vowels	n i t
+нит	between_consonants	n i t
+нит	alone	n i t
+иг	between_vowels	i ɡ
+иг	between_consonants	i ɡ
+иг	alone	i ɡ
+ео	between_vowels	e o
+ео	between_consonants	e o
+ео	alone	e o
+вер	between_vowels	v e ɾ
+вер	between_consonants	v e ɾ
+вер	alone	v e ɾ
+ха	between_consonants	x a
+ха	alone	x a
+ори	between_vowels	o ɾ i
+ори	between_consonants	o ɾ i
+ори	alone	o ɾ i
+уч	between_vowels	u t ʂ
+уч	between_consonants	u t ʂ
+уч	alone	u t ʂ
+ави	between_consonants	a v i
+ави	alone	a v i
+ећ	between_vowels	e t ɕ
+ећ	between_consonants	e t ɕ
+ећ	alone	e t ɕ
+ду	between_vowels	d u
+ду	between_consonants	d u
+ду	alone	d u
+кат	between_vowels	k a t
+кат	between_consonants	k a t
+кат	alone	k a t
+три	between_vowels	t ɾ i
+три	between_consonants	t ɾ i
+три	alone	t ɾ i
+пра	between_consonants	p ɾ a
+пра	alone	p ɾ a
+неп	between_vowels	n e p
+неп	between_consonants	n e p
+неп	alone	n e p
+мп	between_vowels	m p
+мп	between_consonants	m p
+мп	alone	m p
+зв	between_vowels	z v
+зв	between_consonants	z v
+зв	alone	z v
+рк	between_vowels	ɾ k
+рк	between_consonants	ɾ k
+рк	alone	ɾ k
+пос	between_vowels	p o s
+пос	between_consonants	p o s
+пос	alone	p o s
+ено	between_vowels	e n o
+ено	between_consonants	e n o
+ено	alone	e n o
+дит	between_vowels	d i t
+дит	between_consonants	d i t
+дит	alone	d i t
+мен	between_vowels	m e n
+мен	between_consonants	m e n
+мен	alone	m e n
+со	between_vowels	s o
+со	between_consonants	s o
+со	alone	s o
+уг	between_vowels	u ɡ
+уг	between_consonants	u ɡ
+уг	alone	u ɡ
+см	between_vowels	s m
+см	between_consonants	s m
+см	alone	s m
+ств	between_vowels	s t v
+ств	between_consonants	s t v
+ств	alone	s t v
+ољ	between_vowels	o ʎ
+ољ	between_consonants	o ʎ
+ољ	alone	o ʎ
+ењ	between_vowels	e ɲ
+ењ	between_consonants	e ɲ
+ењ	alone	e ɲ
+анс	between_consonants	a n s
+анс	alone	a n s
+тин	between_vowels	t i n
+тин	between_consonants	t i n
+тин	alone	t i n
+ау	between_consonants	a u
+ау	alone	a u
+ада	between_consonants	a d a
+ада	alone	a d a
+бл	between_vowels	b l
+бл	alone	b l
+рис	between_vowels	ɾ i s
+рис	between_consonants	ɾ i s
+рис	alone	ɾ i s
+кон	between_vowels	k o n
+кон	between_consonants	k o n
+кон	alone	k o n
+кс	between_vowels	k s
+кс	between_consonants	k s
+кс	alone	k s
+хо	between_vowels	x o
+хо	between_consonants	x o
+хо	alone	x o
+нк	between_vowels	n k
+нк	between_consonants	n k
+нк	alone	n k
+нац	between_vowels	n a t s
+нац	between_consonants	n a t s
+нац	alone	n a t s
+дно	between_vowels	d n o
+дно	between_consonants	d n o
+дно	alone	d n o
+оли	between_vowels	o l i
+оли	between_consonants	o l i
+оли	alone	o l i
+под	between_vowels	p o d
+под	between_consonants	p o d
+под	alone	p o d
+ув	between_vowels	u v
+ув	between_consonants	u v
+ув	alone	u v
+аж	between_consonants	a ʐ
+аж	alone	a ʐ
+ше	between_vowels	ʂ e
+ше	between_consonants	ʂ e
+ше	alone	ʂ e
+јс	between_vowels	j s
+јс	between_consonants	j s
+јс	alone	j s
+зб	between_vowels	z b
+зб	between_consonants	z b
+зб	alone	z b
+она	between_consonants	o n a
+она	alone	o n a
+ож	between_vowels	o ʐ
+ож	between_consonants	o ʐ
+ож	alone	o ʐ
+јат	between_vowels	j a t
+јат	between_consonants	j a t
+јат	alone	j a t
+ћа	between_consonants	t ɕ a
+ћа	alone	t ɕ a
+рет	between_vowels	ɾ e t
+рет	between_consonants	ɾ e t
+рет	alone	ɾ e t
+ман	between_vowels	m a n
+ман	between_consonants	m a n
+ман	alone	m a n
+оч	between_vowels	o t ʂ
+оч	between_consonants	o t ʂ
+оч	alone	o t ʂ
+мј	between_vowels	m j
+мј	between_consonants	m j
+мј	alone	m j
+еб	between_vowels	e b
+еб	between_consonants	e b
+еб	alone	e b
+лов	between_vowels	l o v
+лов	alone	l o v
+ах	between_consonants	a x
+ах	alone	a x
+мје	between_vowels	m j e
+мје	between_consonants	m j e
+мје	alone	m j e
+зд	between_vowels	z d
+зд	between_consonants	z d
+зд	alone	z d
+чно	between_vowels	t ʂ n o
+чно	between_consonants	t ʂ n o
+чно	alone	t ʂ n o
+чар	between_vowels	t ʂ a ɾ
+чар	between_consonants	t ʂ a ɾ
+чар	alone	t ʂ a ɾ
+рен	between_vowels	ɾ e n
+рен	between_consonants	ɾ e n
+рен	alone	ɾ e n
+вар	between_vowels	v a ɾ
+вар	between_consonants	v a ɾ
+вар	alone	v a ɾ
+тар	between_vowels	t a ɾ
+тар	between_consonants	t a ɾ
+тар	alone	t a ɾ
+мат	between_vowels	m a t
+мат	between_consonants	m a t
+мат	alone	m a t
+гу	between_vowels	ɡ u
+гу	between_consonants	ɡ u
+гу	alone	ɡ u
+еда	between_consonants	e d a
+еда	alone	e d a
+ић	between_vowels	i t ɕ
+ић	between_consonants	i t ɕ
+ић	alone	i t ɕ
+уж	between_vowels	u ʐ
+уж	between_consonants	u ʐ
+уж	alone	u ʐ
+спо	between_vowels	s p o
+спо	between_consonants	s p o
+спо	alone	s p o
+рм	between_vowels	ɾ m
+рм	between_consonants	ɾ m
+рм	alone	ɾ m
+тро	between_vowels	t ɾ o
+тро	between_consonants	t ɾ o
+тро	alone	t ɾ o
+шта	between_consonants	ʂ t a
+шта	alone	ʂ t a
+ато	between_consonants	a t o
+ато	alone	a t o
+нич	between_vowels	n i t ʂ
+нич	between_consonants	n i t ʂ
+нич	alone	n i t ʂ
+лно	between_vowels	l n o
+лно	alone	l n o
+рад	between_vowels	ɾ a d
+рад	between_consonants	ɾ a d
+рад	alone	ɾ a d
+ели	between_vowels	e l i
+ели	between_consonants	e l i
+ели	alone	e l i
+нта	between_consonants	n t a
+нта	alone	n t a
+алн	between_consonants	a l n
+алн	alone	a l n
+ињ	between_vowels	i ɲ
+ињ	between_consonants	i ɲ
+ињ	alone	i ɲ
+дв	between_vowels	d v
+дв	between_consonants	d v
+дв	alone	d v
+лат	between_vowels	l a t
+лат	alone	l a t
+еж	between_vowels	e ʐ
+еж	between_consonants	e ʐ
+еж	alone	e ʐ
+љу	between_vowels	ʎ u
+љу	between_consonants	ʎ u
+љу	alone	ʎ u
+рес	between_vowels	ɾ e s
+рес	between_consonants	ɾ e s
+рес	alone	ɾ e s
+нал	between_vowels	n a l
+нал	alone	n a l
+тк	between_vowels	t k
+тк	between_consonants	t k
+тк	alone	t k
+јск	between_vowels	j s k
+јск	between_consonants	j s k
+јск	alone	j s k
+чит	between_vowels	t ʂ i t
+чит	between_consonants	t ʂ i t
+чит	alone	t ʂ i t
+оди	between_vowels	o d i
+оди	between_consonants	o d i
+оди	alone	o d i
+мет	between_vowels	m e t
+мет	between_consonants	m e t
+мет	alone	m e t
+ово	between_vowels	o v o
+ово	between_consonants	o v o
+ово	alone	o v o
+пат	between_vowels	p a t
+пат	between_consonants	p a t
+пат	alone	p a t
+пор	between_vowels	p o ɾ
+пор	between_consonants	p o ɾ
+пор	alone	p o ɾ
+кре	between_vowels	k ɾ e
+кре	between_consonants	k ɾ e
+кре	alone	k ɾ e
+рск	between_vowels	ɾ s k
+рск	between_consonants	ɾ s k
+рск	alone	ɾ s k
+гиј	between_vowels	ɡ i j
+гиј	between_consonants	ɡ i j
+гиј	alone	ɡ i j
+вно	between_vowels	v n o
+вно	between_consonants	v n o
+вно	alone	v n o
+иб	between_vowels	i b
+иб	between_consonants	i b
+иб	alone	i b
+зл	between_vowels	z l
+зл	alone	z l
+рив	between_vowels	ɾ i v
+рив	between_consonants	ɾ i v
+рив	alone	ɾ i v
+рно	between_vowels	ɾ n o
+рно	between_consonants	ɾ n o
+рно	alone	ɾ n o
+без	between_vowels	b e z
+без	between_consonants	b e z
+без	alone	b e z
+тав	between_vowels	t a v
+тав	between_consonants	t a v
+тав	alone	t a v
+вос	between_vowels	v o s
+вос	between_consonants	v o s
+вос	alone	v o s
+ила	between_consonants	i l a
+ила	alone	i l a
+ичн	between_vowels	i t ʂ n
+ичн	between_consonants	i t ʂ n
+ичн	alone	i t ʂ n
+ком	between_vowels	k o m
+ком	between_consonants	k o m
+ком	alone	k o m
+ита	between_consonants	i t a
+ита	alone	i t a
+бес	between_vowels	b e s
+бес	between_consonants	b e s
+бес	alone	b e s
+ода	between_consonants	o d a
+ода	alone	o d a
+фе	between_vowels	f e
+фе	between_consonants	f e
+фе	alone	f e
+же	between_vowels	ʐ e
+же	between_consonants	ʐ e
+же	alone	ʐ e
+ади	between_consonants	a d i
+ади	alone	a d i
+сла	between_consonants	s l a
+сла	alone	s l a
+тал	between_vowels	t a l
+тал	alone	t a l
+оги	between_vowels	o ɡ i
+оги	between_consonants	o ɡ i
+оги	alone	o ɡ i
+гла	between_consonants	ɡ l a
+гла	alone	ɡ l a
+тно	between_vowels	t n o
+тно	between_consonants	t n o
+тно	alone	t n o
+уст	between_vowels	u s t
+уст	between_consonants	u s t
+уст	alone	u s t
+зе	between_vowels	z e
+зе	between_consonants	z e
+зе	alone	z e
+едн	between_vowels	e d n
+едн	between_consonants	e d n
+едн	alone	e d n
+лиј	between_vowels	l i j
+лиј	alone	l i j
+еле	between_vowels	e l e
+еле	between_consonants	e l e
+еле	alone	e l e
+фа	between_consonants	f a
+фа	alone	f a
+лав	between_vowels	l a v
+лав	alone	l a v
+ков	between_vowels	k o v
+ков	between_consonants	k o v
+ков	alone	k o v
+дј	between_vowels	d j
+дј	between_consonants	d j
+дј	alone	d j
+ште	between_vowels	ʂ t e
+ште	between_consonants	ʂ t e
+ште	alone	ʂ t e
+лиз	between_vowels	l i z
+лиз	alone	l i z
+нц	between_vowels	n t s
+нц	between_consonants	n t s
+нц	alone	n t s
+ите	between_vowels	i t e
+ите	between_consonants	i t e
+ите	alone	i t e
+аф	between_consonants	a f
+аф	alone	a f
+нат	between_vowels	n a t
+нат	between_consonants	n a t
+нат	alone	n a t
+тни	between_vowels	t n i
+тни	between_consonants	t n i
+тни	alone	t n i
+ура	between_consonants	u ɾ a
+ура	alone	u ɾ a
+јан	between_vowels	j a n
+јан	between_consonants	j a n
+јан	alone	j a n
+сј	between_vowels	s j
+сј	between_consonants	s j
+сј	alone	s j
+еј	between_vowels	e j
+еј	between_consonants	e j
+еј	alone	e j
+ке	between_vowels	k e
+ке	between_consonants	k e
+ке	alone	k e
+сно	between_vowels	s n o
+сно	between_consonants	s n o
+сно	alone	s n o
+џ	between_vowels	d ʐ
+џ	between_consonants	d ʐ
+џ	alone	d ʐ
+ска	between_consonants	s k a
+ска	alone	s k a
+оми	between_vowels	o m i
+оми	between_consonants	o m i
+оми	alone	o m i
+еди	between_vowels	e d i
+еди	between_consonants	e d i
+еди	alone	e d i
+пс	between_vowels	p s
+пс	between_consonants	p s
+пс	alone	p s
+хи	between_vowels	x i
+хи	between_consonants	x i
+хи	alone	x i
+ева	between_consonants	e v a
+ева	alone	e v a
+зг	between_vowels	z ɡ
+зг	between_consonants	z ɡ
+зг	alone	z ɡ
+лац	between_vowels	l a t s
+лац	alone	l a t s
+аво	between_consonants	a v o
+аво	alone	a v o
+фо	between_vowels	f o
+фо	between_consonants	f o
+фо	alone	f o
+епр	between_vowels	e p ɾ
+епр	between_consonants	e p ɾ
+епр	alone	e p ɾ
+мер	between_vowels	m e ɾ
+мер	between_consonants	m e ɾ
+мер	alone	m e ɾ
+ове	between_vowels	o v e
+ове	between_consonants	o v e
+ове	alone	o v e
+кв	between_vowels	k v
+кв	between_consonants	k v
+кв	alone	k v
+дни	between_vowels	d n i
+дни	between_consonants	d n i
+дни	alone	d n i
+бра	between_consonants	b ɾ a
+бра	alone	b ɾ a
+јес	between_vowels	j e s
+јес	between_consonants	j e s
+јес	alone	j e s
+лас	between_vowels	l a s
+лас	alone	l a s
+аја	between_consonants	a j a
+аја	alone	a j a
+пов	between_vowels	p o v
+пов	between_consonants	p o v
+пов	alone	p o v
+ако	between_consonants	a k o
+ако	alone	a k o
+ата	between_consonants	a t a
+ата	alone	a t a
+еу	between_vowels	e u
+еу	between_consonants	e u
+еу	alone	e u
+ома	between_consonants	o m a
+ома	alone	o m a
+иња	between_consonants	i ɲ a
+иња	alone	i ɲ a
+дат	between_vowels	d a t
+дат	between_consonants	d a t
+дат	alone	d a t
+пла	between_consonants	p l a
+пла	alone	p l a
+вљ	between_vowels	v ʎ
+вљ	between_consonants	v ʎ
+вљ	alone	v ʎ
+пер	between_vowels	p e ɾ
+пер	between_consonants	p e ɾ
+пер	alone	p e ɾ
+нти	between_vowels	n t i
+нти	between_consonants	n t i
+нти	alone	n t i
+рв	between_vowels	ɾ v
+рв	between_consonants	ɾ v
+рв	alone	ɾ v
+ало	between_consonants	a l o
+ало	alone	a l o
+вор	between_vowels	v o ɾ
+вор	between_consonants	v o ɾ
+вор	alone	v o ɾ
+ици	between_vowels	i t s i
+ици	between_consonants	i t s i
+ици	alone	i t s i
+ано	between_consonants	a n o
+ано	alone	a n o
+нг	between_vowels	n ɡ
+нг	between_consonants	n ɡ
+нг	alone	n ɡ
+рка	between_consonants	ɾ k a
+рка	alone	ɾ k a
+ће	between_vowels	t ɕ e
+ће	between_consonants	t ɕ e
+ће	alone	t ɕ e
+ијс	between_vowels	i j s
+ијс	between_consonants	i j s
+ијс	alone	i j s
+рд	between_vowels	ɾ d
+рд	between_consonants	ɾ d
+рд	alone	ɾ d
+зан	between_vowels	z a n
+зан	between_consonants	z a n
+зан	alone	z a n
+гов	between_vowels	ɡ o v
+гов	between_consonants	ɡ o v
+гов	alone	ɡ o v
+ром	between_vowels	ɾ o m
+ром	between_consonants	ɾ o m
+ром	alone	ɾ o m
+ју	between_vowels	j u
+ју	between_consonants	j u
+ју	alone	j u
+ге	between_vowels	ɡ e
+ге	between_consonants	ɡ e
+ге	alone	ɡ e
+ион	between_vowels	i o n
+ион	between_consonants	i o n
+ион	alone	i o n
+дје	between_vowels	d j e
+дје	between_consonants	d j e
+дје	alone	d j e
+вод	between_vowels	v o d
+вод	between_consonants	v o d
+вод	alone	v o d
+аљ	between_consonants	a ʎ
+аљ	alone	a ʎ
+шти	between_vowels	ʂ t i
+шти	between_consonants	ʂ t i
+шти	alone	ʂ t i
+ини	between_vowels	i n i
+ини	between_consonants	i n i
+ини	alone	i n i
+шки	between_vowels	ʂ k i
+шки	between_consonants	ʂ k i
+шки	alone	ʂ k i
+тре	between_vowels	t ɾ e
+тре	between_consonants	t ɾ e
+тре	alone	t ɾ e
+ама	between_consonants	a m a
+ама	alone	a m a
+ача	between_consonants	a t ʂ a
+ача	alone	a t ʂ a
+ела	between_consonants	e l a
+ела	alone	e l a
+или	between_vowels	i l i
+или	between_consonants	i l i
+или	alone	i l i
+опо	between_vowels	o p o
+опо	between_consonants	o p o
+опо	alone	o p o
+зат	between_vowels	z a t
+зат	between_consonants	z a t
+зат	alone	z a t
+вен	between_vowels	v e n
+вен	between_consonants	v e n
+вен	alone	v e n
+лиц	between_vowels	l i t s
+лиц	alone	l i t s
+епо	between_vowels	e p o
+епо	between_consonants	e p o
+епо	alone	e p o
+ји	between_vowels	j i
+ји	between_consonants	j i
+ји	alone	j i
+сје	between_vowels	s j e
+сје	between_consonants	s j e
+сје	alone	s j e
+ена	between_consonants	e n a
+ена	alone	e n a
+ниј	between_vowels	n i j
+ниј	between_consonants	n i j
+ниј	alone	n i j
+ект	between_vowels	e k t
+ект	between_consonants	e k t
+ект	alone	e k t
+род	between_vowels	ɾ o d
+род	between_consonants	ɾ o d
+род	alone	ɾ o d
+зм	between_vowels	z m
+зм	between_consonants	z m
+зм	alone	z m
+еза	between_consonants	e z a
+еза	alone	e z a
+нар	between_vowels	n a ɾ
+нар	between_consonants	n a ɾ
+нар	alone	n a ɾ
+аза	between_consonants	a z a
+аза	alone	a z a
+над	between_vowels	n a d
+над	between_consonants	n a d
+над	alone	n a d
+нас	between_vowels	n a s
+нас	between_consonants	n a s
+нас	alone	n a s
+пар	between_vowels	p a ɾ
+пар	between_consonants	p a ɾ
+пар	alone	p a ɾ
+рин	between_vowels	ɾ i n
+рин	between_consonants	ɾ i n
+рин	alone	ɾ i n
+рац	between_vowels	ɾ a t s
+рац	between_consonants	ɾ a t s
+рац	alone	ɾ a t s
+кор	between_vowels	k o ɾ
+кор	between_consonants	k o ɾ
+кор	alone	k o ɾ
+реп	between_vowels	ɾ e p
+реп	between_consonants	ɾ e p
+реп	alone	ɾ e p
+ров	between_vowels	ɾ o v
+ров	between_consonants	ɾ o v
+ров	alone	ɾ o v
+кар	between_vowels	k a ɾ
+кар	between_consonants	k a ɾ
+кар	alone	k a ɾ
+екс	between_vowels	e k s
+екс	between_consonants	e k s
+екс	alone	e k s
+так	between_vowels	t a k
+так	between_consonants	t a k
+так	alone	t a k
+кан	between_vowels	k a n
+кан	between_consonants	k a n
+кан	alone	k a n
+еро	between_vowels	e ɾ o
+еро	between_consonants	e ɾ o
+еро	alone	e ɾ o
+аме	between_consonants	a m e
+аме	alone	a m e
+лет	between_vowels	l e t
+лет	alone	l e t
+пт	between_vowels	p t
+пт	between_consonants	p t
+пт	alone	p t
+иск	between_vowels	i s k
+иск	between_consonants	i s k
+иск	alone	i s k
+има	between_consonants	i m a
+има	alone	i m a
+оно	between_vowels	o n o
+оно	between_consonants	o n o
+оно	alone	o n o
+оба	between_consonants	o b a
+оба	alone	o b a
+ср	between_vowels	s ɾ
+ср	between_consonants	s ɾ
+ср	alone	s ɾ
+ере	between_vowels	e ɾ e
+ере	between_consonants	e ɾ e
+ере	alone	e ɾ e
+зу	between_vowels	z u
+зу	between_consonants	z u
+зу	alone	z u
+ачи	between_consonants	a t ʂ i
+ачи	alone	a t ʂ i
+тен	between_vowels	t e n
+тен	between_consonants	t e n
+тен	alone	t e n
+јен	between_vowels	j e n
+јен	between_consonants	j e n
+јен	alone	j e n
+нов	between_vowels	n o v
+нов	between_consonants	n o v
+нов	alone	n o v
+пот	between_vowels	p o t
+пот	between_consonants	p o t
+пот	alone	p o t
+лис	between_vowels	l i s
+лис	alone	l i s
+ола	between_consonants	o l a
+ола	alone	o l a
+јев	between_vowels	j e v
+јев	between_consonants	j e v
+јев	alone	j e v
+обр	between_vowels	o b ɾ
+обр	between_consonants	o b ɾ
+обр	alone	o b ɾ
+уда	between_consonants	u d a
+уда	alone	u d a
+тељ	between_vowels	t e ʎ
+тељ	between_consonants	t e ʎ
+тељ	alone	t e ʎ
+јел	between_vowels	j e l
+јел	alone	j e l
+оти	between_vowels	o t i
+оти	between_consonants	o t i
+оти	alone	o t i
+рни	between_vowels	ɾ n i
+рни	between_consonants	ɾ n i
+рни	alone	ɾ n i
+ђа	between_consonants	d ʑ a
+ђа	alone	d ʑ a
+ате	between_consonants	a t e
+ате	alone	a t e
+вин	between_vowels	v i n
+вин	between_consonants	v i n
+вин	alone	v i n
+нин	between_vowels	n i n
+нин	between_consonants	n i n
+нин	alone	n i n
+кти	between_vowels	k t i
+кти	between_consonants	k t i
+кти	alone	k t i
+кол	between_vowels	k o l
+кол	alone	k o l
+оћ	between_vowels	o t ɕ
+оћ	between_consonants	o t ɕ
+оћ	alone	o t ɕ
+опа	between_consonants	o p a
+опа	alone	o p a
+осл	between_vowels	o s l
+осл	alone	o s l
+рем	between_vowels	ɾ e m
+рем	between_consonants	ɾ e m
+рем	alone	ɾ e m
+ака	between_consonants	a k a
+ака	alone	a k a
+оза	between_consonants	o z a
+оза	alone	o z a
+ело	between_vowels	e l o
+ело	between_consonants	e l o
+ело	alone	e l o
+сни	between_vowels	s n i
+сни	between_consonants	s n i
+сни	alone	s n i
+арс	between_consonants	a ɾ s
+арс	alone	a ɾ s
+бит	between_vowels	b i t
+бит	between_consonants	b i t
+бит	alone	b i t
+сте	between_vowels	s t e
+сте	between_consonants	s t e
+сте	alone	s t e
+тс	between_vowels	t s
+тс	between_consonants	t s
+тс	alone	t s
+тет	between_vowels	t e t
+тет	between_consonants	t e t
+тет	alone	t e t
+рим	between_vowels	ɾ i m
+рим	between_consonants	ɾ i m
+рим	alone	ɾ i m
+ишт	between_vowels	i ʂ t
+ишт	between_consonants	i ʂ t
+ишт	alone	i ʂ t
+лин	between_vowels	l i n
+лин	alone	l i n
+лик	between_vowels	l i k
+лик	alone	l i k
+дс	between_vowels	d s
+дс	between_consonants	d s
+дс	alone	d s
+јн	between_vowels	j n
+јн	between_consonants	j n
+јн	alone	j n
+јеш	between_vowels	j e ʂ
+јеш	between_consonants	j e ʂ
+јеш	alone	j e ʂ
+ота	between_consonants	o t a
+ота	alone	o t a
+вац	between_vowels	v a t s
+вац	between_consonants	v a t s
+вац	alone	v a t s
+ђи	between_vowels	d ʑ i
+ђи	between_consonants	d ʑ i
+ђи	alone	d ʑ i
+ерн	between_vowels	e ɾ n
+ерн	between_consonants	e ɾ n
+ерн	alone	e ɾ n
+оби	between_vowels	o b i
+оби	between_consonants	o b i
+оби	alone	o b i
+нес	between_vowels	n e s
+нес	between_consonants	n e s
+нес	alone	n e s
+ачк	between_consonants	a t ʂ k
+ачк	alone	a t ʂ k
+рљ	between_vowels	ɾ ʎ
+рљ	between_consonants	ɾ ʎ
+рљ	alone	ɾ ʎ
+тур	between_vowels	t u ɾ
+тур	between_consonants	t u ɾ
+тур	alone	t u ɾ
+вни	between_vowels	v n i
+вни	between_consonants	v n i
+вни	alone	v n i
+тик	between_vowels	t i k
+тик	between_consonants	t i k
+тик	alone	t i k
+вет	between_vowels	v e t
+вет	between_consonants	v e t
+вет	alone	v e t
+зна	between_consonants	z n a
+зна	alone	z n a
+огр	between_vowels	o ɡ ɾ
+огр	between_consonants	o ɡ ɾ
+огр	alone	o ɡ ɾ
+ито	between_vowels	i t o
+ито	between_consonants	i t o
+ито	alone	i t o
+рез	between_vowels	ɾ e z
+рез	between_consonants	ɾ e z
+рез	alone	ɾ e z
+ађ	between_consonants	a d ʑ
+ађ	alone	a d ʑ
+аго	between_consonants	a ɡ o
+аго	alone	a ɡ o
+рал	between_vowels	ɾ a l
+рал	alone	ɾ a l

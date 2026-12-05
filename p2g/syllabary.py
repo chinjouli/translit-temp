@@ -60,6 +60,24 @@ def _absorbed(phones, k):
 
 
 @lru_cache(maxsize=None)
+def _epitran(code):
+    return epitran.Epitran(code)
+
+
+def key(code, spelling):
+    """A syllable's phones: epitran of the spelling, table.txt rules, glides
+    normalized (ㄍㄨㄛ kʊɔ -> kwɔ)."""
+    ipa = unicodedata.normalize("NFD", _epitran(code).transliterate(spelling))
+    table = _table(code)  # rules are NFD (ç = c + cedilla)
+    return glides(segments(table.apply(ipa) if table else ipa), onglide=True)
+
+
+@lru_cache(maxsize=None)
+def _table(code):
+    return _rules(DATA / code / "table.txt")
+
+
+@lru_cache(maxsize=None)
 def _feature_cost(a, b):
     if FT.seg_known(a) and FT.seg_known(b):
         return min(1.0, DST.weighted_feature_edit_distance(a, b) / 4)
@@ -82,14 +100,10 @@ class Syllabary:
         self.unglide = cost.get("unglide", 0.3)  # input glide -> syllable vowel
         self.glide_onset = cost.get("glide_onset", 0.01)  # ties: ㄌㄞ ㄛ, not ㄌㄚ ㄧㄛ
         self.epenthetic = cfg.get("epenthetic", {})
-        self.target, table = Target(code), _rules(folder / "table.txt")
-        epi = epitran.Epitran(code)
+        self.target = Target(code)
         self.syllables = {}  # syllable phones -> spelling
         for spelling in (folder / "syllables.txt").read_text(encoding="utf-8").split():
-            ipa = epi.transliterate(spelling)
-            ipa = unicodedata.normalize("NFD", ipa)  # rules are NFD (ç = c + cedilla)
-            ipa = table.apply(ipa) if table else ipa
-            self.syllables.setdefault(glides(segments(ipa), onglide=True), spelling)
+            self.syllables.setdefault(key(code, spelling), spelling)
         self.known = {p for k in self.syllables for p in k}
         self.offglides = {(a, b) for k in self.syllables for a, b in zip(k, k[1:])
                           if is_vowel(a) and b in HIGH.values()}

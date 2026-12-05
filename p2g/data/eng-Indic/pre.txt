@@ -1,0 +1,6 @@
+% Indic romanization rules on the IPA (eng-Indic): ऋ = ri (कृपया kripya)
+r̩ -> rɪ / _
+% ŋ is ng unless k g follow (বাংলা bangla; गंगा ganga, not gangga)
+ŋ -> ŋɡ / _ (?![kɡ])
+% a word-final long ā is written single (खाना khaana, झरना jharna; राही raahi keeps aa)
+aː -> a / _ #

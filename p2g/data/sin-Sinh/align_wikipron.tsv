@@ -1,183 +1,403 @@
 phones	letters	context	count
-v	ව	V_V	13
-aː	ා	C_#	12
-u	ු	C_C	7
-n a	න	V_C	6
-n e	න	V_C	5
-aː	ා	C_C	4
-r a	ර	V_#	4
-m a	ම	#_C	4
-v e	ව	V_#	4
-j a	ය	V_#	4
-j e	ය	V_#	4
-a	න	C_C	3
-p	ප	#_V	3
-d a	ද	#_C	3
-v e	ව	V_C	3
-p a	ප	#_C	3
+aː	ා	C_#	68
+i	ි	C_C	59
+v	ව	V_V	58
+u	ු	C_C	57
+n a	න	V_C	35
+r	ර	V_V	25
+aː	ා	C_C	19
+n e	න	V_C	19
+j e	ය	V_#	19
+v e	ව	V_#	16
+u	ු	C_#	16
+r a	ර	V_#	14
+a	අ	#_C	14
+p	ප	#_V	10
+j a	ය	V_#	10
+k	ක	#_V	10
+i	ි	C_#	9
+r e	ර	V_C	9
+b a	බ	#_C	8
+v e	ව	V_C	8
+n	න	V_V	8
+r a	ර	V_C	7
+m a	ම	#_C	7
+p	ප	V_V	7
+d a	ද	#_C	7
+k a	ක	#_C	7
+r	ර	#_V	7
+j	ය	V_V	6
+l e	ල	V_#	6
+ɡ a	ග	#_C	6
+v a	ව	V_#	6
+v a	ව	#_C	6
+s	ස	#_V	6
+m	ම	#_V	6
+p a	ප	#_C	6
+k e	ක	#_C	6
+n	ණ	V_V	6
+h	හ	V_V	5
+l a	ල	V_#	5
+l	ල	V_V	5
+t	ත	#_V	5
+k	ක	V_V	5
+t	ත	C_V	4
+k o	කො	#_C	4
+p a	ප	V_C	4
+h	හ	#_V	4
+h a	හ	V_C	4
+m e	ම	V_#	4
+n a	න	V_#	4
+v a	ව	V_C	4
+v	ව	#_V	4
+m e	ම	#_C	4
+ɡ i	ගි	#_C	4
+s	ස්	V_C	3
+s e	ස	#_C	3
+t e	ත	V_#	3
+n	න	#_V	3
+j a	ය	V_C	3
+t a	ත	V_#	3
+e	ෙ	C_C	3
+p	ප	C_V	3
+aː	ආ	#_C	3
+n e	න	V_#	3
+p	ප්	V_C	3
+ʈ i	ටි	V_C	3
+s	ස	V_V	3
+d	ද	#_V	3
+k æ	කැ	#_C	3
+h e	හ	V_C	3
+s e	ස	V_C	3
+ʈ e	ට	V_#	3
+t a	ත	#_C	3
+d	ද	V_V	3
+p e	ප	#_C	3
+k	ක	C_V	3
+l e	ල	V_C	3
 h e	හ	#_C	2
-a n	ර	C_V	2
+ɡ e	ඟ	V_#	2
+e k	එ	#_C	2
 h æ	හැ	V_#	2
-s e	ස	#_C	2
+e t	ත්	C_C	2
 p e	ප	V_C	2
-ŋ e	ත	V_#	2
-l e	ල	V_#	2
-a r	අ	#_V	2
-j a	ය	V_C	2
-t a	ත	V_#	2
-k a	ක	#_C	2
-p i	පි	V_C	2
-l a	ල	V_#	2
-n e	න	V_#	2
-ɭ u	ළු	V_#	2
-l l	ල්	V_V	2
-n a	න	V_#	2
-a	ය	C_#	2
+ɖ a	ඩ	V_C	2
+u p	උප	#_V	2
+s e	සෙ	#_C	2
+d e	ද	V_C	2
+ɭ a	ළ	V_#	2
+ʈ u	ටු	V_C	2
+u ɭ	ුළ	C_V	2
+l	ුල්	V_C	2
+l a	ල	C_#	2
+r æ	රැ	#_C	2
+e n	න්	C_#	2
+j e	ය	V_C	2
+d e	ද	#_C	2
+r e	ර	V_#	2
+n e	න	#_C	2
+h a	හ	#_C	2
+k	ක	V_C	2
+d i	ඳි	V_C	2
+ʈ a	ට	V_#	2
+e	එ	#_C	2
+h e	හ	V_#	2
+k e	ක	V_#	2
+ɡ e	ග	#_C	2
+l a	ල	#_C	2
+b a	බ	V_C	2
+ɡ e	ග	V_C	2
+b i	බි	#_C	2
+v	ව	C_V	2
+m	ම	V_V	2
+d e	දෙ	V_C	2
+s e	ස	V_#	2
+p e	පෙ	#_C	2
+l a	ල	V_C	2
+b u	ඹු	V_C	2
+b a	ඹ	V_#	2
+l	ෙල්	V_#	2
+b e	ඹ	V_C	2
+s a	ස	#_C	2
+ɡ a	ග	V_C	2
+l	ල	V_C	2
+e n	න්	C_C	2
+ɭ a	ළ	V_C	2
+s	ස	C_V	2
+k e	ක	V_C	2
+s a	ස	V_#	2
+m æ	මැ	#_C	2
+ɖ i	ඩි	V_C	2
 m b	ම්	V_V	1
 e n	බන	C_C	1
-ŋ o	්ත	C_C	1
+t o	්ත	C_C	1
 ʈ e	ොට	V_#	1
-b a	බස	#_C	1
-s n	්න	V_V	1
-h i	හි	V_C	1
+n	න	C_V	1
 s a	ෂ	#_#	1
-a ɡ	අ	#_V	1
-e	ඟ	C_#	1
-e k	එ	#_C	1
 s e	ක්	C_C	1
-ŋ	සත්	V_#	1
-i r	ඉ	#_V	1
+t	සත්	V_#	1
+i	ඉ	#_C	1
 n a	ෙණ	V_#	1
 s æ	සැ	#_C	1
-ŋ æ	දැ	V_C	1
+d æ	දැ	V_C	1
 ɡ o	ගො	#_C	1
 t a	ත	V_C	1
 u r	උර	#_V	1
-p e	පත	V_C	1
-ŋ ŋ	්ත	V_V	1
-k o	ක	#_C	1
-ʈ e	ොට	V_C	1
-i j	ිය	C_V	1
+ʈ e	ට	V_C	1
 b æ	බැ	#_C	1
 h æ	හැ	V_C	1
-ɖ a	ඩ	V_C	1
-ŋ a	ත	#_#	1
-u p	උප	#_V	1
-r a	ර	V_C	1
-n i	නි	#_C	1
-ɭ i	ළි	V_C	1
-k i	කි	#_C	1
+t a	ත	#_#	1
+i ɭ	ිළ	C_V	1
 d͡ʒ a	ඦ	C_#	1
-v e	වෙ	V_C	1
-ɡ a	ග	#_C	1
 ɖ u	ඩු	V_C	1
-v a	ව	V_#	1
-p a	ප	V_C	1
 n a	න	V_V	1
 u aː	වා	V_#	1
-p æ	පැ	#_C	1
-n i	ණි	V_#	1
-r e	ෙර	V_C	1
+æ n	ැණ	C_V	1
 p	ෙප්	V_C	1
-p	ප	C_V	1
-aː ŋ	ආ	#_V	1
-e r	ද	C_V	1
-e	ර	C_C	1
-ŋ a	ථ	#_#	1
-v a	ව	#_C	1
-ɭ a	ළ	V_#	1
-ʈ u	ටු	V_C	1
+t a	ථ	#_#	1
 b u	භු	#_C	1
-h u	හු	#_C	1
-s	ස	#_V	1
-u l	ුල	C_V	1
-p	ප	V_C	1
-p u	්ප	C_C	1
-v a	ුව	V_#	1
-m i	මි	#_C	1
-ʈ i	ටි	V_C	1
 ʈ a	ටන	V_C	1
 n	්	V_#	1
-ɖ i	ඩු	V_C	1
-a	ල	C_#	1
+ɖ i	ඩ	V_C	1
 ɡ uː	ගූ	#_#	1
-r æ	රැ	#_C	1
 d	දැ	#_V	1
 æ n	න්	C_#	1
 t͡ʃ iː	චී	#_C	1
-ŋ i	ති	#_C	1
-r i	රි	V_C	1
-s	ස	V_V	1
-e n	න්	C_#	1
-r i	රි	#_C	1
-j e	ය	V_C	1
-ɡ e	ඟ	V_#	1
-d u	දු	#_C	1
-h a	හ	V_C	1
 u n	උණ	#_V	1
-u	ු	C_#	1
-ŋ e	ද	#_C	1
 ɡ e	ඟ	V_C	1
-e	ර	C_#	1
-n e	න	#_C	1
-m e	ම	V_#	1
 k oː	කෝ	#_C	1
-v i	වි	V_C	1
-m iː	මී	#_C	1
-ʈ	ට	V_V	1
+iː ʈ	ීට	C_V	1
 a r	ර්	C_#	1
-k i	කි	V_C	1
-s ŋ	ස්	V_V	1
-aː ŋ	ථා	C_V	1
+t aː	ථා	C_C	1
 p a	ප	#_#	1
-h a	හ	#_C	1
-k u	කු	V_C	1
-r u	රු	V_#	1
-k e	ක	#_C	1
 p a	ඵ	#_#	1
 r a	ර	#_C	1
+ɭ u	ළු	V_#	1
 s u	ශු	#_C	1
 d	ද	V_C	1
 d a	්ධ	C_#	1
 u d	උද	#_V	1
 r aː	ර	#_C	1
 d͡ʒ e	ාජ	V_C	1
-k	ක	V_C	1
 s e	්ෂ	C_#	1
 iː d͡ʒ	ඊජ	#_V	1
-i p	ිප	C_C	1
-ŋ u	්ත	C_C	1
-v e	ුව	V_#	1
-p oː	පෝ	#_C	1
-t͡ʃ t͡ʃ	ච්	V_V	1
-i j	චි	C_V	1
+oː t͡ʃ	ෝච	C_C	1
+t͡ʃ i	්ච	C_C	1
+j a	ිය	V_#	1
 d e	දෙ	#_C	1
-b a	බ	#_C	1
-d i	ඳි	V_C	1
-k æ	කැ	#_C	1
 ɖ aː	ඩා	V_C	1
 ɡ a	ඝ	#_#	1
-a v	අ	#_V	1
-a ʈ	ව	C_V	1
-a	ට	C_#	1
-r u	රු	#_C	1
-e k	එ	#_V	1
-o l	ක	C_V	1
-e	ොළ	C_C	1
-h e	හ	V_#	1
+k o	කො	V_C	1
+l e	ළ	V_C	1
 s aː	ශා	#_C	1
-k e	ක	V_#	1
 k u	ක	#_C	1
 n	ුණ්	V_C	1
 ɖ a	ඩ	C_C	1
-l i	ලි	V_C	1
-d i	දි	#_C	1
-i j	ලි	C_V	1
-ɡ e	ග	#_C	1
-n u	ණු	V_C	1
-l a	ල	#_C	1
-b a	බ	V_C	1
+d i	ද	#_C	1
+l	ිල්	V_C	1
+l	ල	C_V	1
 m a	ම	V_C	1
-v	ව	#_V	1
-a n	ණ්	C_C	1
-s a	ෂ	C_#	1
+n	ණ	V_C	1
+s a	්ෂ	C_#	1
+e k	එ	#_V	1
+a t	කත	C_V	1
+s	ස්	#_C	1
+u k	උක	#_V	1
+u d	ඔ	#_V	1
+a	ද	C_#	1
+r a	ෙර	V_C	1
+n æ	නැ	#_C	1
+ɡ e	ගෙ	V_C	1
+a t	අත	#_V	1
+e	එ	#_#	1
+a n	න්	C_#	1
+b	බො	#_V	1
+o b	බ්	C_#	1
+b e	බෙ	#_C	1
+t͡ʃ a	ච	#_#	1
+l e	ළ	V_#	1
+h o	හො	#_C	1
+eː	ඒ	#_#	1
+d i	දු	#_C	1
+r i	රු	V_#	1
+a k	අක	#_V	1
+n n	න්	V_V	1
+a u	නව	C_V	1
+aː	ා	V_#	1
+k a	ක	V_C	1
+b a	භ	#_#	1
+v	ක්ව	C_V	1
+uː	ඌ	#_#	1
+e ɭ	ෙළ	C_V	1
+a ʈ	අට	#_V	1
+h o	හ	#_C	1
+n d	ොඳ	V_V	1
+a j	යි	C_#	1
+e k	එක	#_V	1
+n uː	නූ	V_C	1
+k u	ක	V_C	1
+m	ුම්	V_#	1
+p i	ප	V_C	1
+ɲ ɲ	ිඤ	V_V	1
+aː	්ඤා	C_#	1
+iː j	ීය	C_V	1
+t e	ත	V_C	1
+n a	ණ	V_#	1
+r a	ාර	V_#	1
+b aː	බා	#_C	1
+d͡ʒ a	ජ	V_C	1
+d aː	ධා	V_C	1
+p eː	පේ	#_#	1
+k æː	කෑ	#_C	1
+iː	ඊ	#_#	1
+d͡ʒ a	ඣ	#_#	1
+p æː	පෑ	#_C	1
+m e	ම	V_C	1
+t e	ත	#_C	1
+aː	ආ	#_#	1
+ɡ uː	ගූ	#_C	1
+t a	ථ	V_#	1
+r u	ඍ	#_#	1
+ɡ a	ග	#_V	1
+u	ෞ	V_C	1
+o s	ඔ	#_V	1
+a	ස	C_C	1
+t	ත	V_V	1
+u ɡ	උග	#_V	1
+a n	න්	C_C	1
+n a	න	C_C	1
+aː	ආච	#_C	1
+t͡ʃ t͡ʃ	්ච	V_V	1
+a	අත්	#_C	1
+t t	ති	V_V	1
+i k	ක්	C_C	1
+e d	එද	#_V	1
+m i	හ	#_C	1
+n i	ො	V_C	1
+h aː	ඳ	V_#	1
+ɡ	ග	#_V	1
+l a	්ල	C_#	1
+d a	ද	#_#	1
+ʈ a	ට	#_#	1
+t oː	තෝ	C_C	1
+b uː	බූ	#_C	1
+p	ප	#_C	1
+r eː	්ර	C_C	1
+t a	ේත	V_#	1
+j	ය	#_V	1
+ɖ a	ඬ	#_#	1
+æ d	ඇ	#_V	1
+a	ඳ	C_#	1
+p a	ප	V_#	1
+l a	ල	#_#	1
+k	ෙක්	V_C	1
+k oː	ක	V_V	1
+u a	ෝව	V_#	1
+uː s	ූස	C_V	1
+u t	උත	#_V	1
+v iː	වී	#_#	1
+aː s	ආස	#_V	1
+ɭ aː	ළා	V_C	1
+ɖ u	ඬු	V_#	1
+i d	ඉද	#_V	1
+m e	මෙ	V_C	1
+ɖ a	ඪ	#_#	1
+b a	ඹ	V_C	1
+æ d	ඇද	#_V	1
+ɡ	ග	V_V	1
+m a	ම	V_#	1
+m a	ම	#_#	1
+e k	ක්	C_C	1
+iː s	ීස	C_V	1
+d a	ද	V_C	1
+æ l	ැල	C_V	1
+ɳ a	ණ	V_#	1
+ɡ e	ගෙ	#_C	1
+n e	නෙ	V_C	1
+b e	බ	V_#	1
+l i	ළි	V_C	1
+ɡ u	ඟු	V_#	1
+ŋ ɡ	ංග	V_V	1
+o l	ඔල	#_V	1
+l iː	ඐ	#_#	1
+ɲ a	ඤ	#_#	1
+a	අප්	#_C	1
+p	ප	V_C	1
+p a	ා	C_#	1
+i s	ඉස	#_C	1
+s a	්ස	C_C	1
+a d	අඳ	#_V	1
+j a	ය	#_C	1
+a l	අල	#_V	1
+ɳ a	ණ	#_#	1
+a n	අ	#_C	1
+n	න්න	C_V	1
+a r	ර්	C_C	1
+ɡ a	ග	C_#	1
+t u	ත	#_C	1
+r	ුර්	V_C	1
+i d	ඉඳ	#_V	1
+e l	ල්	C_#	1
+d u	ද	V_C	1
+n	ෙණ්	V_C	1
+j a	ය	C_#	1
+i	ඉ	#_#	1
+a ɡ	අඟ	#_V	1
+ɖ a	ඬ	V_#	1
+d a	ධ	#_#	1
+m ɡ	ං	V_V	1
+a l	ගල	C_V	1
+d eː	දේ	V_C	1
+s a	ශ	V_C	1
+b a	ඹ	#_#	1
+d o	දො	#_C	1
+ʈ i	ටි	V_#	1
+r e	ර	#_C	1
+a d	අද	#_V	1
+r iː	ඎ	#_#	1
+j e	ය	#_C	1
+ɭ a	ෙළ	V_#	1
+eː	ඒර	#_C	1
+r o	ොප	V_C	1
+p p	්ප	V_V	1
+e	ෙ	C_#	1
+t eː	තේ	#_#	1
+s e	්ෂ	C_C	1
+ɖ oː	ඩෝ	V_#	1
+l eː	ලේ	#_#	1
+l e	ල	#_C	1
+ɖ a	ඩ	#_#	1
+u	උ	#_#	1
+l	ල	#_V	1
+æ ɡ	ඇඟ	#_V	1
+t	තා	#_V	1
+aː t	ත්	C_C	1
+l a	්	C_C	1
+l a	ලල	V_#	1
+n a	න	#_#	1
+k æ	ක	#_C	1
+d a	ැඳ	V_C	1
+n æː	ණෑ	V_C	1
+ʈ	ට්	V_C	1
+ʈ u	ටු	C_C	1
+b e	ඹ	V_#	1
+l i	ඏ	#_#	1
+u d	උඳ	#_V	1
+æ m	ඇම	#_V	1
+e r	ෙර	C_V	1
+aː d͡ʒ	ආජ	#_V	1
+ʈ i	ටි	C_C	1
+a n	අන	#_V	1
+d a	ධ	V_C	1
+ɖ e	ඩ	V_C	1
+n e	ණ	V_#	1
+d͡ʒ a	ජ	#_#	1
+l e	ළ	#_C	1
+aː m	ාං	C_#	1
+r a	ර	#_#	1
+i m	ිං	C_C	1
+h e	හ	C_C	1
+s	ශ්	#_C	1
+b	බු	#_V	1
+u d	ද්	C_C	1
+d i	ධි	C_#	1

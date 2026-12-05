@@ -1,130 +1,134 @@
 phones	letters	context	count
-ɑ	а	C_C	258
-i	и	C_C	137
-ɯ	ы	C_C	132
-u	у	C_C	87
-y	ү	C_C	85
-k	к	#_V	84
-e	е	C_C	80
-k	к	V_#	78
-r	р	V_C	76
-l	л	V_V	73
-t͡ʃ	ч	C_V	64
-n	н	V_#	62
-r	р	V_V	58
-o	о	C_C	56
-t	т	#_V	56
-d	д	C_V	54
-b	б	#_V	54
-n	н	V_C	53
-l	л	V_C	50
-ɑ	а	#_C	50
-ɑ	а	C_#	49
-d͡ʒ	ж	#_V	44
-t	т	C_V	43
-k	к	C_V	42
-ø	ө	C_C	42
-l	л	V_#	37
-s	с	#_V	36
-j	й	V_C	30
-m	м	V_V	29
-d	д	#_V	28
-m	м	#_V	28
-m	м	C_V	26
-k	к	V_V	26
-m	м	V_C	25
-z	з	V_C	25
-k	к	V_C	25
-r	р	V_#	25
-t	т	V_V	25
-e	э	#_C	25
-b	б	C_V	23
-z	з	V_#	22
-n	н	V_V	22
-t	т	V_#	21
-v	б	V_V	20
-i	и	#_C	20
-j	й	V_#	19
-i	и	C_#	19
-m	м	V_#	19
-ø	ө	#_C	18
-u	уу	C_#	17
-e	е	C_#	17
-y	үү	C_#	17
-ʃ	ш	V_#	17
-ɯ	ы	C_#	17
-s	с	V_C	17
-z	з	V_V	16
+ɑ	а	C_C	310
+i	и	C_C	160
+ɯ	ы	C_C	157
+e	е	C_C	115
+u	у	C_C	103
+k	к	#_V	103
+k	к	V_#	97
+y	ү	C_C	96
+r	р	V_C	90
+l	л	V_V	83
+t͡ʃ	ч	C_V	76
+n	н	V_#	71
+r	р	V_V	70
+o	о	C_C	67
+t	т	#_V	66
+b	б	#_V	65
+ɑ	а	#_C	65
+n	н	V_C	63
+d	д	C_V	62
+l	л	V_C	57
+ɑ	а	C_#	55
+k	к	C_V	54
+t	т	C_V	53
+d͡ʒ	ж	#_V	52
+ø	ө	C_C	48
+s	с	#_V	43
+j	й	V_C	41
+l	л	V_#	40
+r	р	V_#	36
+t	т	V_V	36
+m	м	V_V	35
+e	э	#_C	33
+m	м	#_V	33
+m	м	V_C	32
+k	к	V_V	32
+m	м	C_V	31
+t	т	V_#	31
+n	н	V_V	31
+d	д	#_V	30
+b	б	C_V	28
+k	к	V_C	27
+z	з	V_C	26
+z	з	V_#	26
+e	е	C_#	24
+j	й	V_#	23
+i	и	C_#	23
+v	б	V_V	22
+ɯ	ы	C_#	22
+i	и	#_C	22
+m	м	V_#	22
+u	уу	C_#	21
+ʃ	ш	V_#	21
+z	з	V_V	20
+ø	ө	#_C	19
+y	үү	C_#	19
+d	д	V_V	19
+o	о	#_C	18
+s	с	V_C	18
+t	т	V_C	17
+j ɑ	я	V_C	17
+l	л	C_V	17
+ɡ	г	V_V	16
+ʃ	ш	V_C	16
+ɑ	аа	C_C	16
+t͡ʃ	ч	V_#	16
+y	ү	C_#	15
 ʃ	ш	V_V	15
-t	т	V_C	14
-o	о	#_C	14
-d	д	V_V	14
+ɡ	г	C_V	15
+u	у	#_C	14
+b	б	V_V	14
+t͡ʃ	ч	#_V	14
+r	г	V_V	14
 t͡ʃ	ч	V_V	14
-y	ү	C_#	14
-ɡ	г	C_V	14
-j ɑ	я	V_C	13
-ɡ	г	V_V	13
-r	г	V_V	13
-b	б	V_V	12
-t͡ʃ	ч	V_#	12
-n	н	#_V	11
+o	оо	C_C	13
+p	п	V_#	13
+n	н	#_V	12
+y	ү	#_C	12
+s	с	C_V	12
+ʃ	ш	#_V	12
+r	р	C_V	12
+j	й	V_V	12
 n	н	C_V	11
-s	с	C_V	11
-ʃ	ш	V_C	11
-r	р	C_V	11
-ɑ	аа	C_C	11
-l	л	C_V	11
-u	у	#_C	10
-y	ү	#_C	10
-ø	ө	C_#	10
-p	п	V_#	10
-j	й	V_V	10
-o	оо	C_C	9
-u	уу	C_C	9
-t͡ʃ	ч	#_V	9
-ʃ	ш	#_V	9
+d͡ʒ	ж	C_V	11
+ŋ	ң	V_C	11
+u	уу	C_C	11
+ø	ө	C_#	11
+r	г	C_V	11
+u	у	C_#	10
 ŋ	ң	V_V	9
-u	у	C_#	9
-d͡ʒ	ж	C_V	8
-ŋ	ң	V_C	8
-r	г	C_V	8
-s	с	V_#	8
-p	п	#_V	7
-ŋ	ң	V_#	7
+p	п	V_C	9
+ŋ	ң	V_#	9
+s	с	V_#	9
+p	п	#_V	8
+y	үү	C_C	8
+s	с	V_V	8
+ɯ	ы	#_C	7
+ɡ	г	#_V	7
 t	т	C_#	7
-p	п	V_C	6
-y	үү	C_C	6
-ɡ	г	#_V	6
-s	с	V_V	6
-o	о	C_#	5
+d͡ʒ	ж	V_V	7
+ø	өө	C_#	7
+o	о	C_#	6
+s	с	C_C	6
 l	л	#_V	5
+p	п	C_V	5
 j ɑ	я	V_#	5
-s	с	C_C	5
-d͡ʒ	ж	V_V	5
-ɯ	ы	#_C	4
-p	п	C_V	4
+z	з	#_V	5
 k	к	C_#	4
+ʃ	ш	C_V	4
 k	к	C_C	4
-z	з	#_V	4
+ɡ	г	C_C	4
 o	оо	#_C	3
-ʃ	ш	C_V	3
+j ɑ	я	C_C	3
 j u	ю	V_C	3
+o	оо	C_#	3
+t ʃ	ч	C_V	3
 ɑ	аа	#_C	3
-ø	өө	C_#	3
-ɡ	г	C_C	3
+s	с	#_C	3
+v	в	V_V	3
 f	ф	#_C	3
 ø	өө	C_C	3
-j ɑ	я	C_C	2
-o	оо	C_#	2
+z	з	C_V	3
+t͡ʃ	ч	V_C	3
 ɡ	г	#_C	2
-t ʃ	ч	C_V	2
-s	с	#_C	2
-o v	ов	C_V	2
+b	б	V_C	2
+s	с	C_#	2
 ɑ	а	C_V	2
+ʃ	х	V_C	2
 j e	е	V_C	2
+ʃ	х	V_#	2
 t	т	C_C	2
-z	з	C_V	2
-t͡ʃ	ч	V_C	2
 r	р	#_V	1
 u k	ух	C_#	1
 o f	ов	C_#	1
@@ -142,7 +146,6 @@ u	у	C_V	1
 u	у	V_#	1
 d	д	#_#	1
 s s	зс	V_V	1
-b	б	V_C	1
 b	б	V_#	1
 u	уу	#_C	1
 u	туу	C_#	1
@@ -150,21 +153,19 @@ r	г	V_C	1
 i	и	C_V	1
 o	о	V_#	1
 t͡ʃ	ч	C_C	1
-v s	вс	V_#	1
+v	в	V_C	1
 e	ээ	C_#	1
 o	ё	#_#	1
 y s	с	C_C	1
 i	и	V_C	1
 u	б	V_V	1
 ɑ	а	V_#	1
-ʃ t͡ʃ	хч	V_V	1
 ɑ	аа	C_#	1
 d͡ʒ	ж	#_#	1
 e	ээ	C_C	1
-ɯ k	ых	C_V	1
+k ɯ	хы	V_C	1
 s	сс	V_V	1
 f	ф	C_#	1
-ɯ ʃ	ых	C_#	1
 e s	с	C_C	1
 o f	ов	C_C	1
 s t͡ʃ	зч	V_V	1
@@ -176,19 +177,26 @@ b	б	#_C	1
 t ʃ	ч	V_V	1
 i s	из	C_#	1
 t ʃ	ч	V_C	1
-ʃ e	хе	C_C	1
+ʃ	х	C_V	1
 b	б	#_#	1
 t͡s u	цу	C_C	1
 b	б	C_C	1
 ɑ	а	#_#	1
 u	у	#_V	1
 u	у	V_C	1
-t ʃ	оч	V_#	1
+t ʃ	ч	V_#	1
 j o	ёо	V_#	1
 j e	е	V_#	1
-s	с	C_#	1
 v	в	#_#	1
 u	уу	#_#	1
 p u	ф	#_C	1
 y	ү	#_#	1
 ɡ e	ке	#_C	1
+j o	ё	V_C	1
+b	б	C_#	1
+p	п	#_C	1
+t ʃ	ч	#_V	1
+k	кк	V_V	1
+m	м	C_C	1
+j o	ёо	V_C	1
+d z	ж	V_V	1
