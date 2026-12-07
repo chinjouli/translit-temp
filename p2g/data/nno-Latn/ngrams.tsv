@@ -10,7 +10,7 @@ l	alone	l
 i	alone	iː
 d	alone	d
 o	alone	u
-g	alone	g
+g	alone	ɡ
 v	alone	v
 m	alone	m
 u	alone	ʉː
@@ -56,7 +56,7 @@ da	alone	d ɑ
 ri	alone	r iː
 vi	alone	v iː
 ik	alone	iː k
-ge	alone	g ɛ
+ge	alone	ɡ ɛ
 va	alone	v ɑ
 tt	alone	t
 se	alone	s ɛ
@@ -64,7 +64,7 @@ na	alone	n ɑ
 ll	alone	l
 kk	alone	k k
 il	alone	iː l
-eg	alone	ɛː g
+eg	alone	ɛː ɡ
 ma	alone	m ɑ
 me	alone	m ɛ
 ja	alone	j ɑ
@@ -90,7 +90,7 @@ ak	alone	ɑː k
 ko	alone	k u
 jo	alone	j u
 at	alone	ɑː t
-ga	alone	g ɑ
+ga	alone	ɡ ɑ
 as	alone	ɑː s
 ti	alone	t iː
 kv	alone	k v
@@ -100,13 +100,13 @@ ki	alone	ç iː
 ni	alone	n iː
 gj	alone	ʝ
 ør	alone	øː r
-gr	alone	g r
+gr	alone	ɡ r
 ns	alone	n s
 ot	alone	uː t
 rn	alone	r n
 be	alone	b ɛ
 br	alone	b r
-leg	alone	l ɛː g
+leg	alone	l ɛː ɡ
 rk	alone	r k
 ld	alone	l d
 øy	alone	œ ʏː
@@ -114,7 +114,7 @@ sj	alone	ʃ
 fo	alone	f u
 us	alone	ʉː s
 nt	alone	n t
-ag	alone	ɑː g
+ag	alone	ɑː ɡ
 am	alone	ɑː m
 om	alone	uː m
 to	alone	t u
@@ -137,7 +137,7 @@ ss	alone	s s
 so	alone	s u
 ein	alone	ɛ ɪː n
 sv	alone	s v
-ug	alone	ʉː g
+ug	alone	ʉː ɡ
 ver	alone	v æː r
 gje	alone	ʝ ɛ
 ok	alone	uː k
@@ -155,7 +155,7 @@ nde	alone	n d ɛ
 ks	alone	k s
 fr	alone	f r
 fa	alone	f ɑ
-gg	alone	g g
+gg	alone	ɡ ɡ
 ten	alone	t ɛː n
 rt	alone	r t
 bl	alone	b l
@@ -170,7 +170,7 @@ der	alone	d æː r
 ele	alone	ɛː l ɛ
 ter	alone	t æː r
 sp	alone	s p
-rg	alone	r g
+rg	alone	r ɡ
 jen	alone	j ɛː n
 sta	alone	s t ɑ
 ov	alone	uː v
@@ -215,7 +215,7 @@ vik	alone	v iː k
 ska	alone	s k ɑ
 all	alone	ɑ l
 for	alone	f uː r
-gl	alone	g l
+gl	alone	ɡ l
 tan	alone	t ɑː n
 ev	alone	ɛː v
 sø	alone	s ø
@@ -231,7 +231,7 @@ ard	alone	ɑ r d
 ekk	alone	ɛ k k
 ju	alone	j ʉː
 rå	alone	r o
-yg	alone	yː g
+yg	alone	yː ɡ
 hu	alone	h ʉː
 ap	alone	ɑː p
 bu	alone	b ʉː
@@ -255,7 +255,7 @@ rr	alone	r
 jel	alone	j ɛː l
 fj	alone	f j
 lle	alone	l ɛ
-og	alone	uː g
+og	alone	uː ɡ
 nne	alone	n ɛ
 du	alone	d ʉː
 ry	alone	r yː
@@ -269,7 +269,7 @@ man	alone	m ɑː n
 ske	alone	s k ɛ
 mar	alone	m ɑː r
 lin	alone	l iː n
-gu	alone	g ʉː
+gu	alone	ɡ ʉː
 op	alone	uː p
 tre	alone	t r ɛ
 jør	alone	j øː r
@@ -327,14 +327,14 @@ ors	alone	u r s
 nar	alone	n ɑː r
 bre	alone	b r ɛ
 ald	alone	ɑ l d
-gn	alone	g n
+gn	alone	ɡ n
 att	alone	ɑ t
 isk	alone	i s k
 ika	alone	iː k ɑ
 fø	alone	f ø
 bjø	alone	b j ø
 ere	alone	æː r ɛ
-go	alone	g u
+go	alone	ɡ u
 ern	alone	æ r n
 tn	alone	t n
 rde	alone	r d ɛ
@@ -362,7 +362,7 @@ mor	alone	m uː r
 nl	alone	n l
 eng	alone	ɛː ŋ
 unn	alone	ʉ n
-gri	alone	g r iː
+gri	alone	ɡ r iː
 vis	alone	v iː s
 ott	alone	u t
 kjø	alone	ç ø
@@ -400,9 +400,9 @@ arn	alone	ɑ r n
 sjo	alone	ʃ u
 ret	alone	r ɛː t
 hi	alone	h iː
-gd	alone	g d
+gd	alone	ɡ d
 tta	alone	t ɑ
-erg	alone	æ r g
+erg	alone	æ r ɡ
 erk	alone	æ r k
 ber	alone	b æː r
 ven	alone	v ɛː n
@@ -422,18 +422,18 @@ sme	alone	s m ɛ
 ers	alone	æ r s
 rik	alone	r iː k
 les	alone	l ɛː s
-gs	alone	g s
+gs	alone	ɡ s
 kon	alone	k uː n
 mel	alone	m ɛː l
 ant	alone	ɑ n t
-ger	alone	g æː r
-gre	alone	g r ɛ
+ger	alone	ɡ æː r
+gre	alone	ɡ r ɛ
 ty	alone	t yː
 sve	alone	s v ɛ
 nda	alone	n d ɑ
 sam	alone	s ɑː m
 sli	alone	s l iː
-lg	alone	l g
+lg	alone	l ɡ
 mei	alone	m ɛ ɪː
 net	alone	n ɛː t
 rne	alone	r n ɛ
@@ -463,7 +463,7 @@ læ	alone	l æ
 rkj	alone	r ç
 fjo	alone	f j u
 yd	alone	yː d
-øg	alone	øː g
+øg	alone	øː ɡ
 sel	alone	s ɛː l
 mål	alone	m oː l
 tv	alone	t v
@@ -479,13 +479,13 @@ fin	alone	f iː n
 nna	alone	n ɑ
 rv	alone	r v
 nø	alone	n ø
-gar	alone	g ɑː r
+gar	alone	ɡ ɑː r
 vil	alone	v iː l
 ye	alone	y ɛ
 har	alone	h ɑː r
 kla	alone	k l ɑ
 hå	alone	h o
-egg	alone	ɛ g g
+egg	alone	ɛ ɡ ɡ
 åd	alone	oː d
 opp	alone	u p
 okk	alone	u k k
@@ -506,7 +506,7 @@ ekt	alone	ɛ k t
 syn	alone	s yː n
 kei	alone	ç ɛ ɪː
 ain	alone	ɑ iː n
-gen	alone	g ɛː n
+gen	alone	ɡ ɛː n
 hø	alone	h ø
 ef	alone	ɛː f
 pl	alone	p l
@@ -522,13 +522,13 @@ mn	alone	m n
 kst	alone	k s t
 ørn	alone	ø r n
 ås	alone	oː s
-aug	alone	œ ʊː g
+aug	alone	œ ʊː ɡ
 ins	alone	i n s
 kap	alone	k ɑː p
 sje	alone	ʃ ɛ
 ile	alone	iː l ɛ
 olk	alone	u l k
-gra	alone	g r ɑ
+gra	alone	ɡ r ɑ
 vek	alone	v ɛː k
 til	alone	t iː l
 aus	alone	œ ʊː s
@@ -537,7 +537,7 @@ san	alone	s ɑː n
 rke	alone	r k ɛ
 ild	alone	i l d
 ale	alone	ɑː l ɛ
-gle	alone	g l ɛ
+gle	alone	ɡ l ɛ
 ust	alone	ʉ s t
 hj	alone	j
 tar	alone	t ɑː r
@@ -549,7 +549,7 @@ ake	alone	ɑː k ɛ
 per	alone	p æː r
 art	alone	ɑ r t
 pu	alone	p ʉː
-lag	alone	l ɑː g
+lag	alone	l ɑː ɡ
 jøl	alone	j øː l
 int	alone	i n t
 fer	alone	f æː r
@@ -578,14 +578,14 @@ mj	alone	m j
 uf	alone	ʉː f
 dm	alone	d m
 omm	alone	u m
-age	alone	ɑː g ɛ
+age	alone	ɑː ɡ ɛ
 røy	alone	r œ ʏː
 ost	alone	u s t
 ote	alone	uː t ɛ
 ras	alone	r ɑː s
 mus	alone	m ʉː s
 ps	alone	p s
-åg	alone	oː g
+åg	alone	oː ɡ
 rre	alone	r ɛ
 utt	alone	ʉ t
 min	alone	m iː n
@@ -594,8 +594,8 @@ eri	alone	æː r iː
 nis	alone	n iː s
 lar	alone	l ɑː r
 ngj	alone	ɲ ʝ
-ygg	alone	y g g
-org	alone	u r g
+ygg	alone	y ɡ ɡ
+org	alone	u r ɡ
 rid	alone	r iː d
 rev	alone	r ɛː v
 kal	alone	k ɑː l

@@ -1,13 +1,13 @@
 phones	letters	context	count
 u	ು	C_#	374
 aː	ಾ	C_C	305
-i	ಿ	C_C	282
+i	ಿ	C_C	281
 e	ೆ	C_#	220
 i	ಿ	C_#	209
 u	ು	C_C	190
 r	ರ	V_V	160
 a	ಅ	#_C	101
-k	ಕ	#_V	85
+k	ಕ	#_V	84
 s	ಸ	V_V	81
 ɖ	ಡ	V_V	78
 e	ೆ	C_C	76
@@ -15,67 +15,67 @@ oː	ೋ	C_C	75
 l	ಲ	V_V	70
 h	ಹ	#_V	69
 ɭ	ಳ	V_V	66
+t̪	ತ್	V_C	63
 eː	ೇ	C_C	62
-t̪	ತ್	V_C	62
 k	ಕ	V_V	61
 m	ಮ	#_V	61
+r a	ರ	V_#	60
 ʋ	ವ	V_V	59
 ɡ	ಗ	V_V	58
 iː	ೀ	C_C	57
-r a	ರ	V_#	54
-k a	ಕ	#_C	54
-r a	ರ	V_C	53
-k	ಕ್	V_C	52
-m a	ಮ	#_C	49
-s	ಸ	#_V	49
+k a	ಕ	#_C	56
+k	ಕ್	V_C	54
+r a	ರ	V_C	54
+m a	ಮ	#_C	52
 n	ನ	V_V	49
 a ŋ	ಅಂ	#_C	49
 o	ೊ	C_C	49
+s	ಸ	#_V	48
 n	ನ	#_V	48
 b	ಬ	#_V	47
 h a	ಹ	#_C	45
 t̪	ತ	C_V	45
-r	ರ	C_V	44
-s a	ಸ	#_C	42
+r	ರ	C_V	43
+s a	ಸ	#_C	43
 aː	ಆ	#_C	41
 k a	ಕ	C_C	40
 t̪	ತ	V_V	40
 t̪	ತ	#_V	39
-ʋ a	ವ	V_C	39
 uː	ೂ	C_C	37
 n a	ನ	V_#	36
 m	ಮ	V_V	36
 k	ಕ	C_V	35
 ʈ	ಟ	C_V	35
-ɡ a	ಗ	V_C	34
+ɡ a	ಗ	V_C	35
 n	ಂ	V_C	34
 d̪	ದ	C_V	33
 m	ಂ	V_C	33
+ʋ a	ವ	V_C	33
 ʈ	ಟ್	V_C	31
 r	ರ್	V_C	30
 s a	ಸ	V_C	30
 ɳ	ಣ	V_V	29
 ɡ	ಗ	#_V	29
 j	ಯ	V_V	28
+d̪	ದ್	V_C	28
 ɳ a	ಣ	V_#	28
 d̪	ದ	V_V	28
 k a	ಕ	V_#	27
 b a	ಬ	#_C	27
-d̪	ದ್	V_C	27
-j a	ಯ	C_#	27
-p a	ಪ	#_C	26
+p a	ಪ	#_C	27
+l a	ಲ	V_C	26
 n a	ನ	#_C	26
-l a	ಲ	V_C	25
+r a	ರ	C_C	26
+j a	ಯ	C_#	26
 h	ಹ	V_V	25
 d̪	ದ	#_V	25
 i	ಇ	#_C	25
 ŋ	ಂ	V_C	25
+n	ನ್	V_C	25
 t̪ a	ತ	V_#	24
 ʋ	ವ	#_V	24
 r a	ರ	C_#	24
 p	ಪ	V_V	24
-r a	ರ	C_C	24
-n	ನ್	V_C	24
 ɡ a	ಗ	V_#	23
 l	ಲ್	V_C	22
 l	ಲ	C_V	22
@@ -99,13 +99,14 @@ l a	ಲ	V_#	17
 ʈ	ಟ	V_V	17
 o	ಒ	#_C	16
 p a	ಪ	V_C	16
+ʒ a	ಜ	#_C	16
 d̪ a	ದ	V_C	16
 ʈ	್ಚ	C_V	16
 b ʱ	ಭ	#_V	15
+r a	ರ	#_C	15
 j	ೈ	V_C	15
 b	ಬ	C_V	15
 t̪ a	ತ	C_#	15
-ʒ a	ಜ	#_C	15
 n	ನ	C_V	15
 ʋ a	ವ	V_#	15
 s	ಸ್	#_C	14
@@ -116,12 +117,11 @@ s a	ಸ	V_#	14
 d̪ a	ದ	V_#	14
 ɖ	ಡ	C_V	14
 ɖ a	ಡ	V_C	13
-k	ಕ	V_C	13
-r a	ರ	#_C	13
+t̪ a	ತ	#_C	13
 ɭ	ಳ್	V_C	13
 ɳ a	ಣ	V_C	13
+k	ಕ	V_C	12
 ɭ a	ಳ	V_#	12
-t̪ a	ತ	#_C	12
 ʒ	ಜ	#_V	12
 ʈ	ಚ	V_C	12
 b ʱ	ಭ	V_V	12
@@ -132,6 +132,7 @@ b ʱ	ಭ	V_V	12
 p	ಪ	C_V	11
 t̪ a	ತ	V_C	11
 h a	ಹ	V_C	11
+ɭ a	ಳ	V_C	11
 ɭ	ಳ	C_V	11
 ɡ	ಗ	C_V	11
 ʃ	ಶ್	#_C	11
@@ -143,7 +144,6 @@ r	ರ	V_C	11
 ʈ a	ಚ	#_C	10
 k a	ಕ	V_C	10
 ʈ	ಚ	V_V	10
-ɭ a	ಳ	V_C	10
 ɡ a	ಗ	C_#	10
 t̪ a	ತ	C_C	10
 h a	ಹ	V_#	10
@@ -189,7 +189,7 @@ m	ಮ	C_V	6
 j	ೌ	V_C	6
 p a	ಪ	C_#	6
 ɖ a	ಡ	C_#	6
-r e	ಾರ	V_#	6
+ʋ a	ವಾ	V_C	6
 b a	ಬ	V_C	6
 p a	ಪ	C_C	5
 d̪	ದ್	#_C	5
@@ -202,6 +202,7 @@ n a	ನ	C_C	5
 k	ಕ	#_C	5
 ʈ a	ಟ	V_C	5
 ɡ	ಗ್	#_C	5
+ʃ a	ಶ	#_C	5
 d̪	ದ್	C_C	5
 ɖ	ಡ	V_C	5
 j	ಯ್	V_C	5
@@ -211,8 +212,6 @@ l	ಲ್	V_#	4
 ʒ	ಜ್	#_C	4
 b	ಬ	V_C	4
 ɭ	ಳ	V_C	4
-m e	ಮ	#_C	4
-ʃ a	ಶ	#_C	4
 l	ಲ	#_V	4
 ʋ a	ವ	C_#	4
 m a	ಮ	C_C	4
@@ -237,6 +236,7 @@ eː	ೇ	C_#	3
 t̪ʰ a	್ಥ	C_#	3
 m	ಮ	#_C	3
 m a	್ಮ	C_C	3
+j a	್ಯ	C_#	2
 h	ಃ	V_#	2
 ʋ	ವ್	#_C	2
 pʰ a	ಫ	#_C	2
@@ -288,8 +288,8 @@ r u	ಋ	#_C	2
 kʰ a	ಖ	C_#	2
 a j	ಯ	C_V	1
 l	ಲ್	C_C	1
-ʃ e	ಶೌ	#_V	1
-u r	ರ್	V_C	1
+ʃ a	ಶ	#_V	1
+u r	ೌರ	V_C	1
 u	ಉ	#_#	1
 ʱ a	ಧ	C_C	1
 j ʒ	ೌಜ	V_V	1
@@ -300,7 +300,6 @@ iː pʰ	ೀಫ	C_V	1
 t̪	ತ್	C_#	1
 a j	ಔ	#_C	1
 ʂ a	ಷ	C_C	1
-e d̪	ದ್	C_C	1
 a	ಢ	C_C	1
 t̪ʰ a	ಥ	V_C	1
 r u	ೃಷ	C_C	1
@@ -317,8 +316,7 @@ a j	ಔ	#_#	1
 ʈ	ಟ್	C_#	1
 m ʃ	ಂಶ	V_V	1
 p	ಪ್	V_#	1
-l e	ಲ	V_C	1
-ɭ e	ಾಳ	V_C	1
+ɭ a	ಾಳ	V_C	1
 m	ಂ	V_#	1
 a ɡ	ಅ	#_C	1
 ʱ a	ಘ	C_C	1
@@ -346,8 +344,7 @@ b a	ಬ	V_#	1
 a d̪	ದ್	C_C	1
 n	ೝ	#_#	1
 oː ɖ	ಓಡ	#_V	1
-r e	ರ	#_C	1
-ʒ e	ಾಜ	V_C	1
+ʒ a	ಾಜ	V_C	1
 p a	ಪಾ	#_C	1
 b ʱ	ಭ	C_V	1
 ʃ uː	ಶೂ	#_C	1
@@ -355,7 +352,6 @@ b ʱ	ಭ	C_V	1
 ʒ ʱ	ಝ	V_V	1
 a ŋ	ಂ	C_C	1
 eː ɳ	ಏಣ	#_V	1
-r e	್ರ	C_C	1
 uː r	ಊರ	#_V	1
 n d̪	ಂ	V_C	1
 s a	ಸ	C_#	1
@@ -364,8 +360,6 @@ l a	್ಲ	C_C	1
 a n	ನ	C_V	1
 ɡ ʱ	ಘ	#_V	1
 ɖ a	್ಡ	C_C	1
-ʒ e	ಜ	#_C	1
-r e	ರ	V_C	1
 n	ನ್	C_C	1
 eː n	ಏನ	#_V	1
 o ɲ	ೊಂ	C_C	1
@@ -380,7 +374,6 @@ n i	ನ	#_C	1
 ɡ ʱ	ಿ	V_V	1
 a ɳ	ಘಂ	C_C	1
 ɖ	ಡ್	V_#	1
-p e	ಪ	#_C	1
 b ʱ	ಭ್	#_C	1
 o ɳ	ಒಂ	#_C	1
 h	ಹ್	#_C	1
@@ -388,8 +381,7 @@ eː ɭ	ಏಳ	#_V	1
 j n	ೈಂ	V_C	1
 ɭ a	್ಳ	C_C	1
 o	್ಕೊ	C_#	1
-r e	ರಕ	#_C	1
-k ʃ	್ಷ	V_V	1
+ʃ i	ಷಿ	C_C	1
 a	ಾ	C_C	1
 e n	ಎಂ	#_C	1
 ɖ	ಡ	#_V	1
@@ -399,26 +391,21 @@ h k	ಃಕ	V_V	1
 a j	ೈ	C_C	1
 kʰ uː	ಖೂ	#_C	1
 o n	ಒಂ	#_C	1
-k e	ಕ	#_C	1
-e n	ನ್	C_C	1
 eː	ಏ	#_#	1
 b	ಬ್	#_C	1
 ʃ	ಶ್	C_C	1
 k	ಕ್	C_C	1
 a ɲ	ಅಂ	#_C	1
-ɡ e	ಂಗ	V_C	1
-ɭ e	ಳ	V_C	1
+m a	ಮಂ	#_C	1
 o m	ಒಂ	#_C	1
 aː ɲ	ಆಂ	#_C	1
 ʒ a	ಜ	C_C	1
-t̪ʰ e	ಧ	V_C	1
+t̪ʰ a	ಧ	V_C	1
 uː d̪	ಊದ	#_V	1
 ɲ a	ಞ	#_#	1
 u ʈ	ಉಚ	#_V	1
 k	ಕ್	C_#	1
 s	ಸ	C_C	1
-e t̪	ತ್	C_C	1
-ʃ e	ಶ	#_C	1
 a	ಢ	C_#	1
 d̪ a	ದ	C_#	1
 b	ಬ	#_C	1
@@ -429,7 +416,6 @@ h	ಃ	V_C	1
 pʰ e	ಫ	#_C	1
 b	ೆಬ್	V_C	1
 ʈʰ aː	ಠಾ	#_C	1
-t̪ e	ತ	#_C	1
 ŋ kʰ	ಂ	V_C	1
 j	ಖ್ಯ	C_V	1
 ɻ	ೞ	#_#	1
@@ -437,7 +423,6 @@ j	ಖ್ಯ	C_V	1
 a t̪	ತ್	C_C	1
 kʰ a	ಖ	V_C	1
 j kʰ	ೌಖ	V_C	1
-j a	್ಯ	C_#	1
 h a	ಹ	C_#	1
 uː	ಊ	#_C	1
 j	ಯ್	V_#	1

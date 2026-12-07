@@ -37,9 +37,10 @@ def _epitran(code):
 
 
 def clean(ipa):
-    """data_prep.clean: NFD, punctuation removed, a few symbols normalized."""
+    """data_prep.clean: NFD, punctuation removed, a few symbols normalized; also
+    digits (epitran converts Jyutping tone digits only word-finally: hoeng1gong2)."""
     ipa = unicodedata.normalize("NFD", ipa)
-    ipa = ipa.translate(str.maketrans("", "", string.punctuation))
+    ipa = ipa.translate(str.maketrans("", "", string.punctuation + string.digits))
     return "".join(CUSTOMIZED.get(c, c) for c in ipa)
 
 

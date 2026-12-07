@@ -20,7 +20,7 @@ for p in (HERE.parent / "p2g", HERE / "p2g", HERE / "epitran"):  # local, deploy
 import epitran  # noqa: E402
 import source  # noqa: E402
 from engine import DATA  # noqa: E402
-from translit import ALIASES, converter, reader  # noqa: E402
+from translit import ALIASES, converter, reader, spell  # noqa: E402
 
 IPA = "IPA (type IPA directly)"
 HIDDEN = {"cmn-Bopo", "cmn-Latn"}  # superseded by the "2" maps
@@ -84,8 +84,12 @@ def run(src, tgt, words, stress):
     conv, rows = target(tgt, src), []
     for word in words:
         try:
-            ipa = word if src == IPA else source.to_ipa(reader(src), word, stress)
-            rows.append({"word": word, "IPA": ipa, "output": conv(ipa)})
+            if src == IPA:
+                ipa, out = word, conv(word)
+            else:  # spell: Indic into English romanizes the spelling itself
+                ipa = source.to_ipa(reader(src), word, stress)
+                out = spell(tgt, src, word, stress)
+            rows.append({"word": word, "IPA": ipa, "output": out})
         except Exception as e:  # show the failure, keep the other words
             rows.append({"word": word, "IPA": "", "output": f"error: {e}"})
     return rows

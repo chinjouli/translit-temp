@@ -19,6 +19,7 @@ def normalize(ipa, keep_length=False):
     """NFD, drop stress/tone/separators, syllabic marks and (unless kept) length."""
     ipa = unicodedata.normalize("NFD", ipa)
     drop = DROP if keep_length else DROP | LENGTH
+    ipa = ipa.replace("g", "ɡ")  # epitran maps (hrv swe fin) write ASCII g for ɡ
     return "".join(c for c in ipa if c not in drop and c not in SYLLABIC)
 
 

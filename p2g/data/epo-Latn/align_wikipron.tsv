@@ -26,8 +26,8 @@ l	l	C_V	3493
 i	i	C_V	3302
 l	l	V_C	3282
 k	k	V_V	3104
-k	k	V_C	3098
-k	g	V_V	2993
+k	k	V_C	3063
+ɡ	g	V_V	2993
 d	d	V_V	2904
 d	d	C_V	2879
 m	m	#_V	2861
@@ -68,7 +68,7 @@ t͡s	c	C_V	1088
 f	f	V_V	1078
 i	i	#_C	1045
 d͡ʒ	ĝ	V_V	1034
-k	g	C_V	1027
+ɡ	g	C_V	1027
 n	n	#_V	1011
 p	p	V_C	983
 p	p	#_C	980
@@ -77,7 +77,7 @@ s	s	C_C	900
 j	j	V_V	898
 u̯	ŭ	V_C	894
 h	h	#_V	876
-k	g	V_C	839
+ɡ	g	V_C	839
 t͡ʃ	ĉ	#_V	818
 u	u	C_V	797
 e	e	C_V	742
@@ -92,9 +92,9 @@ p	p	C_C	555
 t	t	#_C	549
 f	f	#_C	520
 t͡ʃ	ĉ	V_V	517
-k	g	#_C	507
+ɡ	g	#_C	507
 i	i	V_C	482
-k	g	#_V	482
+ɡ	g	#_V	482
 ʒ	ĵ	V_V	458
 d	d	V_C	456
 ʃ	ŝ	#_V	441
@@ -106,8 +106,8 @@ t͡ʃ	ĉ	C_V	317
 u	u	#_C	314
 b	b	C_C	286
 z	z	C_V	278
-k	g	C_C	271
 a	a	V_#	270
+ɡ	g	C_C	269
 j	j	C_V	267
 j	j	#_V	265
 h	h	C_V	243
@@ -142,6 +142,7 @@ t͡ʃ	ĉ	V_C	51
 t s	c	C_V	47
 d ʒ	ĝ	V_V	41
 m	m	C_C	35
+ɡ	k	V_C	35
 i	i	#_V	35
 t s	c	V_V	32
 d ʒ	ĝ	#_V	32
@@ -189,10 +190,11 @@ l	l	C_C	2
 ʒ	jh	V_V	2
 d͡ʒ	gh	#_V	2
 ʒ	jx	V_V	2
-k	g	V_#	2
+ɡ	g	V_#	2
 ʃ	sx	C_V	2
 ʃ	sx	#_C	2
 t͡ʃ	cx	#_V	2
+k	g	C_C	2
 k o	k	V_#	2
 t͡ʃ	ĉ	V_#	2
 r	r	C_C	2
@@ -211,13 +213,13 @@ t͡s	c	#_#	1
 h	h	#_#	1
 f	f	#_#	1
 ʒ o	ĵ	#_#	1
-u̯ k	ug	V_V	1
+u̯ ɡ	ug	V_V	1
 x	ĥ	#_#	1
 m o	m	#_#	1
 ʃ	ŝ	C_#	1
 p	p	C_#	1
 k	k	#_#	1
-k o	g	#_#	1
+ɡ o	g	#_#	1
 u	u	#_#	1
 z	z	#_C	1
 x	ĥ	V_#	1

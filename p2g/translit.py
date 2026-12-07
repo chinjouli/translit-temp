@@ -24,6 +24,7 @@ import unicodedata
 from functools import lru_cache
 
 import alphabet
+import indic_roman
 import roman
 import source
 import syllabary
@@ -119,6 +120,16 @@ def converter(target, src=None):
     return alphabet.converter(code)
 
 
+def spell(target, src, word, stress=True):
+    """A `src` word in `target`'s script. Indic words into English are romanized
+    from their spelling (indic_roman: indic_transliteration + epitran's schwa
+    deletion; Tamil, which the library voices, goes through the IPA table)."""
+    code, script = resolve(src), resolve(src).split("-")[-1]
+    if resolve(target) == "eng-Roman" and script in indic_roman.SCHEME:
+        return indic_roman.romanize(code, word)
+    return converter(target, src)(source.to_ipa(reader(src), word, stress))
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="IPA (or --orth words) -> target script")
     ap.add_argument("target", help="epitran code, ISO 639-3 code of a built "
@@ -130,6 +141,9 @@ if __name__ == "__main__":
     args = ap.parse_args()
     conv = converter(args.target, args.orth)
     for word in args.words:
-        ipa = (source.to_ipa(reader(args.orth), word, not args.no_stress)
-               if args.orth else word)
-        print(word, ipa, conv(ipa), sep="\t") if args.orth else print(word, conv(ipa))
+        if not args.orth:
+            print(word, conv(word))
+            continue
+        ipa = source.to_ipa(reader(args.orth), word, not args.no_stress)
+        print(word, ipa, spell(args.target, args.orth, word, not args.no_stress),
+              sep="\t")

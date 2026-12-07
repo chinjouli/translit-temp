@@ -1,35 +1,37 @@
 phones	letters	context	count
-ɛ	e	C_C	1147
+ɛ	e	C_C	1150
 ɑ	a	C_C	948
 ɛ	e	C_#	605
 r	r	C_V	455
 ɑ	a	C_#	424
-i	i	C_C	416
+i	i	C_C	417
 u	o	C_C	331
 r	r	V_C	327
 n	n	V_C	307
 r	r	V_#	300
 l	l	C_V	284
-o	o	C_C	282
+o	o	C_C	283
 n	n	V_#	259
 h	h	#_V	254
 t	t	C_V	242
 ɪ	i	C_C	241
 ʉ	u	C_C	227
 s	s	#_C	225
+ɛ	e	C_V	215
 s	s	V_C	215
-ɛ	e	C_V	214
 r	r	V_V	204
-l	l	V_C	203
+l	l	V_C	202
+v	v	C_V	201
 ɪ	i	V_C	188
-b	b	#_V	183
+b	b	#_V	184
+v	v	#_V	179
 m	m	#_V	171
 t	t	V_V	168
 s	s	#_V	166
 f	f	#_V	163
 k	k	C_V	162
 k	k	V_C	158
-l	l	V_V	158
+l	l	V_V	153
 l	l	#_V	153
 n	n	C_V	148
 ɑ	a	#_C	143
@@ -44,47 +46,42 @@ k	k	#_C	127
 l	l	V_#	124
 d	d	C_V	123
 d	d	#_V	121
-j	v	C_V	118
 m	m	V_C	118
 j	j	C_V	114
-s	s	C_V	112
-k	k	V_V	110
+v	v	V_V	112
+s	s	C_V	110
+k	k	V_V	109
 n	n	#_V	109
 k	k	#_V	106
 m	m	C_V	102
 y	y	C_C	101
 ʏ	y	C_C	97
 b	b	#_C	94
-j	v	#_V	91
 s	s	V_#	90
 s	s	V_V	85
 f	f	#_C	85
-k	g	V_#	85
+ɡ	g	V_#	85
 t	t	V_C	84
 t	t	V_#	83
-v	v	C_V	82
-v	v	#_V	81
 m	m	V_V	81
 ŋ	ng	V_#	79
-k	g	V_V	77
+ɡ	g	V_V	77
 n	n	C_#	76
 d	d	V_V	75
 k	k	V_#	74
 ʊ	u	C_C	72
-k	g	#_V	70
-k	g	#_C	66
+ɡ	g	#_V	70
+ɡ	g	#_C	66
 m	m	V_#	64
 k	k	C_#	64
-j	v	V_V	63
 œ	ø	C_C	63
-k	g	V_C	62
+ɡ	g	V_C	60
 t	t	C_C	59
 d	d	C_#	58
 t	t	#_C	56
 ɛ	e	#_C	53
 p	p	V_V	53
 p	p	C_V	50
-v	v	V_V	48
 ʉ	u	#_C	48
 k	k	C_C	48
 b	b	C_V	48
@@ -101,8 +98,9 @@ o	o	#_C	42
 t	tt	V_V	42
 f	f	C_V	42
 ɪ	i	C_#	42
+v	v	V_C	42
 æ	æ	C_C	41
-k	g	C_V	40
+ɡ	g	C_V	39
 o	å	C_#	39
 f	f	V_C	39
 ɛ	e	V_#	38
@@ -113,6 +111,7 @@ ç	kj	#_V	36
 ɛ	et	C_#	36
 o	å	#_C	35
 u	o	C_#	35
+v	v	V_#	35
 ɑ	ad	C_#	35
 r	l	V_C	35
 ç	k	#_V	35
@@ -124,16 +123,17 @@ l	ll	V_#	33
 ɪ	i	#_C	32
 i	i	C_#	32
 b	b	V_V	32
+ʃ	sk	#_V	31
 ʉ	u	C_#	31
 œ	ø	C_V	30
-ʃ	sk	#_V	30
 k	kk	V_V	29
 h	h	C_V	29
-k	g	C_#	29
+ɡ	g	C_#	29
 ɑ	a	V_C	29
 n	nd	V_#	28
 ç	k	C_V	28
 i	i	#_C	28
+l	ll	V_V	28
 n	nn	V_C	27
 f	f	V_V	27
 p	p	V_C	27
@@ -141,20 +141,18 @@ r	rd	V_V	26
 ɛ	e	V_C	26
 j	g	#_V	25
 k	kk	V_#	25
-j	v	V_C	25
 u	u	C_C	24
 ʃ	sj	#_V	24
 j	gj	#_V	24
 b	b	V_C	24
-k	g	C_C	23
-l	ll	V_V	23
 s	s	C_#	22
+ɡ	g	C_C	22
 ɛ	æ	C_C	22
 ʃ	s	V_C	22
 ç	kj	V_V	21
 ŋ	ng	V_C	21
 p	p	V_#	20
-j	v	V_#	20
+l	ll	V_C	20
 œ ʊ	au	C_C	20
 l	l	C_#	20
 r	l	V_#	20
@@ -163,18 +161,17 @@ i	i	C_V	20
 ʃ	sj	V_V	20
 ɑ	ar	C_C	19
 ç	k	V_V	19
-l	ll	V_C	19
 r	l	V_V	19
 m	mm	V_V	19
 d	d	V_C	19
 r	rr	V_V	18
+v	v	C_#	18
 ʉ	u	C_V	18
 n	nd	V_V	18
 r	rd	V_C	17
 s	ss	V_V	17
 n	nd	V_C	17
 s	ss	V_#	17
-v	v	V_C	17
 ŋ	ng	V_V	16
 ʃ	s	#_C	16
 æ j	au	C_C	16
@@ -185,28 +182,27 @@ d	dd	V_V	15
 ʏ	y	V_#	15
 j	gj	C_V	15
 ɪ	i	V_V	15
-v	v	V_#	15
 f	f	C_C	14
 ɛ	eg	C_#	14
 o	or	C_C	14
 ɪ	i	V_#	13
 t	te	C_C	13
 ç	tj	#_V	13
-k	gg	V_V	13
+ɡ	gg	V_V	13
 m	m	C_#	13
 p	pp	V_#	12
 ʏ	y	V_C	12
 ç	k	V_C	12
 t	tt	V_C	12
 j	gj	V_V	12
-k	gg	V_#	12
+ɡ	gg	V_#	12
 ø	ø	C_V	11
 p	p	C_C	11
 i	i	V_C	11
 æ	a	C_V	11
 l	ld	V_#	11
+ɑ	a	C_V	10
 œ j	øy	C_C	10
-j	v	C_#	10
 ɛ	er	C_C	10
 n	n	C_C	10
 œ ʊ	au	#_C	10
@@ -216,10 +212,10 @@ h	h	V_V	10
 t	te	V_C	10
 i	id	C_#	10
 o	å	C_V	9
-ɑ	a	C_V	9
 œ j	au	C_C	9
 ɑ	ai	C_C	9
 ɲ	nnj	V_#	9
+ɲ	nn	V_#	9
 j	g	C_V	9
 ɑ	ar	C_#	9
 f	ff	V_V	9
@@ -227,14 +223,13 @@ j	hj	#_V	9
 ɲ	nd	V_#	8
 æ	æ	#_C	8
 p	p	C_#	8
-v	v	C_#	8
 u	o	C_V	8
-ɲ	nn	V_#	8
 ɪ	ig	C_#	8
 j	lj	#_V	8
 ø	ø	C_#	8
 ɛ	de	V_#	7
 s	ss	V_C	7
+ɛ	ê	C_C	7
 m	m	#_C	7
 y	y	C_#	7
 i	id	C_V	7
@@ -285,10 +280,10 @@ ç	kkj	V_V	5
 y	y	V_C	5
 j	g	V_V	5
 ɪ	id	C_#	5
-ɛ	le	C_C	5
 ʃ	s	C_C	5
+u	ó	C_C	5
 s	se	V_C	5
-k	gg	V_C	4
+ɡ	gg	V_C	4
 j	j	V_V	4
 ɛ	a	C_C	4
 ɪ	id	C_V	4
@@ -299,7 +294,6 @@ o	od	C_#	4
 j	ggj	V_V	4
 ʃ	sj	V_#	4
 ɲ k	nt	V_#	4
-j	a	V_C	4
 j	g	C_#	4
 ʃ	kj	C_V	4
 j	i	C_V	4
@@ -308,28 +302,29 @@ j	i	C_V	4
 j	dj	#_V	4
 l	lv	V_#	4
 ɲ	n	V_#	4
+ɲ	nn	V_C	4
 ʃ	skj	V_V	4
 ɲ	inn	V_C	4
 ʊ	ud	C_#	4
 l	lv	V_C	4
-u	ó	C_C	4
 r	rr	V_C	4
-j ɛ	vê	#_C	4
 m	m	C_C	4
 u	or	C_C	4
 ɛ	en	C_C	3
 ɲ j	ng	V_V	3
 œ	au	C_C	3
 j	d	V_#	3
-k ɛ	g	V_C	3
+ɡ ɛ	g	V_C	3
 æ	e	#_C	3
 l	llj	V_#	3
+k æ	ca	#_C	3
 ɛ	ed	C_V	3
 ʃ	stj	#_V	3
 ŋ	g	V_C	3
 m	dm	V_V	3
 ɪ	id	V_#	3
 k	ke	C_C	3
+ɛ	i	C_C	3
 œ j	au	C_#	3
 œ	ø	#_V	3
 y	yd	C_V	3
@@ -358,10 +353,9 @@ o	od	C_V	2
 r	vra	#_V	2
 ɛ	det	V_#	2
 ɛ	ed	C_C	2
-ɛ	ê	C_C	2
 ʊ ɲ	un	#_C	2
 ʊ	u	V_C	2
-k	ddj	V_#	2
+ɡ	ddj	V_#	2
 s	st	V_C	2
 i	ie	C_C	2
 ʉ	ud	C_V	2
@@ -369,8 +363,8 @@ i	ie	C_C	2
 j	fjo	C_V	2
 u r	rd	C_#	2
 k ɛ	c	#_C	2
+j	a	V_C	2
 ʝ	gj	V_V	2
-ɛ	i	C_C	2
 r	re	V_C	2
 o	o	C_V	2
 ʊ ŋ	u	C_C	2
@@ -378,7 +372,7 @@ o	o	C_V	2
 ɛ	er	C_#	2
 ɪ	dj	V_V	2
 ŋ ŋ	ng	V_V	2
-k æ	c	#_C	2
+j s	s	V_V	2
 ɛ	é	C_#	2
 æ r	rg	C_#	2
 ʝ	g	V_V	2
@@ -386,7 +380,7 @@ k æ	c	#_C	2
 ɲ	nn	V_V	2
 æ	er	#_C	2
 æ ʃ	er	C_C	2
-k	idd	V_#	2
+ɡ	idd	V_#	2
 ɑ	ah	C_#	2
 d	dd	V_C	2
 o	od	C_C	2
@@ -398,11 +392,11 @@ y k	ke	C_C	2
 œ j	au	#_C	2
 k	t	C_#	2
 ɛ j	a	C_C	2
-ʃ	ski	#_V	2
-k ʉ	u	C_C	2
+ɡ ʉ	u	C_C	2
 l	le	V_C	2
 y	ygj	C_V	2
-o j	ow	C_V	2
+ɛ	le	C_C	2
+o v	ow	C_V	2
 o	å	V_C	2
 ʃ	cha	#_V	2
 æ	t	C_C	2
@@ -416,7 +410,6 @@ m	e	C_#	2
 ø ʉ	au	C_C	2
 j	hj	C_V	2
 l	l	#_C	2
-ɲ	nn	V_C	2
 l	l	C_C	2
 s	t	V_C	2
 ʃ	skj	C_V	2
@@ -451,7 +444,7 @@ h	ho	#_V	1
 ø ɲ	rn	C_#	1
 ʉ	uv	C_V	1
 u	ud	C_#	1
-j	ve	C_C	1
+v	ve	C_C	1
 æ	êrl	C_C	1
 i d	i	#_C	1
 n	nn	C_#	1
@@ -467,13 +460,12 @@ l	lj	C_V	1
 i	ig	C_V	1
 s	ssh	V_V	1
 j ʏ	g	#_C	1
-k ɛ	yg	V_C	1
+ɡ ɛ	yg	V_C	1
 i	dig	C_#	1
 ɑ	dan	V_#	1
 y	yg	C_V	1
 t ɛ	t	#_C	1
-j ɛ	v	V_#	1
-k æ	ca	#_C	1
+v ɛ	v	V_#	1
 j s	se	V_#	1
 ɲ	nd	V_V	1
 ɲ ʃ	ns	V_C	1
@@ -542,7 +534,6 @@ d	dd	C_V	1
 ɑ	dar	C_C	1
 œ ʏ	ey	C_C	1
 ø	jøe	C_C	1
-o	lo	C_C	1
 s	ce	C_C	1
 o	aa	C_C	1
 y	y	V_#	1
@@ -568,15 +559,11 @@ ç i	ke	V_C	1
 ɲ	inn	V_V	1
 œ	o	C_C	1
 ɛ	er	#_#	1
-o k	ug	C_V	1
+o ɡ	ug	C_V	1
 d	l	V_C	1
 œ	øre	C_C	1
-b	bo	#_V	1
-o ɲ	nn	C_#	1
 ɑ r	a	C_V	1
 ɛ n	l	C_#	1
-v	vå	#_V	1
-o ɲ	nn	C_C	1
 n	ndh	V_V	1
 ʏ	yd	V_V	1
 o	on	C_C	1
@@ -593,10 +580,10 @@ s	cy	#_V	1
 t s	ds	V_V	1
 j	kj	C_V	1
 ɛ	ter	C_#	1
+o ɡ	ok	C_V	1
 d	r	C_C	1
 r œ	ød	C_#	1
 ʊ ɲ	on	#_C	1
-i ɲ	nn	C_C	1
 s	se	C_#	1
 æ ŋ	en	#_C	1
 s s	ds	V_C	1
@@ -622,15 +609,15 @@ k	ott	V_#	1
 b	bb	V_C	1
 j	i	V_#	1
 u	on	C_#	1
+ʃ	ski	#_V	1
 æ t	pt	C_C	1
 ɪ	ig	V_V	1
 ʊ p	ob	#_C	1
 m	e	C_C	1
-j	v	C_C	1
+v	v	C_C	1
 s	dsh	V_V	1
 i	idj	C_V	1
 ʉ	oo	C_C	1
-v ɛ	vi	#_C	1
 ɲ k	dt	V_#	1
 ʃ	kkj	V_V	1
 s o	zo	#_C	1
@@ -660,22 +647,19 @@ o	å	#_#	1
 u	sto	#_V	1
 ɛ	de	V_C	1
 u	oin	C_C	1
-ɛ	le	C_V	1
 k	tj	V_#	1
 k	ke	V_#	1
-u j	óv	C_V	1
 j j	i	V_V	1
 ɑ	e	#_V	1
-i j	iw	C_V	1
+i v	iw	C_V	1
 u	oh	#_C	1
 o	åd	C_#	1
 m	rn	V_C	1
 æ u	au	C_C	1
-ɑ	an	C_V	1
-u ŋ	ge	V_C	1
-k	r	C_#	1
+u ŋ	ng	V_C	1
+ɡ	er	C_#	1
 b	deb	C_V	1
-j o	vò	#_C	1
+v o	vò	#_C	1
 n s	nc	C_V	1
 v	san	#_V	1
 ɪ œ	dø	C_V	1
@@ -685,7 +669,7 @@ k v	qu	#_V	1
 l h	sl	V_V	1
 o	eha	C_C	1
 m o	ma	V_C	1
-j	v	#_C	1
+v	v	#_C	1
 o	aa	C_#	1
 d	l	C_C	1
 h u	hó	#_C	1
@@ -697,13 +681,13 @@ r	ra	V_#	1
 y	yd	V_V	1
 d ʃ	j	V_V	1
 ʃ ɪ	gi	#_C	1
-j ɛ	v	C_#	1
+v ɛ	v	C_#	1
 ʉ	ug	V_#	1
 u ŋ	un	C_C	1
 r	rd	C_V	1
 n ɪ	ny	C_#	1
 d ɛ	d	#_C	1
-j ɛ	v	V_C	1
+v ɛ	v	V_C	1
 d ɛ	d	V_#	1
 ɑ	dan	C_C	1
 s	ill	V_C	1
@@ -724,6 +708,7 @@ p	pø	#_V	1
 ø j	øy	C_#	1
 r ø	ra	#_V	1
 o u	ow	C_#	1
+k	g	C_V	1
 ʃ i	k	V_C	1
 i	i	#_#	1
 j	id	V_#	1
@@ -737,6 +722,7 @@ u	ors	C_C	1
 ʃ ʏ	y	V_C	1
 f	fu	#_V	1
 ʉ t	th	C_V	1
+k	g	C_C	1
 k	kkj	V_#	1
 d	de	V_C	1
 d i	de	#_#	1
@@ -752,12 +738,12 @@ r	rr	V_#	1
 ŋ k	uê	V_V	1
 ɛ t	te	C_#	1
 i	di	V_C	1
-v ɛ	vê	#_C	1
 b	bb	V_#	1
 f	dfø	C_V	1
 ɛ r	re	C_#	1
 ʃ	sjø	#_V	1
 œ l	lv	C_C	1
+k	g	V_C	1
 ɪ f	iv	V_C	1
 s	tss	C_V	1
 œ ʊ	au	#_#	1
@@ -796,7 +782,8 @@ i	i	V_#	1
 ɲ	nda	V_#	1
 ŋ	nn	V_C	1
 œ	au	#_C	1
-o k	òg	#_#	1
+o ɡ	òg	#_#	1
+o k	åg	C_C	1
 æ r	al	#_C	1
 œ j	øy	#_C	1
 ɑ	ad	#_V	1
@@ -823,7 +810,6 @@ t s	zz	V_V	1
 ʊ	un	C_C	1
 t	te	V_#	1
 ʃ	jo	#_V	1
-v	lv	C_V	1
 ʉ	ue	#_C	1
 œ	da	C_V	1
 m m	m	V_V	1
@@ -836,14 +822,14 @@ f o	vo	#_C	1
 b	be	C_V	1
 æ	ke	C_C	1
 ʏ	yr	C_C	1
-k	ggj	V_V	1
+ɡ	ggj	V_V	1
 b	be	C_C	1
 ɑ	at	C_#	1
 u	or	#_C	1
 h	hæ	#_V	1
 æ ʃ	ls	C_#	1
 l	lle	V_C	1
-j	ve	C_#	1
+v	ve	C_#	1
 œ f	øv	#_C	1
 ø p	øb	C_V	1
 ʃ l	ds	C_V	1

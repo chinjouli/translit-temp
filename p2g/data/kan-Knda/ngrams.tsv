@@ -10,7 +10,7 @@ gram	context	phones
 ನ	alone	n a
 ಮ	alone	m a
 ಂ	alone	a ṃ
-ಗ	alone	g a
+ಗ	alone	ɡ a
 ವ	alone	ʋ a
 ಲ	alone	l a
 ಹ	alone	h a
@@ -58,8 +58,8 @@ gram	context	phones
 ್ಟ	alone	ʈ a
 ದ್	alone	d̪
 ಲು	alone	l u
-ಂಗ	alone	ŋ g a
-ಗೆ	alone	g e
+ಂಗ	alone	ŋ ɡ a
+ಗೆ	alone	ɡ e
 ಡು	alone	ɖ u
 ಳು	alone	ɭ u
 ತ್ತ	alone	t̪ t̪ a
@@ -101,8 +101,8 @@ gram	context	phones
 ನಾ	alone	n aː
 ್ಣ	alone	ɳ a
 ಹಿ	alone	h i
-ಗು	alone	g u
-ಿಗ	alone	i g a
+ಗು	alone	ɡ u
+ಿಗ	alone	i ɡ a
 ಂಡ	alone	ɳ ɖ a
 ಪ್ರ	alone	p r a
 ್ಮ	alone	m a
@@ -117,7 +117,7 @@ gram	context	phones
 ಎ	alone	e
 ಮು	alone	m u
 ಷ್	alone	ʂ
-ಗಿ	alone	g i
+ಗಿ	alone	ɡ i
 ವರ	alone	ʋ a r a
 ಂಬ	alone	m b a
 ಒ	alone	o
@@ -139,7 +139,7 @@ gram	context	phones
 ಳ್	alone	ɭ
 ಡೆ	alone	ɖ e
 ಾಸ	alone	aː s a
-ಅಂಗ	alone	a ŋ g a
+ಅಂಗ	alone	a ŋ ɡ a
 ಥ	alone	t̪ʰ a
 ಂತ	alone	n t̪ a
 ಖ	alone	kʰ a
@@ -147,7 +147,7 @@ gram	context	phones
 ಸಾ	alone	s aː
 ರೆ	alone	r e
 ೃ	alone	r u
-ಗ್	alone	g
+ಗ್	alone	ɡ
 ಕಿ	alone	k i
 ಲೆ	alone	l e
 ಪರ	alone	p a r a
@@ -163,7 +163,7 @@ gram	context	phones
 ್ದ	alone	d̪ a
 ುಳ	alone	u ɭ a
 ರೋ	alone	r oː
-ುಗ	alone	u g a
+ುಗ	alone	u ɡ a
 ಮೆ	alone	m e
 ಚು	alone	t ʃ u
 ತೆ	alone	t̪ e
@@ -176,9 +176,9 @@ gram	context	phones
 ಪಾ	alone	p aː
 ಾಳ	alone	aː ɭ a
 ಬ್	alone	b
-ಿಗೆ	alone	i g e
+ಿಗೆ	alone	i ɡ e
 ಾತ	alone	aː t̪ a
-ಗಡ	alone	g a ɖ a
+ಗಡ	alone	ɡ a ɖ a
 ುಡ	alone	u ɖ a
 ಹೆ	alone	h e
 ಿನ	alone	i n a
@@ -187,7 +187,7 @@ gram	context	phones
 ್ರಿ	alone	r i
 ಿರ	alone	i r a
 ರೀ	alone	r iː
-ಗಾ	alone	g aː
+ಗಾ	alone	ɡ aː
 ಕೋ	alone	k oː
 ದ್ದ	alone	d̪ d̪ a
 ುಂ	alone	u a ṃ
@@ -196,7 +196,7 @@ gram	context	phones
 ಿಕೆ	alone	i k e
 ೀರ	alone	iː r a
 ಯು	alone	j u
-ಾಗ	alone	aː g a
+ಾಗ	alone	aː ɡ a
 ರಣ	alone	r a ɳ a
 ತಾ	alone	t̪ aː
 ದ್ರ	alone	d̪ r a
@@ -217,11 +217,11 @@ gram	context	phones
 ್ಯಾ	alone	j aː
 ಿಮ	alone	i m a
 ಬರ	alone	b a r a
-್ಗ	alone	g a
+್ಗ	alone	ɡ a
 ಜು	alone	d ʒ u
-ಗಡಿ	alone	g a ɖ i
+ಗಡಿ	alone	ɡ a ɖ i
 ಣು	alone	ɳ u
-ಅಗ	alone	a g a
+ಅಗ	alone	a ɡ a
 ಮೇ	alone	m eː
 ಕ್ರ	alone	k r a
 ುವ	alone	u ʋ a
@@ -249,15 +249,15 @@ gram	context	phones
 ದೇ	alone	d̪ eː
 ಿವ	alone	i ʋ a
 ಜಾ	alone	d ʒ aː
-ಗಳ	alone	g a ɭ a
-ಂಗಡ	alone	ŋ g a ɖ a
+ಗಳ	alone	ɡ a ɭ a
+ಂಗಡ	alone	ŋ ɡ a ɖ a
 ್ಚು	alone	t ʃ u
 ್ಕು	alone	k u
 ತ್ಯ	alone	t̪ j a
 ್ಲು	alone	l u
 ಂಜ	alone	ɲ d ʒ a
 ಸ್ವ	alone	s ʋ a
-ಗೋ	alone	g oː
+ಗೋ	alone	ɡ oː
 ಅನ	alone	a n a
 ಾರ್	alone	aː r
 ್ಧ	alone	d̪ ʱ a
@@ -332,14 +332,14 @@ gram	context	phones
 ೆಯ	alone	e j a
 ಾಶ	alone	aː ʃ a
 ಶಿ	alone	ʃ i
-ೋಗ	alone	oː g a
+ೋಗ	alone	oː ɡ a
 ಂಚ	alone	ɲ t ʃ a
 ಧ್ಯ	alone	d̪ ʱ j a
 ್ಸ	alone	s a
 ಾತ್	alone	aː t̪
 ಸೇ	alone	s eː
 ಶ್ರ	alone	ʃ r a
-ಗಲ	alone	g a l a
+ಗಲ	alone	ɡ a l a
 ೋಪ	alone	oː p a
 ಕಕ	alone	k a k a
 ುಡಿ	alone	u ɖ i
@@ -398,7 +398,7 @@ gram	context	phones
 ವಲ	alone	ʋ a l a
 ಮಾನ	alone	m aː n a
 ಅಡ	alone	a ɖ a
-ಗಾರ	alone	g aː r a
+ಗಾರ	alone	ɡ aː r a
 ಾವಿ	alone	aː ʋ i
 ಜ್ಜ	alone	d ʒ d ʒ a
 ರಂ	alone	r a ṃ
@@ -425,7 +425,7 @@ gram	context	phones
 ಾರಾ	alone	aː r aː
 ರಾಯ	alone	r aː j a
 ರಾಮ	alone	r aː m a
-ಲಗ	alone	l a g a
+ಲಗ	alone	l a ɡ a
 ಇಂ	alone	i a ṃ
 ್ಯೆ	alone	j e
 ಇವ	alone	i ʋ a
@@ -450,7 +450,7 @@ gram	context	phones
 ಿಳ	alone	i ɭ a
 ಯ್	alone	j
 ವರ್	alone	ʋ a r
-ರ್ಗ	alone	r g a
+ರ್ಗ	alone	r ɡ a
 ಇರ	alone	i r a
 ುಪ	alone	u p a
 ವಾಸ	alone	ʋ aː s a
@@ -461,7 +461,7 @@ gram	context	phones
 ಅಪ	alone	a p a
 ಜನ	alone	d ʒ a n a
 ಞ	alone	ɲ a
-ಗ್ರ	alone	g r a
+ಗ್ರ	alone	ɡ r a
 ಸೀ	alone	s iː
 ುಡು	alone	u ɖ u
 ಬಲ	alone	b a l a
@@ -470,13 +470,13 @@ gram	context	phones
 ೋಡ	alone	oː ɖ a
 ೆಬ	alone	e b a
 ಂಕಿ	alone	ŋ k i
-ರಗ	alone	r a g a
+ರಗ	alone	r a ɡ a
 ಸರೋ	alone	s a r oː
 ರೋವ	alone	r oː ʋ a
 ೋವರ	alone	oː ʋ a r a
 ಹಲ	alone	h a l a
-ಗಣ	alone	g a ɳ a
-ಿಂಗ	alone	i ŋ g a
+ಗಣ	alone	ɡ a ɳ a
+ಿಂಗ	alone	i ŋ ɡ a
 ನೋ	alone	n oː
 ುರಿ	alone	u r i
 ರ್ಥ	alone	r t̪ʰ a
@@ -500,7 +500,7 @@ gram	context	phones
 ರ್ಚ	alone	r t ʃ a
 ಂಪ	alone	m p a
 ್ನಡ	alone	n a ɖ a
-ಡಿಗ	alone	ɖ i g a
+ಡಿಗ	alone	ɖ i ɡ a
 ಚಾ	alone	t ʃ aː
 ನಕ	alone	n a k a
 ಾಕು	alone	aː k u
@@ -516,7 +516,7 @@ gram	context	phones
 ಆಸ	alone	aː s a
 ಪತ	alone	p a t̪ a
 ುಷ್	alone	u ʂ
-ರೋಗ	alone	r oː g a
+ರೋಗ	alone	r oː ɡ a
 ಂದು	alone	n d̪ u
 ಹ್	alone	h
 ್ರಹ	alone	r a h a
@@ -528,7 +528,7 @@ gram	context	phones
 ಸ್ಸ	alone	s s a
 ಬೆಳ	alone	b e ɭ a
 ಂಡು	alone	ɳ ɖ u
-ಗಳು	alone	g a ɭ u
+ಗಳು	alone	ɡ a ɭ u
 ಿಮೆ	alone	i m e
 ಷಿ	alone	ʂ i
 ವಳ	alone	ʋ a ɭ a
@@ -537,14 +537,14 @@ gram	context	phones
 ದೇವ	alone	d̪ eː ʋ a
 ರಿತ	alone	r i t̪ a
 ೇತ	alone	eː t̪ a
-ಗರ	alone	g a r a
+ಗರ	alone	ɡ a r a
 ಹರ	alone	h a r a
 ಲತ	alone	l a t̪ a
 ರತ	alone	r a t̪ a
 ೊತ	alone	o t̪ a
 ಚಿಕ	alone	t ʃ i k a
 ಂಟು	alone	ɳ ʈ u
-ಗತ	alone	g a t̪ a
+ಗತ	alone	ɡ a t̪ a
 ಹಣ	alone	h a ɳ a
 ಡಿಸ	alone	ɖ i s a
 ಟಾ	alone	ʈ aː
@@ -558,7 +558,7 @@ gram	context	phones
 ೆಣ	alone	e ɳ a
 ೀರು	alone	iː r u
 ೆಂಬ	alone	e m b a
-ಗುರ	alone	g u r a
+ಗುರ	alone	ɡ u r a
 ಹಿತ	alone	h i t̪ a
 ನವ	alone	n a ʋ a
 ಹುಡ	alone	h u ɖ a
@@ -578,7 +578,7 @@ gram	context	phones
 ಹಸ	alone	h a s a
 ರಕ್	alone	r a k
 ಮಣ	alone	m a ɳ a
-ಸಗ	alone	s a g a
+ಸಗ	alone	s a ɡ a
 ಿಟ	alone	i ʈ a
 ಾಳಿ	alone	aː ɭ i
 ಹತ	alone	h a t̪ a
@@ -594,7 +594,7 @@ gram	context	phones
 ಿಚ	alone	i t ʃ a
 ಬೀ	alone	b iː
 ್ತ್	alone	t̪
-ಗಿಲ	alone	g i l a
+ಗಿಲ	alone	ɡ i l a
 ಾಯು	alone	aː j u
 ಉಚ	alone	u t ʃ a
 ುಸು	alone	u s u

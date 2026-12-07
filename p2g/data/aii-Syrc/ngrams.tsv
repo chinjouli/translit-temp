@@ -17,7 +17,7 @@ gram	context	phones
 ܣ	alone	s
 ܟ	alone	k
 ܥ	alone	ʕ
-ܓ	alone	g
+ܓ	alone	ɡ
 ܝܐ	alone	j ʔ
 ܢܐ	alone	n ʔ
 ܛ	alone	tˤ
@@ -85,11 +85,11 @@ gram	context	phones
 ܡܠ	alone	m l
 ܪܬܐ	alone	r t ʔ
 ܣܪ	alone	s r
-ܪܓ	alone	r g
-ܓܪ	alone	g r
+ܪܓ	alone	r ɡ
+ܓܪ	alone	ɡ r
 ܪܢ	alone	r n
 ܡܥ	alone	m ʕ
-ܓܘ	alone	g w
+ܓܘ	alone	ɡ w
 ܥܐ	alone	ʕ ʔ
 ܕܪ	alone	d r
 ܝܩ	alone	j q
@@ -112,7 +112,7 @@ gram	context	phones
 ܝܪܐ	alone	j r ʔ
 ܦܘ	alone	p w
 ܝܒ	alone	j b
-ܓܠ	alone	g l
+ܓܠ	alone	ɡ l
 ܛܪ	alone	tˤ r
 ܫܝ	alone	ʃ j
 ܘܫ	alone	w ʃ
@@ -126,7 +126,7 @@ gram	context	phones
 ܠܬ	alone	l t
 ܪܡ	alone	r m
 ܪܩ	alone	r q
-ܓܐ	alone	g ʔ
+ܓܐ	alone	ɡ ʔ
 ܒܢ	alone	b n
 ܘܪܐ	alone	w r ʔ
 ܘܐ	alone	w ʔ
@@ -143,7 +143,7 @@ gram	context	phones
 ܫܡ	alone	ʃ m
 ܘܒ	alone	w b
 ܡܙ	alone	m z
-ܓܝ	alone	g j
+ܓܝ	alone	ɡ j
 ܠܦ	alone	l p
 ܚܪ	alone	ħ r
 ܬܢ	alone	t n
@@ -190,12 +190,12 @@ gram	context	phones
 ܪܥ	alone	r ʕ
 ܨܐ	alone	sˤ ʔ
 ܚܕ	alone	ħ d
-ܡܓ	alone	m g
+ܡܓ	alone	m ɡ
 ܗܘ	alone	h w
 ܠܬܐ	alone	l t ʔ
 ܥܪ	alone	ʕ r
 ܝܘܬ	alone	j w t
-ܘܓ	alone	w g
+ܘܓ	alone	w ɡ
 ܣܢ	alone	s n
 ܣܦ	alone	s p
 ܦܢ	alone	p n
@@ -206,7 +206,7 @@ gram	context	phones
 ܟܬ	alone	k t
 ܥܠ	alone	ʕ l
 ܐܟ	alone	ʔ k
-ܓܢ	alone	g n
+ܓܢ	alone	ɡ n
 ܠܢ	alone	l n
 ܘܝܐ	alone	w j ʔ
 ܪܛ	alone	r tˤ
@@ -222,7 +222,7 @@ gram	context	phones
 ܬܚ	alone	t ħ
 ܬܡ	alone	t m
 ܡܡ	alone	m m
-ܓܡ	alone	g m
+ܓܡ	alone	ɡ m
 ܨܝ	alone	sˤ j
 ܘܪܬ	alone	w r t
 ܥܢ	alone	ʕ n
@@ -230,7 +230,7 @@ gram	context	phones
 ܕܥ	alone	d ʕ
 ܠܩ	alone	l q
 ܚܢ	alone	ħ n
-ܢܓ	alone	n g
+ܢܓ	alone	n ɡ
 ܛܠ	alone	tˤ l
 ܬܩ	alone	t q
 ܛܢ	alone	tˤ n
@@ -274,7 +274,7 @@ gram	context	phones
 ܕܝܐ	alone	d j ʔ
 ܢܒ	alone	n b
 ܚܒ	alone	ħ b
-ܠܓ	alone	l g
+ܠܓ	alone	l ɡ
 ܟܡ	alone	k m
 ܢܛ	alone	n tˤ
 ܝܡܐ	alone	j m ʔ
@@ -299,7 +299,7 @@ gram	context	phones
 ܝܥ	alone	j ʕ
 ܢܣ	alone	n s
 ܪܨ	alone	r sˤ
-ܝܓ	alone	j g
+ܝܓ	alone	j ɡ
 ܡܗ	alone	m h
 ܝܕܐ	alone	j d ʔ
 ܠܥ	alone	l ʕ
@@ -332,7 +332,7 @@ gram	context	phones
 ܣܝܐ	alone	s j ʔ
 ܗܠ	alone	h l
 ܫܟ	alone	ʃ k
-ܓܕ	alone	g d
+ܓܕ	alone	ɡ d
 ܢܚ	alone	n ħ
 ܪܝܬ	alone	r j t
 ܫܝܐ	alone	ʃ j ʔ
@@ -356,7 +356,7 @@ gram	context	phones
 ܣܪܐ	alone	s r ʔ
 ܬܦ	alone	t p
 ܒܪܐ	alone	b r ʔ
-ܓܠܝ	alone	g l j
+ܓܠܝ	alone	ɡ l j
 ܢܪ	alone	n r
 ܕܢܐ	alone	d n ʔ
 ܒܢܐ	alone	b n ʔ
@@ -374,13 +374,13 @@ gram	context	phones
 ܩܘܪ	alone	q w r
 ܘܚܐ	alone	w ħ ʔ
 ܒܘܪ	alone	b w r
-ܐܓ	alone	ʔ g
+ܐܓ	alone	ʔ ɡ
 ܗܕ	alone	h d
 ܥܢܐ	alone	ʕ n ʔ
 ܡܫܘ	alone	m ʃ w
 ܠܛ	alone	l tˤ
 ܠܢܐ	alone	l n ʔ
-ܓܫ	alone	g ʃ
+ܓܫ	alone	ɡ ʃ
 ܬܢܐ	alone	t n ʔ
 ܡܦܪ	alone	m p r
 ܠܟ	alone	l k
@@ -393,7 +393,7 @@ gram	context	phones
 ܕܪܐ	alone	d r ʔ
 ܟܦ	alone	k p
 ܠܝܠ	alone	l j l
-ܓܘܢ	alone	g w n
+ܓܘܢ	alone	ɡ w n
 ܣܘܪ	alone	s w r
 ܘܪܘ	alone	w r w
 ܡܠܐ	alone	m l ʔ
@@ -401,12 +401,12 @@ gram	context	phones
 ܘܕܝ	alone	w d j
 ܣܢܐ	alone	s n ʔ
 ܩܪܐ	alone	q r ʔ
-ܬܓ	alone	t g
+ܬܓ	alone	t ɡ
 ܨܦ	alone	sˤ p
 ܬܝܢ	alone	t j n
 ܒܟ	alone	b k
 ܢܘܢ	alone	n w n
-ܙܓ	alone	z g
+ܙܓ	alone	z ɡ
 ܡܘܢ	alone	m w n
 ܛܪܐ	alone	tˤ r ʔ
 ܒܣ	alone	b s
@@ -451,7 +451,7 @@ gram	context	phones
 ܘܫܐ	alone	w ʃ ʔ
 ܬܝܐ	alone	t j ʔ
 ܟܕ	alone	k d
-ܓܠܐ	alone	g l ʔ
+ܓܠܐ	alone	ɡ l ʔ
 ܙܥ	alone	z ʕ
 ܡܝܪ	alone	m j r
 ܢܟ	alone	n k
@@ -467,9 +467,9 @@ gram	context	phones
 ܫܘܥ	alone	ʃ w ʕ
 ܝܪܘ	alone	j r w
 ܪܝܫ	alone	r j ʃ
-ܓܒ	alone	g b
+ܓܒ	alone	ɡ b
 ܡܠܝ	alone	m l j
-ܓܝܐ	alone	g j ʔ
+ܓܝܐ	alone	ɡ j ʔ
 ܣܝܢ	alone	s j n
 ܒܘܠ	alone	b w l
 ܣܛܢ	alone	s tˤ n
@@ -485,7 +485,7 @@ gram	context	phones
 ܥܒܕ	alone	ʕ b d
 ܡܣܪ	alone	m s r
 ܠܝܘ	alone	l j w
-ܪܓܘ	alone	r g w
+ܪܓܘ	alone	r ɡ w
 ܢܕܝ	alone	n d j
 ܥܒܪ	alone	ʕ b r
 ܘܥܐ	alone	w ʕ ʔ
@@ -522,14 +522,14 @@ gram	context	phones
 ܗܡ	alone	h m
 ܬܠܬ	alone	t l t
 ܒܢܝ	alone	b n j
-ܪܓܐ	alone	r g ʔ
+ܪܓܐ	alone	r ɡ ʔ
 ܟܘܪ	alone	k w r
 ܩܒ	alone	q b
 ܢܨ	alone	n sˤ
 ܝܪܝ	alone	j r j
 ܪܢܝ	alone	r n j
 ܦܛ	alone	p tˤ
-ܫܓ	alone	ʃ g
+ܫܓ	alone	ʃ ɡ
 ܒܝܬ	alone	b j t
 ܦܪܐ	alone	p r ʔ
 ܛܦ	alone	tˤ p
@@ -546,12 +546,12 @@ gram	context	phones
 ܘܠܦ	alone	w l p
 ܢܡ	alone	n m
 ܝܛܐ	alone	j tˤ ʔ
-ܡܓܪ	alone	m g r
+ܡܓܪ	alone	m ɡ r
 ܪܠ	alone	r l
-ܓܙ	alone	g z
+ܓܙ	alone	ɡ z
 ܥܝܐ	alone	ʕ j ʔ
 ܒܥܐ	alone	b ʕ ʔ
-ܓܪܐ	alone	g r ʔ
+ܓܪܐ	alone	ɡ r ʔ
 ܚܡܐ	alone	ħ m ʔ
 ܝܙܐ	alone	j z ʔ
 ܡܐܐ	alone	m ʔ ʔ
@@ -560,9 +560,9 @@ gram	context	phones
 ܫܠܝ	alone	ʃ l j
 ܟܬܐ	alone	k t ʔ
 ܘܣܬ	alone	w s t
-ܣܓ	alone	s g
+ܣܓ	alone	s ɡ
 ܬܫܥ	alone	t ʃ ʕ
-ܓܘܪ	alone	g w r
+ܓܘܪ	alone	ɡ w r
 ܚܝܐ	alone	ħ j ʔ
 ܪܒܥ	alone	r b ʕ
 ܚܩ	alone	ħ q

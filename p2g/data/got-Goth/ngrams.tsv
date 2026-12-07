@@ -21,9 +21,9 @@ gram	context	phones
 𐌳	between_vowels	d
 𐌳	between_consonants	d
 𐌳	alone	d
-𐌲	between_vowels	g
-𐌲	between_consonants	g
-𐌲	alone	g
+𐌲	between_vowels	ɡ
+𐌲	between_consonants	ɡ
+𐌲	alone	ɡ
 𐌸	between_vowels	þ
 𐌸	between_consonants	þ
 𐌸	alone	þ
@@ -41,8 +41,8 @@ gram	context	phones
 𐍆	alone	f
 𐌻	between_vowels	l
 𐌻	alone	l
-𐌲𐌰	between_consonants	g a
-𐌲𐌰	alone	g a
+𐌲𐌰	between_consonants	ɡ a
+𐌲𐌰	alone	ɡ a
 𐍅	between_vowels	w
 𐍅	between_consonants	w
 𐍅	alone	w
@@ -122,8 +122,8 @@ gram	context	phones
 𐌿𐍃	between_vowels	u s
 𐌿𐍃	between_consonants	u s
 𐌿𐍃	alone	u s
-𐌰𐌲	between_consonants	a g
-𐌰𐌲	alone	a g
+𐌰𐌲	between_consonants	a ɡ
+𐌰𐌲	alone	a ɡ
 𐌼𐌰	between_consonants	m a
 𐌼𐌰	alone	m a
 𐍃𐍄	between_vowels	s t
@@ -191,9 +191,9 @@ gram	context	phones
 𐌽𐌳𐌰	alone	n d a
 𐌰𐌽𐌰	between_consonants	a n a
 𐌰𐌽𐌰	alone	a n a
-𐌹𐌲	between_vowels	i g
-𐌹𐌲	between_consonants	i g
-𐌹𐌲	alone	i g
+𐌹𐌲	between_vowels	i ɡ
+𐌹𐌲	between_consonants	i ɡ
+𐌹𐌲	alone	i ɡ
 𐌽𐌹	between_vowels	n i
 𐌽𐌹	between_consonants	n i
 𐌽𐌹	alone	n i
@@ -237,9 +237,9 @@ gram	context	phones
 𐌷𐌿	between_vowels	h u
 𐌷𐌿	between_consonants	h u
 𐌷𐌿	alone	h u
-𐌲𐌰𐌱	between_vowels	g a b
-𐌲𐌰𐌱	between_consonants	g a b
-𐌲𐌰𐌱	alone	g a b
+𐌲𐌰𐌱	between_vowels	ɡ a b
+𐌲𐌰𐌱	between_consonants	ɡ a b
+𐌲𐌰𐌱	alone	ɡ a b
 𐌵	between_vowels	q
 𐌵	between_consonants	q
 𐌵	alone	q
@@ -254,9 +254,9 @@ gram	context	phones
 𐍀	between_vowels	p
 𐍀	between_consonants	p
 𐍀	alone	p
-𐌲𐌲	between_vowels	g g
-𐌲𐌲	between_consonants	g g
-𐌲𐌲	alone	g g
+𐌲𐌲	between_vowels	ɡ ɡ
+𐌲𐌲	between_consonants	ɡ ɡ
+𐌲𐌲	alone	ɡ ɡ
 𐌰𐍅	between_consonants	a w
 𐌰𐍅	alone	a w
 𐍅𐌴	between_vowels	w ē
@@ -294,9 +294,9 @@ gram	context	phones
 𐍅𐌰𐌽	between_vowels	w a n
 𐍅𐌰𐌽	between_consonants	w a n
 𐍅𐌰𐌽	alone	w a n
-𐌲𐌰𐌽	between_vowels	g a n
-𐌲𐌰𐌽	between_consonants	g a n
-𐌲𐌰𐌽	alone	g a n
+𐌲𐌰𐌽	between_vowels	ɡ a n
+𐌲𐌰𐌽	between_consonants	ɡ a n
+𐌲𐌰𐌽	alone	ɡ a n
 𐌿𐍂𐌰	between_consonants	u r a
 𐌿𐍂𐌰	alone	u r a
 𐌳𐌾𐌰	between_consonants	d j a
@@ -355,9 +355,9 @@ gram	context	phones
 𐍂𐍉	alone	r ō
 𐌰𐌼𐌰	between_consonants	a m a
 𐌰𐌼𐌰	alone	a m a
-𐌲𐌰𐍃	between_vowels	g a s
-𐌲𐌰𐍃	between_consonants	g a s
-𐌲𐌰𐍃	alone	g a s
+𐌲𐌰𐍃	between_vowels	ɡ a s
+𐌲𐌰𐍃	between_consonants	ɡ a s
+𐌲𐌰𐍃	alone	ɡ a s
 𐌶	between_vowels	z
 𐌶	between_consonants	z
 𐌶	alone	z
@@ -381,9 +381,9 @@ gram	context	phones
 𐌿𐌽𐌳	alone	u n d
 𐌹𐍄𐌰	between_consonants	i t a
 𐌹𐍄𐌰	alone	i t a
-𐌲𐌰𐌷	between_vowels	g a h
-𐌲𐌰𐌷	between_consonants	g a h
-𐌲𐌰𐌷	alone	g a h
+𐌲𐌰𐌷	between_vowels	ɡ a h
+𐌲𐌰𐌷	between_consonants	ɡ a h
+𐌲𐌰𐌷	alone	ɡ a h
 𐍂𐌰𐌹	between_vowels	r a i
 𐍂𐌰𐌹	between_consonants	r a i
 𐍂𐌰𐌹	alone	r a i
@@ -423,21 +423,21 @@ gram	context	phones
 𐌸𐌴	between_vowels	þ ē
 𐌸𐌴	between_consonants	þ ē
 𐌸𐌴	alone	þ ē
-𐌲𐌹	between_vowels	g i
-𐌲𐌹	between_consonants	g i
-𐌲𐌹	alone	g i
+𐌲𐌹	between_vowels	ɡ i
+𐌲𐌹	between_consonants	ɡ i
+𐌲𐌹	alone	ɡ i
 𐍂𐌹𐌽	between_vowels	r i n
 𐍂𐌹𐌽	between_consonants	r i n
 𐍂𐌹𐌽	alone	r i n
-𐌿𐌲	between_vowels	u g
-𐌿𐌲	between_consonants	u g
-𐌿𐌲	alone	u g
+𐌿𐌲	between_vowels	u ɡ
+𐌿𐌲	between_consonants	u ɡ
+𐌿𐌲	alone	u ɡ
 𐌽𐌾	between_vowels	n j
 𐌽𐌾	between_consonants	n j
 𐌽𐌾	alone	n j
-𐌲𐌰𐍂	between_vowels	g a r
-𐌲𐌰𐍂	between_consonants	g a r
-𐌲𐌰𐍂	alone	g a r
+𐌲𐌰𐍂	between_vowels	ɡ a r
+𐌲𐌰𐍂	between_consonants	ɡ a r
+𐌲𐌰𐍂	alone	ɡ a r
 𐌷𐌿𐌽	between_vowels	h u n
 𐌷𐌿𐌽	between_consonants	h u n
 𐌷𐌿𐌽	alone	h u n
@@ -455,22 +455,22 @@ gram	context	phones
 𐌼𐌴	between_vowels	m ē
 𐌼𐌴	between_consonants	m ē
 𐌼𐌴	alone	m ē
-𐌲𐌰𐌼	between_vowels	g a m
-𐌲𐌰𐌼	between_consonants	g a m
-𐌲𐌰𐌼	alone	g a m
+𐌲𐌰𐌼	between_vowels	ɡ a m
+𐌲𐌰𐌼	between_consonants	ɡ a m
+𐌲𐌰𐌼	alone	ɡ a m
 𐌸𐌾	between_vowels	þ j
 𐌸𐌾	between_consonants	þ j
 𐌸𐌾	alone	þ j
 𐌻𐌴𐌹	between_vowels	l ē i
 𐌻𐌴𐌹	alone	l ē i
-𐌰𐌲𐌲	between_consonants	a g g
-𐌰𐌲𐌲	alone	a g g
-𐌲𐍂	between_vowels	g r
-𐌲𐍂	between_consonants	g r
-𐌲𐍂	alone	g r
-𐍂𐌰𐌲	between_vowels	r a g
-𐍂𐌰𐌲	between_consonants	r a g
-𐍂𐌰𐌲	alone	r a g
+𐌰𐌲𐌲	between_consonants	a ɡ ɡ
+𐌰𐌲𐌲	alone	a ɡ ɡ
+𐌲𐍂	between_vowels	ɡ r
+𐌲𐍂	between_consonants	ɡ r
+𐌲𐍂	alone	ɡ r
+𐍂𐌰𐌲	between_vowels	r a ɡ
+𐍂𐌰𐌲	between_consonants	r a ɡ
+𐍂𐌰𐌲	alone	r a ɡ
 𐌻𐌰𐌿	between_vowels	l a u
 𐌻𐌰𐌿	alone	l a u
 𐌾𐌰𐌹	between_vowels	j a i
@@ -611,8 +611,8 @@ gram	context	phones
 𐌽𐌳𐌹	alone	n d i
 𐌻𐌸	between_vowels	l þ
 𐌻𐌸	alone	l þ
-𐌰𐌲𐌰	between_consonants	a g a
-𐌰𐌲𐌰	alone	a g a
+𐌰𐌲𐌰	between_consonants	a ɡ a
+𐌰𐌲𐌰	alone	a ɡ a
 𐌹𐌽𐌳	between_vowels	i n d
 𐌹𐌽𐌳	between_consonants	i n d
 𐌹𐌽𐌳	alone	i n d
@@ -691,9 +691,9 @@ gram	context	phones
 𐍆𐌰𐍂	alone	f a r
 𐌹𐌸𐌰	between_consonants	i þ a
 𐌹𐌸𐌰	alone	i þ a
-𐌲𐌾	between_vowels	g j
-𐌲𐌾	between_consonants	g j
-𐌲𐌾	alone	g j
+𐌲𐌾	between_vowels	ɡ j
+𐌲𐌾	between_consonants	ɡ j
+𐌲𐌾	alone	ɡ j
 𐍆𐌿𐌻	between_vowels	f u l
 𐍆𐌿𐌻	alone	f u l
 𐌰𐍃𐌹	between_consonants	a s i
@@ -713,20 +713,20 @@ gram	context	phones
 𐌿𐌾	between_vowels	u j
 𐌿𐌾	between_consonants	u j
 𐌿𐌾	alone	u j
-𐌲𐌰𐌳	between_vowels	g a d
-𐌲𐌰𐌳	between_consonants	g a d
-𐌲𐌰𐌳	alone	g a d
-𐌲𐌾𐌰	between_consonants	g j a
-𐌲𐌾𐌰	alone	g j a
+𐌲𐌰𐌳	between_vowels	ɡ a d
+𐌲𐌰𐌳	between_consonants	ɡ a d
+𐌲𐌰𐌳	alone	ɡ a d
+𐌲𐌾𐌰	between_consonants	ɡ j a
+𐌲𐌾𐌰	alone	ɡ j a
 𐌼𐌹𐍃	between_vowels	m i s
 𐌼𐌹𐍃	between_consonants	m i s
 𐌼𐌹𐍃	alone	m i s
 𐌳𐌿𐌽	between_vowels	d u n
 𐌳𐌿𐌽	between_consonants	d u n
 𐌳𐌿𐌽	alone	d u n
-𐍂𐌲	between_vowels	r g
-𐍂𐌲	between_consonants	r g
-𐍂𐌲	alone	r g
+𐍂𐌲	between_vowels	r ɡ
+𐍂𐌲	between_consonants	r ɡ
+𐍂𐌲	alone	r ɡ
 𐌿𐍂𐍃	between_vowels	u r s
 𐌿𐍂𐍃	between_consonants	u r s
 𐌿𐍂𐍃	alone	u r s
@@ -741,12 +741,12 @@ gram	context	phones
 𐍄𐌿	between_vowels	t u
 𐍄𐌿	between_consonants	t u
 𐍄𐌿	alone	t u
-𐌲𐍅	between_vowels	g w
-𐌲𐍅	between_consonants	g w
-𐌲𐍅	alone	g w
-𐌲𐌲𐍅	between_vowels	g g w
-𐌲𐌲𐍅	between_consonants	g g w
-𐌲𐌲𐍅	alone	g g w
+𐌲𐍅	between_vowels	ɡ w
+𐌲𐍅	between_consonants	ɡ w
+𐌲𐍅	alone	ɡ w
+𐌲𐌲𐍅	between_vowels	ɡ ɡ w
+𐌲𐌲𐍅	between_consonants	ɡ ɡ w
+𐌲𐌲𐍅	alone	ɡ ɡ w
 𐌰𐌽𐌸	between_consonants	a n þ
 𐌰𐌽𐌸	alone	a n þ
 𐌹𐌶	between_vowels	i z
@@ -790,8 +790,8 @@ gram	context	phones
 𐍅𐍉	between_vowels	w ō
 𐍅𐍉	between_consonants	w ō
 𐍅𐍉	alone	w ō
-𐌹𐌲𐌰	between_consonants	i g a
-𐌹𐌲𐌰	alone	i g a
+𐌹𐌲𐌰	between_consonants	i ɡ a
+𐌹𐌲𐌰	alone	i ɡ a
 𐍂𐍂	between_vowels	r r
 𐍂𐍂	between_consonants	r r
 𐍂𐍂	alone	r r
@@ -815,15 +815,15 @@ gram	context	phones
 𐌹𐍃𐍃	alone	i s s
 𐌷𐌻	between_vowels	h l
 𐌷𐌻	alone	h l
-𐌹𐌲𐌲	between_vowels	i g g
-𐌹𐌲𐌲	between_consonants	i g g
-𐌹𐌲𐌲	alone	i g g
+𐌹𐌲𐌲	between_vowels	i ɡ ɡ
+𐌹𐌲𐌲	between_consonants	i ɡ ɡ
+𐌹𐌲𐌲	alone	i ɡ ɡ
 𐌺𐌴	between_vowels	k ē
 𐌺𐌴	between_consonants	k ē
 𐌺𐌴	alone	k ē
-𐌲𐌰𐍄	between_vowels	g a t
-𐌲𐌰𐍄	between_consonants	g a t
-𐌲𐌰𐍄	alone	g a t
+𐌲𐌰𐍄	between_vowels	ɡ a t
+𐌲𐌰𐍄	between_consonants	ɡ a t
+𐌲𐌰𐍄	alone	ɡ a t
 𐌺𐌾𐌰	between_consonants	k j a
 𐌺𐌾𐌰	alone	k j a
 𐌰𐍄𐌾	between_consonants	a t j
@@ -831,9 +831,9 @@ gram	context	phones
 𐍆𐍄	between_vowels	f t
 𐍆𐍄	between_consonants	f t
 𐍆𐍄	alone	f t
-𐌲𐌵	between_vowels	g q
-𐌲𐌵	between_consonants	g q
-𐌲𐌵	alone	g q
+𐌲𐌵	between_vowels	ɡ q
+𐌲𐌵	between_consonants	ɡ q
+𐌲𐌵	alone	ɡ q
 𐍂𐌰𐌷	between_vowels	r a h
 𐍂𐌰𐌷	between_consonants	r a h
 𐍂𐌰𐌷	alone	r a h
@@ -853,8 +853,8 @@ gram	context	phones
 𐌺𐌹	between_vowels	k i
 𐌺𐌹	between_consonants	k i
 𐌺𐌹	alone	k i
-𐌰𐌲𐌹	between_consonants	a g i
-𐌰𐌲𐌹	alone	a g i
+𐌰𐌲𐌹	between_consonants	a ɡ i
+𐌰𐌲𐌹	alone	a ɡ i
 𐌻𐍅	between_vowels	l w
 𐌻𐍅	alone	l w
 𐌺𐍉	between_vowels	k ō
@@ -886,8 +886,8 @@ gram	context	phones
 𐌸𐌹	between_vowels	þ i
 𐌸𐌹	between_consonants	þ i
 𐌸𐌹	alone	þ i
-𐌲𐌻	between_vowels	g l
-𐌲𐌻	alone	g l
+𐌲𐌻	between_vowels	ɡ l
+𐌲𐌻	alone	ɡ l
 𐌱𐌾	between_vowels	b j
 𐌱𐌾	between_consonants	b j
 𐌱𐌾	alone	b j
@@ -943,9 +943,9 @@ gram	context	phones
 𐍃𐌾	between_vowels	s j
 𐍃𐌾	between_consonants	s j
 𐍃𐌾	alone	s j
-𐌲𐌰𐍅	between_vowels	g a w
-𐌲𐌰𐍅	between_consonants	g a w
-𐌲𐌰𐍅	alone	g a w
+𐌲𐌰𐍅	between_vowels	ɡ a w
+𐌲𐌰𐍅	between_consonants	ɡ a w
+𐌲𐌰𐍅	alone	ɡ a w
 𐍃𐌰𐌹	between_vowels	s a i
 𐍃𐌰𐌹	between_consonants	s a i
 𐍃𐌰𐌹	alone	s a i
@@ -960,9 +960,9 @@ gram	context	phones
 𐌽𐌰𐌿	between_vowels	n a u
 𐌽𐌰𐌿	between_consonants	n a u
 𐌽𐌰𐌿	alone	n a u
-𐌲𐌰𐌸	between_vowels	g a þ
-𐌲𐌰𐌸	between_consonants	g a þ
-𐌲𐌰𐌸	alone	g a þ
+𐌲𐌰𐌸	between_vowels	ɡ a þ
+𐌲𐌰𐌸	between_consonants	ɡ a þ
+𐌲𐌰𐌸	alone	ɡ a þ
 𐌼𐌰𐌹	between_vowels	m a i
 𐌼𐌰𐌹	between_consonants	m a i
 𐌼𐌰𐌹	alone	m a i
@@ -976,22 +976,22 @@ gram	context	phones
 𐌻𐌳	alone	l d
 𐌹𐌺𐌰	between_consonants	i k a
 𐌹𐌺𐌰	alone	i k a
-𐌲𐌼	between_vowels	g m
-𐌲𐌼	between_consonants	g m
-𐌲𐌼	alone	g m
-𐌱𐌰𐌲	between_vowels	b a g
-𐌱𐌰𐌲	between_consonants	b a g
-𐌱𐌰𐌲	alone	b a g
-𐌰𐌲𐌼	between_consonants	a g m
-𐌰𐌲𐌼	alone	a g m
-𐌲𐌰𐌰	between_consonants	g a a
-𐌲𐌰𐌰	alone	g a a
-𐌱𐌹𐌲	between_vowels	b i g
-𐌱𐌹𐌲	between_consonants	b i g
-𐌱𐌹𐌲	alone	b i g
-𐌲𐌰𐍆	between_vowels	g a f
-𐌲𐌰𐍆	between_consonants	g a f
-𐌲𐌰𐍆	alone	g a f
+𐌲𐌼	between_vowels	ɡ m
+𐌲𐌼	between_consonants	ɡ m
+𐌲𐌼	alone	ɡ m
+𐌱𐌰𐌲	between_vowels	b a ɡ
+𐌱𐌰𐌲	between_consonants	b a ɡ
+𐌱𐌰𐌲	alone	b a ɡ
+𐌰𐌲𐌼	between_consonants	a ɡ m
+𐌰𐌲𐌼	alone	a ɡ m
+𐌲𐌰𐌰	between_consonants	ɡ a a
+𐌲𐌰𐌰	alone	ɡ a a
+𐌱𐌹𐌲	between_vowels	b i ɡ
+𐌱𐌹𐌲	between_consonants	b i ɡ
+𐌱𐌹𐌲	alone	b i ɡ
+𐌲𐌰𐍆	between_vowels	ɡ a f
+𐌲𐌰𐍆	between_consonants	ɡ a f
+𐌲𐌰𐍆	alone	ɡ a f
 𐌰𐍆𐍂	between_consonants	a f r
 𐌰𐍆𐍂	alone	a f r
 𐌿𐍂𐌽	between_vowels	u r n
@@ -1029,16 +1029,16 @@ gram	context	phones
 𐌰𐌽𐌽	alone	a n n
 𐌰𐌸𐌰	between_consonants	a þ a
 𐌰𐌸𐌰	alone	a þ a
-𐌲𐌰𐌲	between_vowels	g a g
-𐌲𐌰𐌲	between_consonants	g a g
-𐌲𐌰𐌲	alone	g a g
+𐌲𐌰𐌲	between_vowels	ɡ a ɡ
+𐌲𐌰𐌲	between_consonants	ɡ a ɡ
+𐌲𐌰𐌲	alone	ɡ a ɡ
 𐌽𐌰𐍃	between_vowels	n a s
 𐌽𐌰𐍃	between_consonants	n a s
 𐌽𐌰𐍃	alone	n a s
 𐌻𐌰𐌹	between_vowels	l a i
 𐌻𐌰𐌹	alone	l a i
-𐌲𐌰𐌻	between_vowels	g a l
-𐌲𐌰𐌻	alone	g a l
+𐌲𐌰𐌻	between_vowels	ɡ a l
+𐌲𐌰𐌻	alone	ɡ a l
 𐍃𐌼	between_vowels	s m
 𐍃𐌼	between_consonants	s m
 𐍃𐌼	alone	s m
@@ -1071,11 +1071,11 @@ gram	context	phones
 𐌰𐌼𐌹	alone	a m i
 𐌿𐍆𐌰	between_consonants	u f a
 𐌿𐍆𐌰	alone	u f a
-𐌲𐌲𐌰	between_consonants	g g a
-𐌲𐌲𐌰	alone	g g a
-𐌲𐍃	between_vowels	g s
-𐌲𐍃	between_consonants	g s
-𐌲𐍃	alone	g s
+𐌲𐌲𐌰	between_consonants	ɡ ɡ a
+𐌲𐌲𐌰	alone	ɡ ɡ a
+𐌲𐍃	between_vowels	ɡ s
+𐌲𐍃	between_consonants	ɡ s
+𐌲𐍃	alone	ɡ s
 𐍃𐌿𐌽	between_vowels	s u n
 𐍃𐌿𐌽	between_consonants	s u n
 𐍃𐌿𐌽	alone	s u n
@@ -1096,14 +1096,14 @@ gram	context	phones
 𐌷𐌹𐌽	alone	h i n
 𐌰𐌷𐍄	between_consonants	a h t
 𐌰𐌷𐍄	alone	a h t
-𐌿𐍂𐌲	between_vowels	u r g
-𐌿𐍂𐌲	between_consonants	u r g
-𐌿𐍂𐌲	alone	u r g
+𐌿𐍂𐌲	between_vowels	u r ɡ
+𐌿𐍂𐌲	between_consonants	u r ɡ
+𐌿𐍂𐌲	alone	u r ɡ
 𐌳𐌹𐌳	between_vowels	d i d
 𐌳𐌹𐌳	between_consonants	d i d
 𐌳𐌹𐌳	alone	d i d
-𐌻𐌰𐌲	between_vowels	l a g
-𐌻𐌰𐌲	alone	l a g
+𐌻𐌰𐌲	between_vowels	l a ɡ
+𐌻𐌰𐌲	alone	l a ɡ
 𐌻𐍉	between_vowels	l ō
 𐌻𐍉	alone	l ō
 𐍂𐍅	between_vowels	r w
@@ -1121,9 +1121,9 @@ gram	context	phones
 𐍂𐌷	alone	r h
 𐌰𐌺𐌰	between_consonants	a k a
 𐌰𐌺𐌰	alone	a k a
-𐌷𐌿𐌲	between_vowels	h u g
-𐌷𐌿𐌲	between_consonants	h u g
-𐌷𐌿𐌲	alone	h u g
+𐌷𐌿𐌲	between_vowels	h u ɡ
+𐌷𐌿𐌲	between_consonants	h u ɡ
+𐌷𐌿𐌲	alone	h u ɡ
 𐌱𐌰𐍂	between_vowels	b a r
 𐌱𐌰𐍂	between_consonants	b a r
 𐌱𐌰𐍂	alone	b a r
@@ -1140,9 +1140,9 @@ gram	context	phones
 𐌹𐍀	between_vowels	i p
 𐌹𐍀	between_consonants	i p
 𐌹𐍀	alone	i p
-𐌽𐌲	between_vowels	n g
-𐌽𐌲	between_consonants	n g
-𐌽𐌲	alone	n g
+𐌽𐌲	between_vowels	n ɡ
+𐌽𐌲	between_consonants	n ɡ
+𐌽𐌲	alone	n ɡ
 𐍉𐌷	between_vowels	ō h
 𐍉𐌷	between_consonants	ō h
 𐍉𐌷	alone	ō h
@@ -1181,8 +1181,8 @@ gram	context	phones
 𐍄𐍅𐌰	alone	t w a
 𐌰𐍃𐌰	between_consonants	a s a
 𐌰𐍃𐌰	alone	a s a
-𐌲𐍅𐌰	between_consonants	g w a
-𐌲𐍅𐌰	alone	g w a
+𐌲𐍅𐌰	between_consonants	ɡ w a
+𐌲𐍅𐌰	alone	ɡ w a
 𐍃𐍄𐍂	between_vowels	s t r
 𐍃𐍄𐍂	between_consonants	s t r
 𐍃𐍄𐍂	alone	s t r
@@ -1203,8 +1203,8 @@ gram	context	phones
 𐌱𐌻𐌹	between_vowels	b l i
 𐌱𐌻𐌹	between_consonants	b l i
 𐌱𐌻𐌹	alone	b l i
-𐌻𐌹𐌲	between_vowels	l i g
-𐌻𐌹𐌲	alone	l i g
+𐌻𐌹𐌲	between_vowels	l i ɡ
+𐌻𐌹𐌲	alone	l i ɡ
 𐌹𐌽𐍄	between_vowels	i n t
 𐌹𐌽𐍄	between_consonants	i n t
 𐌹𐌽𐍄	alone	i n t
@@ -1226,12 +1226,12 @@ gram	context	phones
 𐌱𐍉	alone	b ō
 𐌻𐌿𐍃	between_vowels	l u s
 𐌻𐌿𐍃	alone	l u s
-𐌲𐌺	between_vowels	g k
-𐌲𐌺	between_consonants	g k
-𐌲𐌺	alone	g k
-𐌲𐌿	between_vowels	g u
-𐌲𐌿	between_consonants	g u
-𐌲𐌿	alone	g u
+𐌲𐌺	between_vowels	ɡ k
+𐌲𐌺	between_consonants	ɡ k
+𐌲𐌺	alone	ɡ k
+𐌲𐌿	between_vowels	ɡ u
+𐌲𐌿	between_consonants	ɡ u
+𐌲𐌿	alone	ɡ u
 𐍆𐍃	between_vowels	f s
 𐍆𐍃	between_consonants	f s
 𐍆𐍃	alone	f s
@@ -1258,11 +1258,11 @@ gram	context	phones
 𐍆𐌴	between_vowels	f ē
 𐍆𐌴	between_consonants	f ē
 𐍆𐌴	alone	f ē
-𐌿𐌲𐌰	between_consonants	u g a
-𐌿𐌲𐌰	alone	u g a
-𐍃𐌹𐌲	between_vowels	s i g
-𐍃𐌹𐌲	between_consonants	s i g
-𐍃𐌹𐌲	alone	s i g
+𐌿𐌲𐌰	between_consonants	u ɡ a
+𐌿𐌲𐌰	alone	u ɡ a
+𐍃𐌹𐌲	between_vowels	s i ɡ
+𐍃𐌹𐌲	between_consonants	s i ɡ
+𐍃𐌹𐌲	alone	s i ɡ
 𐌽𐌴𐌹	between_vowels	n ē i
 𐌽𐌴𐌹	between_consonants	n ē i
 𐌽𐌴𐌹	alone	n ē i
@@ -1306,9 +1306,9 @@ gram	context	phones
 𐍄𐍂𐌹	alone	t r i
 𐌳𐍂𐌰	between_consonants	d r a
 𐌳𐍂𐌰	alone	d r a
-𐌳𐌹𐌲	between_vowels	d i g
-𐌳𐌹𐌲	between_consonants	d i g
-𐌳𐌹𐌲	alone	d i g
+𐌳𐌹𐌲	between_vowels	d i ɡ
+𐌳𐌹𐌲	between_consonants	d i ɡ
+𐌳𐌹𐌲	alone	d i ɡ
 𐌱𐍂𐌹	between_vowels	b r i
 𐌱𐍂𐌹	between_consonants	b r i
 𐌱𐍂𐌹	alone	b r i
@@ -1324,14 +1324,14 @@ gram	context	phones
 𐍃𐌼𐌰	alone	s m a
 𐌱𐍂𐌰	between_consonants	b r a
 𐌱𐍂𐌰	alone	b r a
-𐌸𐌲	between_vowels	þ g
-𐌸𐌲	between_consonants	þ g
-𐌸𐌲	alone	þ g
-𐌹𐌸𐌲	between_vowels	i þ g
-𐌹𐌸𐌲	between_consonants	i þ g
-𐌹𐌸𐌲	alone	i þ g
-𐌸𐌲𐌰	between_consonants	þ g a
-𐌸𐌲𐌰	alone	þ g a
+𐌸𐌲	between_vowels	þ ɡ
+𐌸𐌲	between_consonants	þ ɡ
+𐌸𐌲	alone	þ ɡ
+𐌹𐌸𐌲	between_vowels	i þ ɡ
+𐌹𐌸𐌲	between_consonants	i þ ɡ
+𐌹𐌸𐌲	alone	i þ ɡ
+𐌸𐌲𐌰	between_consonants	þ ɡ a
+𐌸𐌲𐌰	alone	þ ɡ a
 𐍀𐌾𐌰	between_consonants	p j a
 𐍀𐌾𐌰	alone	p j a
 𐍂𐌱𐌰	between_consonants	r b a
@@ -1390,8 +1390,8 @@ gram	context	phones
 𐌹𐍅𐌹	between_vowels	i w i
 𐌹𐍅𐌹	between_consonants	i w i
 𐌹𐍅𐌹	alone	i w i
-𐌽𐌲𐌰	between_consonants	n g a
-𐌽𐌲𐌰	alone	n g a
+𐌽𐌲𐌰	between_consonants	n ɡ a
+𐌽𐌲𐌰	alone	n ɡ a
 𐍂𐌳𐌾	between_vowels	r d j
 𐍂𐌳𐌾	between_consonants	r d j
 𐍂𐌳𐌾	alone	r d j
@@ -1417,9 +1417,9 @@ gram	context	phones
 𐍆𐍂𐌴	between_vowels	f r ē
 𐍆𐍂𐌴	between_consonants	f r ē
 𐍆𐍂𐌴	alone	f r ē
-𐌽𐌰𐌲	between_vowels	n a g
-𐌽𐌰𐌲	between_consonants	n a g
-𐌽𐌰𐌲	alone	n a g
+𐌽𐌰𐌲	between_vowels	n a ɡ
+𐌽𐌰𐌲	between_consonants	n a ɡ
+𐌽𐌰𐌲	alone	n a ɡ
 𐌹𐌳𐌿	between_vowels	i d u
 𐌹𐌳𐌿	between_consonants	i d u
 𐌹𐌳𐌿	alone	i d u
@@ -1442,9 +1442,9 @@ gram	context	phones
 𐌹𐍆	between_vowels	i f
 𐌹𐍆	between_consonants	i f
 𐌹𐍆	alone	i f
-𐍂𐌹𐌲	between_vowels	r i g
-𐍂𐌹𐌲	between_consonants	r i g
-𐍂𐌹𐌲	alone	r i g
+𐍂𐌹𐌲	between_vowels	r i ɡ
+𐍂𐌹𐌲	between_consonants	r i ɡ
+𐍂𐌹𐌲	alone	r i ɡ
 𐌷𐌾𐌰	between_consonants	h j a
 𐌷𐌾𐌰	alone	h j a
 𐌹𐌿𐌽	between_vowels	i u n
@@ -1475,9 +1475,9 @@ gram	context	phones
 𐍂𐌹𐌳	alone	r i d
 𐌰𐌿𐌺	between_consonants	a u k
 𐌰𐌿𐌺	alone	a u k
-𐌲𐌹𐌳	between_vowels	g i d
-𐌲𐌹𐌳	between_consonants	g i d
-𐌲𐌹𐌳	alone	g i d
+𐌲𐌹𐌳	between_vowels	ɡ i d
+𐌲𐌹𐌳	between_consonants	ɡ i d
+𐌲𐌹𐌳	alone	ɡ i d
 𐌻𐌱	between_vowels	l b
 𐌻𐌱	alone	l b
 𐍂𐌿𐌺	between_vowels	r u k
@@ -1496,8 +1496,8 @@ gram	context	phones
 𐌿𐌷𐍄	between_vowels	u h t
 𐌿𐌷𐍄	between_consonants	u h t
 𐌿𐌷𐍄	alone	u h t
-𐌲𐍂𐌰	between_consonants	g r a
-𐌲𐍂𐌰	alone	g r a
+𐌲𐍂𐌰	between_consonants	ɡ r a
+𐌲𐍂𐌰	alone	ɡ r a
 𐍆𐍂𐌹	between_vowels	f r i
 𐍆𐍂𐌹	between_consonants	f r i
 𐍆𐍂𐌹	alone	f r i
@@ -1523,14 +1523,14 @@ gram	context	phones
 𐌹𐌷𐌽	between_vowels	i h n
 𐌹𐌷𐌽	between_consonants	i h n
 𐌹𐌷𐌽	alone	i h n
-𐌲𐌵𐌰	between_consonants	g q a
-𐌲𐌵𐌰	alone	g q a
+𐌲𐌵𐌰	between_consonants	ɡ q a
+𐌲𐌵𐌰	alone	ɡ q a
 𐍀𐌽	between_vowels	p n
 𐍀𐌽	between_consonants	p n
 𐍀𐌽	alone	p n
-𐌹𐌽𐌲	between_vowels	i n g
-𐌹𐌽𐌲	between_consonants	i n g
-𐌹𐌽𐌲	alone	i n g
+𐌹𐌽𐌲	between_vowels	i n ɡ
+𐌹𐌽𐌲	between_consonants	i n ɡ
+𐌹𐌽𐌲	alone	i n ɡ
 𐌱𐌹𐌸	between_vowels	b i þ
 𐌱𐌹𐌸	between_consonants	b i þ
 𐌱𐌹𐌸	alone	b i þ
@@ -1553,9 +1553,9 @@ gram	context	phones
 𐍂𐍃𐌽	alone	r s n
 𐌰𐍂𐌴	between_consonants	a r ē
 𐌰𐍂𐌴	alone	a r ē
-𐌲𐌹𐌽	between_vowels	g i n
-𐌲𐌹𐌽	between_consonants	g i n
-𐌲𐌹𐌽	alone	g i n
+𐌲𐌹𐌽	between_vowels	ɡ i n
+𐌲𐌹𐌽	between_consonants	ɡ i n
+𐌲𐌹𐌽	alone	ɡ i n
 𐌻𐌰𐍃	between_vowels	l a s
 𐌻𐌰𐍃	alone	l a s
 𐌽𐌰𐌺	between_vowels	n a k
@@ -1568,9 +1568,9 @@ gram	context	phones
 𐍃𐍃𐌺	between_vowels	s s k
 𐍃𐍃𐌺	between_consonants	s s k
 𐍃𐍃𐌺	alone	s s k
-𐌲𐌰𐌹	between_vowels	g a i
-𐌲𐌰𐌹	between_consonants	g a i
-𐌲𐌰𐌹	alone	g a i
+𐌲𐌰𐌹	between_vowels	ɡ a i
+𐌲𐌰𐌹	between_consonants	ɡ a i
+𐌲𐌰𐌹	alone	ɡ a i
 𐌰𐌿𐌱	between_consonants	a u b
 𐌰𐌿𐌱	alone	a u b
 𐌸𐍂𐌹	between_vowels	þ r i

@@ -240,7 +240,7 @@ class Alphabet:
         if path.exists():
             with open(path, encoding="utf-8") as f:
                 for r in csv.DictReader(f, delimiter="\t"):
-                    key, n = tuple(r["phones"].split()), int(r["count"])
+                    key, n = tuple(segments(r["phones"], True)), int(r["count"])
                     letters = unicodedata.normalize("NFC", r["letters"])
                     if n >= MIN_ALIGN:
                         ctx = r["context"]
@@ -286,7 +286,7 @@ class Alphabet:
         saved = DATA / self.code / "ngrams.tsv"
         if saved.exists():
             with open(saved, encoding="utf-8") as f:
-                return [(r["gram"], r["context"], tuple(r["phones"].split()))
+                return [(r["gram"], r["context"], tuple(segments(r["phones"], True)))
                         for r in csv.DictReader(f, delimiter="\t")]
         out = []
         for gram in self.lm.ngrams() if self.lm else []:

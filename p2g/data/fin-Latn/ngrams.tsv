@@ -243,9 +243,9 @@ ty	between_vowels	t y
 ty	alone	t y
 tä	between_vowels	t æ
 tä	alone	t æ
-g	between_vowels	g
-g	between_consonants	g
-g	alone	g
+g	between_vowels	ɡ
+g	between_consonants	ɡ
+g	alone	ɡ
 ur	between_vowels	u r
 ur	between_consonants	u r
 ur	alone	u r
@@ -834,8 +834,8 @@ aan	between_consonants	ɑ : n
 aan	alone	ɑ : n
 tte	between_vowels	t : e
 tte	alone	t : e
-gi	between_consonants	g i
-gi	alone	g i
+gi	between_consonants	ɡ i
+gi	alone	ɡ i
 isk	between_consonants	i s k
 isk	alone	i s k
 ite	between_consonants	i t e
@@ -977,9 +977,9 @@ esi	alone	e s i
 hä	between_vowels	ɦ æ
 hä	between_consonants	h æ
 hä	alone	h æ
-og	between_vowels	o g
-og	between_consonants	o g
-og	alone	o g
+og	between_vowels	o ɡ
+og	between_consonants	o ɡ
+og	alone	o ɡ
 ytt	between_vowels	y t :
 ytt	between_consonants	y t :
 ytt	alone	y t :
@@ -1088,9 +1088,9 @@ suo	between_consonants	s u o
 suo	alone	s u o
 iso	between_consonants	i s o
 iso	alone	i s o
-ga	between_vowels	g ɑ
-ga	between_consonants	g ɑ
-ga	alone	g ɑ
+ga	between_vowels	ɡ ɑ
+ga	between_consonants	ɡ ɑ
+ga	alone	ɡ ɑ
 ker	between_vowels	k e r
 ker	between_consonants	k e r
 ker	alone	k e r

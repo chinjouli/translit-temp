@@ -4,3 +4,4 @@ marisa-trie==1.4.1
 regex
 requests
 jamo
+indic_transliteration==2.3.110

@@ -443,8 +443,8 @@ fi	between_consonants	f iː
 fi	alone	f iː
 pr	between_consonants	p r
 pr	alone	p r
-gg	between_consonants	g
-gg	alone	g
+gg	between_consonants	ɡ
+gg	alone	ɡ
 ds	between_consonants	d s
 ds	alone	d s
 ål	between_vowels	oː l
@@ -564,7 +564,7 @@ vär	between_consonants	v ɛ r
 vär	alone	v ɛː r
 lm	alone	l m
 gn	between_consonants	ŋ n
-gn	alone	g n
+gn	alone	ɡ n
 ff	between_consonants	f
 ff	alone	f
 rna	between_consonants	r n ɑː

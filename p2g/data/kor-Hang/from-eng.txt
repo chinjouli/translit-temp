@@ -1,0 +1,6 @@
+% English loans, 외래어 표기법: every voiceless stop is ㅍ ㅌ ㅋ (컴퓨터, 파티, 스포츠)
+p -> pʰ / _ (?!ʰ)
+t -> tʰ / _ (?![ʰ͡])
+k -> kʰ / _ (?!ʰ)
+% syllabic l after a consonant is ㅡ + ㄹ (apple 애플, table 테이블)
+əl̴ -> l / (?<=[pbtdkɡfvszʰ]) _ #

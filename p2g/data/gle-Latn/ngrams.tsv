@@ -29,9 +29,9 @@ o	alone	o
 d	between_vowels	d
 d	between_consonants	d
 d	alone	d
-g	between_vowels	g
-g	between_consonants	ə g
-g	alone	g
+g	between_vowels	ɡ
+g	between_consonants	ə ɡ
+g	alone	ɡ
 m	between_vowels	m
 m	between_consonants	ə m
 m	alone	m
@@ -99,7 +99,7 @@ ta	alone	t a
 is	between_vowels	s
 is	alone	i ʃ
 la	alone	l a
-ig	between_vowels	g
+ig	between_vowels	ɡ
 ig	alone	i ɟ
 mh	between_consonants	ə v
 mh	alone	v
@@ -131,8 +131,8 @@ adh	between_consonants	ə i
 adh	alone	ə i
 éa	alone	eː
 ío	alone	iː o
-ga	between_consonants	ə g a
-ga	alone	g a
+ga	between_consonants	ə ɡ a
+ga	alone	ɡ a
 ui	alone	i
 te	between_vowels	tʲ
 te	alone	tʲ e
@@ -252,8 +252,8 @@ och	between_vowels	o x
 och	between_consonants	o x
 och	alone	o x
 lea	alone	lʲ a
-ng	between_vowels	ŋ g
-ng	between_consonants	ɾ ə g
+ng	between_vowels	ŋ ɡ
+ng	between_consonants	ɾ ə ɡ
 ng	alone	ŋ
 mha	between_consonants	ə w a
 mha	alone	w a
@@ -286,8 +286,8 @@ ro	alone	ɾ o
 ais	alone	a ʃ
 eas	between_vowels	e a s
 eas	alone	a s
-ag	between_consonants	a g
-ag	alone	a g
+ag	between_consonants	a ɡ
+ag	alone	a ɡ
 ead	between_vowels	e a d
 ead	alone	a d
 bha	between_consonants	ə w a
@@ -358,9 +358,9 @@ lai	alone	l ə i
 nac	between_vowels	n a k
 nac	between_consonants	ɾ a k
 nac	alone	n a k
-og	between_vowels	o g
-og	between_consonants	o g
-og	alone	o g
+og	between_vowels	o ɡ
+og	between_consonants	o ɡ
+og	alone	o ɡ
 ist	between_vowels	ʃ t
 ist	alone	i ʃ tʲ
 cu	between_consonants	k u
@@ -375,9 +375,9 @@ sta	alone	s t a
 aim	alone	a mʲ
 áil	between_vowels	aː l
 áil	alone	aː lʲ
-óg	between_vowels	oː g
-óg	between_consonants	oː g
-óg	alone	oː g
+óg	between_vowels	oː ɡ
+óg	between_consonants	oː ɡ
+óg	alone	oː ɡ
 ob	between_vowels	o b
 ob	between_consonants	o b
 ob	alone	o b
@@ -417,23 +417,23 @@ ré	alone	ɾ eː
 fea	alone	fʲ a
 ara	between_consonants	a ɾ a
 ara	alone	a ɾ a
-gr	between_vowels	g ɾ
-gr	between_consonants	ə g ɾ
-gr	alone	g ɾ
+gr	between_vowels	ɡ ɾ
+gr	between_consonants	ə ɡ ɾ
+gr	alone	ɡ ɾ
 omh	between_consonants	oː
 omh	alone	oː
 eam	between_vowels	e a m
 eam	alone	a m
 sh	between_vowels	h
 sh	alone	h
-gc	between_vowels	g k
-gc	between_consonants	ə g k
-gc	alone	g
+gc	between_vowels	ɡ k
+gc	between_consonants	ə ɡ k
+gc	alone	ɡ
 ala	between_consonants	a l a
 ala	alone	a l a
 ni	alone	nʲ i
-gai	between_vowels	g ə i
-gai	alone	g ə i
+gai	between_vowels	ɡ ə i
+gai	alone	ɡ ə i
 sp	between_vowels	s p
 sp	between_consonants	s p
 sp	alone	s p
@@ -488,8 +488,8 @@ ná	alone	n aː
 hf	between_vowels	h f
 hf	between_consonants	ə f
 hf	alone	h f
-gl	between_vowels	g l
-gl	alone	g l
+gl	between_vowels	ɡ l
+gl	alone	ɡ l
 hí	between_vowels	h iː
 hí	alone	h iː
 coi	between_vowels	k e
@@ -572,9 +572,9 @@ rra	alone	ɾ a
 rú	between_vowels	ɾ uː
 rú	between_consonants	ɾ uː
 rú	alone	ɾ uː
-rg	between_vowels	ɾ ə g
-rg	between_consonants	ɾ ə g
-rg	alone	ɾ ə g
+rg	between_vowels	ɾ ə ɡ
+rg	between_consonants	ɾ ə ɡ
+rg	alone	ɾ ə ɡ
 ast	between_consonants	a s t
 ast	alone	a s t
 chu	between_consonants	ə x u
@@ -613,8 +613,8 @@ has	between_consonants	a s
 has	alone	h a s
 úr	between_consonants	uː ɾ
 úr	alone	uː ɾ
-aga	between_consonants	a g a
-aga	alone	a g a
+aga	between_consonants	a ɡ a
+aga	alone	a ɡ a
 aca	between_consonants	a k a
 aca	alone	a k a
 ás	between_vowels	aː s
@@ -699,7 +699,7 @@ dú	between_consonants	d uː
 dú	alone	d uː
 ama	between_consonants	a m a
 ama	alone	a m a
-ing	between_vowels	ŋ g
+ing	between_vowels	ŋ ɡ
 ing	alone	i ɲ ɟ
 ilt	between_vowels	lʲ t
 ilt	alone	i lʲ tʲ
@@ -785,8 +785,8 @@ iar	alone	i ə ɾ
 éir	between_vowels	eː ɾ
 éir	alone	eː ɾʲ
 aib	alone	a bʲ
-eag	between_vowels	e a g
-eag	alone	a g
+eag	between_vowels	e a ɡ
+eag	alone	a ɡ
 so	between_vowels	s o
 so	between_consonants	s o
 so	alone	s o
@@ -822,9 +822,9 @@ rbh	between_vowels	ɾ ə w
 rbh	between_consonants	ɾ ə v
 rbh	alone	ɾ ə v
 ian	alone	i ə n
-go	between_vowels	g o
-go	between_consonants	ə g o
-go	alone	g o
+go	between_vowels	ɡ o
+go	between_consonants	ə ɡ o
+go	alone	ɡ o
 cui	alone	k i
 lua	alone	l u ə
 réi	alone	ɾ eː i
@@ -838,7 +838,7 @@ rm	between_consonants	ɾ ə m
 rm	alone	ɾ ə m
 eán	between_vowels	e aː n
 eán	alone	aː n
-nga	between_consonants	ɾ ə g a
+nga	between_consonants	ɾ ə ɡ a
 nga	alone	ŋ a
 ili	alone	i lʲ i
 iom	alone	i m
@@ -885,9 +885,9 @@ hla	alone	h l a
 réa	alone	ɾ eː
 ae	between_consonants	eː
 ae	alone	a e
-gad	between_vowels	g a d
-gad	between_consonants	ə g a d
-gad	alone	g a d
+gad	between_vowels	ɡ a d
+gad	between_consonants	ə ɡ a d
+gad	alone	ɡ a d
 ins	between_vowels	nʲ s
 ins	alone	i nʲ ʃ
 ice	between_vowels	c
@@ -905,9 +905,9 @@ bá	alone	b aː
 éis	alone	eː ʃ
 pe	between_vowels	pʲ
 pe	alone	pʲ e
-gn	between_vowels	g n
-gn	between_consonants	ə g n
-gn	alone	g ɾ
+gn	between_vowels	ɡ n
+gn	between_consonants	ə ɡ n
+gn	alone	ɡ ɾ
 eab	between_vowels	e a b
 eab	alone	a b
 cra	between_consonants	k ɾ a
@@ -947,7 +947,7 @@ ata	between_consonants	a t a
 ata	alone	a t a
 eic	between_vowels	e k
 eic	alone	e c
-eog	alone	oː g
+eog	alone	oː ɡ
 lan	between_vowels	l a n
 lan	alone	l a n
 uí	between_vowels	iː
@@ -985,13 +985,13 @@ lf	alone	l ə f
 thn	between_vowels	h n
 thn	between_consonants	n
 thn	alone	h ɾ
-ang	between_consonants	a ŋ g
-ang	alone	a ŋ g
+ang	between_consonants	a ŋ ɡ
+ang	alone	a ŋ ɡ
 cí	between_vowels	c iː
 cí	alone	c iː
-gá	between_vowels	g aː
-gá	between_consonants	ə g aː
-gá	alone	g aː
+gá	between_vowels	ɡ aː
+gá	between_consonants	ə ɡ aː
+gá	alone	ɡ aː
 oma	between_consonants	o m a
 oma	alone	o m a
 leo	between_vowels	lʲ oː
@@ -1052,8 +1052,8 @@ bra	between_consonants	ə b ɾ a
 bra	alone	b ɾ a
 dha	between_consonants	a
 dha	alone	ɣ a
-oga	between_consonants	o g a
-oga	alone	o g a
+oga	between_consonants	o ɡ a
+oga	alone	o ɡ a
 du	between_consonants	d u
 du	alone	d u
 irs	between_vowels	ɾ s
@@ -1110,7 +1110,7 @@ rán	between_consonants	ɾ aː n
 rán	alone	ɾ aː n
 éim	between_vowels	eː m
 éim	alone	eː mʲ
-lig	between_vowels	lʲ i g
+lig	between_vowels	lʲ i ɡ
 lig	alone	lʲ i ɟ
 dei	between_vowels	dʲ e i
 dei	alone	dʲ e i
@@ -1122,11 +1122,11 @@ lei	alone	lʲ e i
 né	alone	nʲ eː
 áid	between_vowels	aː d
 áid	alone	aː dʲ
-gar	between_vowels	g a ɾ
-gar	between_consonants	ə g aː ɾ
-gar	alone	g a ɾ
-gla	between_consonants	ə g l a
-gla	alone	g l a
+gar	between_vowels	ɡ a ɾ
+gar	between_consonants	ə ɡ aː ɾ
+gar	alone	ɡ a ɾ
+gla	between_consonants	ə ɡ l a
+gla	alone	ɡ l a
 odh	between_consonants	oː
 odh	alone	oː
 rao	between_vowels	ɾ a o
@@ -1176,15 +1176,15 @@ seo	alone	ʃ o
 po	between_vowels	p o
 po	between_consonants	p o
 po	alone	p o
-lg	between_vowels	l ə g
-lg	alone	l ə g
+lg	between_vowels	l ə ɡ
+lg	alone	l ə ɡ
 céa	alone	c eː
 cru	between_consonants	k ɾ u
 cru	alone	k ɾ u
 uim	between_vowels	i m
 uim	alone	i mʲ
-ug	between_consonants	u g
-ug	alone	u g
+ug	between_consonants	u ɡ
+ug	alone	u ɡ
 chi	alone	ç i
 sm	between_vowels	s m
 sm	between_consonants	s m
@@ -1194,7 +1194,7 @@ ip	between_vowels	p
 ip	alone	i pʲ
 nge	between_vowels	ɲ ɟ
 nge	alone	ɲ e
-oig	between_vowels	e g
+oig	between_vowels	e ɡ
 oig	alone	e ɟ
 heo	between_vowels	h oː
 heo	alone	h oː
