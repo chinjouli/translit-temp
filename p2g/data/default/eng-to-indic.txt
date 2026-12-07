@@ -1,3 +1,7 @@
+% British vowels first, as Indian loans follow them: American ɑ is ɒ (LOT: doctor,
+% coffee, college), aː before r (PALM: car कार, park); ɔ is ɔː (ball)
+ɑ -> aː / _ (?=[ɹr]|ɜ˞|ə˞)
+ɑ -> ɒ / _ (?!ː)
 % English source into an Indic script, after default/eng-source.txt and before
 % data/<target>/from-eng.txt: the loanword conventions of Hindi, Bengali, Tamil, ... (कंप्यूटर, কম্পিউটার, கம்ப்யூட்டர்)
 % English aspiration is not phonemic: plain stops (computer क, not ख)

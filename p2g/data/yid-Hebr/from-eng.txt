@@ -1,0 +1,8 @@
+% English loans as Yiddish spells them (קאָמפּיוטער, דאָקטער, אינטערנעט): r-coloured
+% vowels ער, American ɑ is אָ, schwa ע
+ɜ˞ -> ɛʁ / _
+ə˞ -> ɛʁ / _
+ɚ -> ɛʁ / _
+ɝ -> ɛʁ / _
+ɑ -> ɔ / _
+ə -> ɛ / _

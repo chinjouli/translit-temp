@@ -1,601 +1,1149 @@
 gram	context	phones
+ܐ	between_consonants	ʔ
 ܐ	alone	ʔ
+ܝ	between_consonants	j
 ܝ	alone	j
+ܡ	between_consonants	m
 ܡ	alone	m
+ܘ	between_consonants	w
 ܘ	alone	w
+ܪ	between_consonants	r
 ܪ	alone	r
+ܬ	between_consonants	t
 ܬ	alone	t
+ܢ	between_consonants	n
 ܢ	alone	n
 ܠ	alone	l
+ܒ	between_consonants	b
 ܒ	alone	b
+ܫ	between_consonants	ʃ
 ܫ	alone	ʃ
+ܕ	between_consonants	d
 ܕ	alone	d
+ܩ	between_consonants	q
 ܩ	alone	q
+ܚ	between_consonants	ħ
 ܚ	alone	ħ
+ܬܐ	between_consonants	t ʔ
 ܬܐ	alone	t ʔ
+ܦ	between_consonants	p
 ܦ	alone	p
+ܣ	between_consonants	s
 ܣ	alone	s
+ܟ	between_consonants	k
 ܟ	alone	k
+ܥ	between_consonants	ʕ
 ܥ	alone	ʕ
+ܓ	between_consonants	ɡ
 ܓ	alone	ɡ
+ܝܐ	between_consonants	j ʔ
 ܝܐ	alone	j ʔ
+ܢܐ	between_consonants	n ʔ
 ܢܐ	alone	n ʔ
+ܛ	between_consonants	tˤ
 ܛ	alone	tˤ
+ܙ	between_consonants	z
 ܙ	alone	z
+ܪܐ	between_consonants	r ʔ
 ܪܐ	alone	r ʔ
+ܨ	between_consonants	sˤ
 ܨ	alone	sˤ
+ܘܪ	between_consonants	w r
 ܘܪ	alone	w r
+ܗ	between_consonants	h
 ܗ	alone	h
+ܢܝ	between_consonants	n j
 ܢܝ	alone	n j
+ܝܬ	between_consonants	j t
 ܝܬ	alone	j t
 ܠܐ	alone	l ʔ
+ܝܢ	between_consonants	j n
 ܝܢ	alone	j n
+ܘܬ	between_consonants	w t
 ܘܬ	alone	w t
+ܡܐ	between_consonants	m ʔ
 ܡܐ	alone	m ʔ
+ܘܢ	between_consonants	w n
 ܘܢ	alone	w n
+ܪܝ	between_consonants	r j
 ܪܝ	alone	r j
 ܠܝ	alone	l j
+ܡܫ	between_consonants	m ʃ
 ܡܫ	alone	m ʃ
-ܪܘ	alone	r w
+ܘܬܐ	between_consonants	w t ʔ
 ܘܬܐ	alone	w t ʔ
+ܝܬܐ	between_consonants	j t ʔ
 ܝܬܐ	alone	j t ʔ
+ܪܘ	between_consonants	r w
+ܪܘ	alone	r w
+ܒܐ	between_consonants	b ʔ
 ܒܐ	alone	b ʔ
 ܝܠ	alone	j l
+ܝܘ	between_consonants	j w
 ܝܘ	alone	j w
+ܡܪ	between_consonants	m r
 ܡܪ	alone	m r
+ܝܪ	between_consonants	j r
 ܝܪ	alone	j r
+ܕܐ	between_consonants	d ʔ
 ܕܐ	alone	d ʔ
 ܘܠ	alone	w l
+ܐܝ	between_consonants	ʔ j
 ܐܝ	alone	ʔ j
+ܒܪ	between_consonants	b r
 ܒܪ	alone	b r
+ܩܐ	between_consonants	q ʔ
 ܩܐ	alone	q ʔ
+ܡܝ	between_consonants	m j
 ܡܝ	alone	m j
-ܡܢ	alone	m n
-ܫܘ	alone	ʃ w
+ܡܘ	between_consonants	m w
 ܡܘ	alone	m w
+ܪܬ	between_consonants	r t
 ܪܬ	alone	r t
-ܕܝ	alone	d j
+ܡܢ	between_consonants	m n
+ܡܢ	alone	m n
+ܫܘ	between_consonants	ʃ w
+ܫܘ	alone	ʃ w
+ܒܝ	between_consonants	b j
 ܒܝ	alone	b j
+ܕܝ	between_consonants	d j
+ܕܝ	alone	d j
+ܡܬ	between_consonants	m t
 ܡܬ	alone	m t
+ܦܪ	between_consonants	p r
 ܦܪ	alone	p r
+ܢܝܐ	between_consonants	n j ʔ
 ܢܝܐ	alone	n j ʔ
+ܦܐ	between_consonants	p ʔ
 ܦܐ	alone	p ʔ
+ܘܡ	between_consonants	w m
 ܘܡ	alone	w m
+ܒܘ	between_consonants	b w
 ܒܘ	alone	b w
+ܚܘ	between_consonants	ħ w
 ܚܘ	alone	ħ w
-ܢܘ	alone	n w
+ܩܘ	between_consonants	q w
 ܩܘ	alone	q w
+ܢܘ	between_consonants	n w
+ܢܘ	alone	n w
+ܡܚ	between_consonants	m ħ
 ܡܚ	alone	m ħ
-ܠܘ	alone	l w
+ܫܐ	between_consonants	ʃ ʔ
 ܫܐ	alone	ʃ ʔ
-ܟܐ	alone	k ʔ
+ܠܘ	alone	l w
+ܝܢܐ	between_consonants	j n ʔ
 ܝܢܐ	alone	j n ʔ
+ܟܐ	between_consonants	k ʔ
+ܟܐ	alone	k ʔ
+ܩܪ	between_consonants	q r
 ܩܪ	alone	q r
+ܘܣ	between_consonants	w s
 ܘܣ	alone	w s
+ܕܘ	between_consonants	d w
 ܕܘ	alone	d w
+ܘܝ	between_consonants	w j
 ܘܝ	alone	w j
-ܬܘ	alone	t w
+ܪܒ	between_consonants	r b
 ܪܒ	alone	r b
+ܬܘ	between_consonants	t w
+ܬܘ	alone	t w
+ܚܐ	between_consonants	ħ ʔ
 ܚܐ	alone	ħ ʔ
+ܣܝ	between_consonants	s j
 ܣܝ	alone	s j
+ܡܣ	between_consonants	m s
 ܡܣ	alone	m s
+ܬܪ	between_consonants	t r
 ܬܪ	alone	t r
+ܬܝ	between_consonants	t j
 ܬܝ	alone	t j
+ܝܡ	between_consonants	j m
 ܝܡ	alone	j m
 ܡܠ	alone	m l
+ܪܬܐ	between_consonants	r t ʔ
 ܪܬܐ	alone	r t ʔ
+ܣܪ	between_consonants	s r
 ܣܪ	alone	s r
+ܪܓ	between_consonants	r ɡ
 ܪܓ	alone	r ɡ
+ܓܪ	between_consonants	ɡ r
 ܓܪ	alone	ɡ r
+ܪܢ	between_consonants	r n
 ܪܢ	alone	r n
-ܡܥ	alone	m ʕ
+ܓܘ	between_consonants	ɡ w
 ܓܘ	alone	ɡ w
+ܡܥ	between_consonants	m ʕ
+ܡܥ	alone	m ʕ
+ܥܐ	between_consonants	ʕ ʔ
 ܥܐ	alone	ʕ ʔ
-ܕܪ	alone	d r
-ܝܩ	alone	j q
+ܣܘ	between_consonants	s w
 ܣܘ	alone	s w
+ܐܘ	between_consonants	ʔ w
 ܐܘ	alone	ʔ w
+ܝܩ	between_consonants	j q
+ܝܩ	alone	j q
+ܕܪ	between_consonants	d r
+ܕܪ	alone	d r
+ܟܝ	between_consonants	k j
 ܟܝ	alone	k j
-ܘܦ	alone	w p
-ܫܬ	alone	ʃ t
-ܐܪ	alone	ʔ r
-ܘܩ	alone	w q
+ܛܐ	between_consonants	tˤ ʔ
 ܛܐ	alone	tˤ ʔ
+ܐܪ	between_consonants	ʔ r
+ܐܪ	alone	ʔ r
+ܘܩ	between_consonants	w q
+ܘܩ	alone	w q
+ܫܬ	between_consonants	ʃ t
+ܫܬ	alone	ʃ t
+ܘܦ	between_consonants	w p
+ܘܦ	alone	w p
+ܟܘ	between_consonants	k w
 ܟܘ	alone	k w
+ܡܕ	between_consonants	m d
 ܡܕ	alone	m d
-ܝܕ	alone	j d
+ܘܕ	between_consonants	w d
 ܘܕ	alone	w d
-ܣܐ	alone	s ʔ
-ܡܟ	alone	m k
+ܝܕ	between_consonants	j d
+ܝܕ	alone	j d
+ܦܝ	between_consonants	p j
 ܦܝ	alone	p j
+ܣܐ	between_consonants	s ʔ
+ܣܐ	alone	s ʔ
+ܡܟ	between_consonants	m k
+ܡܟ	alone	m k
+ܟܪ	between_consonants	k r
 ܟܪ	alone	k r
+ܝܪܐ	between_consonants	j r ʔ
 ܝܪܐ	alone	j r ʔ
+ܦܘ	between_consonants	p w
 ܦܘ	alone	p w
+ܝܒ	between_consonants	j b
 ܝܒ	alone	j b
 ܓܠ	alone	ɡ l
+ܛܪ	between_consonants	tˤ r
 ܛܪ	alone	tˤ r
-ܫܝ	alone	ʃ j
+ܘܫ	between_consonants	w ʃ
 ܘܫ	alone	w ʃ
+ܫܝ	between_consonants	ʃ j
+ܫܝ	alone	ʃ j
 ܒܠ	alone	b l
+ܡܦ	between_consonants	m p
 ܡܦ	alone	m p
+ܥܬ	between_consonants	ʕ t
 ܥܬ	alone	ʕ t
+ܝܫ	between_consonants	j ʃ
 ܝܫ	alone	j ʃ
+ܪܝܐ	between_consonants	r j ʔ
 ܪܝܐ	alone	r j ʔ
-ܚܡ	alone	ħ m
+ܘܢܐ	between_consonants	w n ʔ
 ܘܢܐ	alone	w n ʔ
-ܠܬ	alone	l t
+ܚܡ	between_consonants	ħ m
+ܚܡ	alone	ħ m
+ܪܡ	between_consonants	r m
 ܪܡ	alone	r m
+ܠܬ	alone	l t
+ܪܩ	between_consonants	r q
 ܪܩ	alone	r q
-ܓܐ	alone	ɡ ʔ
-ܒܢ	alone	b n
+ܘܪܐ	between_consonants	w r ʔ
 ܘܪܐ	alone	w r ʔ
+ܓܐ	between_consonants	ɡ ʔ
+ܓܐ	alone	ɡ ʔ
+ܘܐ	between_consonants	w ʔ
 ܘܐ	alone	w ʔ
+ܒܢ	between_consonants	b n
+ܒܢ	alone	b n
+ܛܝ	between_consonants	tˤ j
 ܛܝ	alone	tˤ j
+ܙܐ	between_consonants	z ʔ
 ܙܐ	alone	z ʔ
 ܫܠ	alone	ʃ l
-ܛܘ	alone	tˤ w
-ܚܝ	alone	ħ j
+ܘܟ	between_consonants	w k
 ܘܟ	alone	w k
+ܛܘ	between_consonants	tˤ w
+ܛܘ	alone	tˤ w
+ܡܩ	between_consonants	m q
 ܡܩ	alone	m q
+ܚܝ	between_consonants	ħ j
+ܚܝ	alone	ħ j
 ܦܠ	alone	p l
+ܥܘ	between_consonants	ʕ w
 ܥܘ	alone	ʕ w
+ܡܒ	between_consonants	m b
 ܡܒ	alone	m b
-ܫܡ	alone	ʃ m
-ܘܒ	alone	w b
-ܡܙ	alone	m z
+ܓܝ	between_consonants	ɡ j
 ܓܝ	alone	ɡ j
+ܫܡ	between_consonants	ʃ m
+ܫܡ	alone	ʃ m
+ܘܒ	between_consonants	w b
+ܘܒ	alone	w b
+ܡܙ	between_consonants	m z
+ܡܙ	alone	m z
 ܠܦ	alone	l p
-ܚܪ	alone	ħ r
-ܬܢ	alone	t n
-ܡܨ	alone	m sˤ
-ܩܝ	alone	q j
-ܦܬ	alone	p t
+ܫܒ	between_consonants	ʃ b
 ܫܒ	alone	ʃ b
-ܥܝ	alone	ʕ j
-ܘܚ	alone	w ħ
-ܒܥ	alone	b ʕ
-ܩܠ	alone	q l
-ܫܪ	alone	ʃ r
+ܦܬ	between_consonants	p t
+ܦܬ	alone	p t
+ܚܪ	between_consonants	ħ r
+ܚܪ	alone	ħ r
+ܡܨ	between_consonants	m sˤ
+ܡܨ	alone	m sˤ
+ܩܝ	between_consonants	q j
+ܩܝ	alone	q j
+ܬܢ	between_consonants	t n
+ܬܢ	alone	t n
 ܟܠ	alone	k l
-ܪܟ	alone	r k
-ܙܝ	alone	z j
+ܘܚ	between_consonants	w ħ
+ܘܚ	alone	w ħ
+ܩܠ	alone	q l
+ܥܝ	between_consonants	ʕ j
+ܥܝ	alone	ʕ j
+ܒܥ	between_consonants	b ʕ
+ܒܥ	alone	b ʕ
+ܫܪ	between_consonants	ʃ r
+ܫܪ	alone	ʃ r
+ܕܢ	between_consonants	d n
 ܕܢ	alone	d n
+ܪܟ	between_consonants	r k
+ܪܟ	alone	r k
+ܙܝ	between_consonants	z j
+ܙܝ	alone	z j
+ܟܢ	between_consonants	k n
 ܟܢ	alone	k n
+ܡܛ	between_consonants	m tˤ
 ܡܛ	alone	m tˤ
+ܪܕ	between_consonants	r d
 ܪܕ	alone	r d
+ܩܢ	between_consonants	q n
 ܩܢ	alone	q n
+ܢܕ	between_consonants	n d
 ܢܕ	alone	n d
-ܣܡ	alone	s m
+ܘܥ	between_consonants	w ʕ
 ܘܥ	alone	w ʕ
-ܝܣ	alone	j s
+ܣܡ	between_consonants	s m
+ܣܡ	alone	s m
+ܐܢ	between_consonants	ʔ n
 ܐܢ	alone	ʔ n
 ܚܠ	alone	ħ l
+ܝܣ	between_consonants	j s
+ܝܣ	alone	j s
+ܚܬ	between_consonants	ħ t
 ܚܬ	alone	ħ t
 ܐܠ	alone	ʔ l
 ܠܒ	alone	l b
-ܢܬ	alone	n t
-ܥܡ	alone	ʕ m
 ܠܡ	alone	l m
+ܪܦ	between_consonants	r p
 ܪܦ	alone	r p
+ܢܬ	between_consonants	n t
+ܢܬ	alone	n t
+ܥܡ	between_consonants	ʕ m
+ܥܡ	alone	ʕ m
+ܝܠܐ	between_consonants	j l ʔ
 ܝܠܐ	alone	j l ʔ
-ܨܘ	alone	sˤ w
-ܙܘ	alone	z w
-ܪܫ	alone	r ʃ
-ܐܡ	alone	ʔ m
+ܒܬ	between_consonants	b t
 ܒܬ	alone	b t
-ܪܚ	alone	r ħ
-ܩܕ	alone	q d
+ܐܡ	between_consonants	ʔ m
+ܐܡ	alone	ʔ m
+ܪܫ	between_consonants	r ʃ
+ܪܫ	alone	r ʃ
+ܨܘ	between_consonants	sˤ w
+ܨܘ	alone	sˤ w
 ܬܠ	alone	t l
-ܐܣ	alone	ʔ s
-ܪܥ	alone	r ʕ
+ܙܘ	between_consonants	z w
+ܙܘ	alone	z w
+ܪܚ	between_consonants	r ħ
+ܪܚ	alone	r ħ
+ܩܕ	between_consonants	q d
+ܩܕ	alone	q d
+ܨܐ	between_consonants	sˤ ʔ
 ܨܐ	alone	sˤ ʔ
-ܚܕ	alone	ħ d
+ܡܓ	between_consonants	m ɡ
 ܡܓ	alone	m ɡ
+ܚܕ	between_consonants	ħ d
+ܚܕ	alone	ħ d
+ܪܥ	between_consonants	r ʕ
+ܪܥ	alone	r ʕ
+ܐܣ	between_consonants	ʔ s
+ܐܣ	alone	ʔ s
+ܗܘ	between_consonants	h w
 ܗܘ	alone	h w
 ܠܬܐ	alone	l t ʔ
+ܥܪ	between_consonants	ʕ r
 ܥܪ	alone	ʕ r
+ܝܘܬ	between_consonants	j w t
 ܝܘܬ	alone	j w t
-ܘܓ	alone	w ɡ
-ܣܢ	alone	s n
-ܣܦ	alone	s p
-ܦܢ	alone	p n
+ܗܪ	between_consonants	h r
 ܗܪ	alone	h r
+ܘܓ	between_consonants	w ɡ
+ܘܓ	alone	w ɡ
 ܠܝܐ	alone	l j ʔ
-ܫܬܐ	alone	ʃ t ʔ
+ܣܢ	between_consonants	s n
+ܣܢ	alone	s n
+ܦܢ	between_consonants	p n
+ܦܢ	alone	p n
+ܣܦ	between_consonants	s p
+ܣܦ	alone	s p
+ܘܙ	between_consonants	w z
 ܘܙ	alone	w z
+ܟܬ	between_consonants	k t
 ܟܬ	alone	k t
-ܥܠ	alone	ʕ l
-ܐܟ	alone	ʔ k
+ܓܢ	between_consonants	ɡ n
 ܓܢ	alone	ɡ n
+ܐܟ	between_consonants	ʔ k
+ܐܟ	alone	ʔ k
+ܥܠ	alone	ʕ l
+ܫܬܐ	between_consonants	ʃ t ʔ
+ܫܬܐ	alone	ʃ t ʔ
 ܠܢ	alone	l n
-ܘܝܐ	alone	w j ʔ
+ܪܛ	between_consonants	r tˤ
 ܪܛ	alone	r tˤ
-ܥܣ	alone	ʕ s
+ܢܝܬ	between_consonants	n j t
 ܢܝܬ	alone	n j t
+ܥܒ	between_consonants	ʕ b
 ܥܒ	alone	ʕ b
+ܘܝܐ	between_consonants	w j ʔ
+ܘܝܐ	alone	w j ʔ
+ܥܣ	between_consonants	ʕ s
+ܥܣ	alone	ʕ s
+ܝܚ	between_consonants	j ħ
 ܝܚ	alone	j ħ
+ܥܬܐ	between_consonants	ʕ t ʔ
 ܥܬܐ	alone	ʕ t ʔ
+ܐܝܬ	between_consonants	ʔ j t
 ܐܝܬ	alone	ʔ j t
+ܘܡܐ	between_consonants	w m ʔ
 ܘܡܐ	alone	w m ʔ
+ܪܢܐ	between_consonants	r n ʔ
 ܪܢܐ	alone	r n ʔ
-ܠܚ	alone	l ħ
+ܬܚ	between_consonants	t ħ
 ܬܚ	alone	t ħ
+ܬܡ	between_consonants	t m
 ܬܡ	alone	t m
-ܡܡ	alone	m m
-ܓܡ	alone	ɡ m
+ܨܝ	between_consonants	sˤ j
 ܨܝ	alone	sˤ j
+ܠܚ	alone	l ħ
+ܓܡ	between_consonants	ɡ m
+ܓܡ	alone	ɡ m
+ܡܡ	between_consonants	m m
+ܡܡ	alone	m m
+ܘܪܬ	between_consonants	w r t
 ܘܪܬ	alone	w r t
-ܥܢ	alone	ʕ n
+ܪܣ	between_consonants	r s
 ܪܣ	alone	r s
+ܥܢ	between_consonants	ʕ n
+ܥܢ	alone	ʕ n
+ܕܥ	between_consonants	d ʕ
 ܕܥ	alone	d ʕ
-ܠܩ	alone	l q
+ܚܢ	between_consonants	ħ n
 ܚܢ	alone	ħ n
+ܢܓ	between_consonants	n ɡ
 ܢܓ	alone	n ɡ
-ܛܠ	alone	tˤ l
-ܬܩ	alone	t q
+ܠܩ	alone	l q
+ܛܢ	between_consonants	tˤ n
 ܛܢ	alone	tˤ n
+ܬܩ	between_consonants	t q
+ܬܩ	alone	t q
+ܛܠ	alone	tˤ l
+ܕܡ	between_consonants	d m
 ܕܡ	alone	d m
+ܐܒ	between_consonants	ʔ b
 ܐܒ	alone	ʔ b
-ܫܥ	alone	ʃ ʕ
-ܝܩܐ	alone	j q ʔ
+ܙܪ	between_consonants	z r
 ܙܪ	alone	z r
+ܝܟ	between_consonants	j k
 ܝܟ	alone	j k
-ܬܒ	alone	t b
-ܘܛ	alone	w tˤ
+ܐܬ	between_consonants	ʔ t
 ܐܬ	alone	ʔ t
+ܬܒ	between_consonants	t b
+ܬܒ	alone	t b
+ܫܥ	between_consonants	ʃ ʕ
+ܫܥ	alone	ʃ ʕ
+ܣܛ	between_consonants	s tˤ
 ܣܛ	alone	s tˤ
-ܨܠ	alone	sˤ l
-ܡܢܐ	alone	m n ʔ
-ܛܒ	alone	tˤ b
+ܘܛ	between_consonants	w tˤ
+ܘܛ	alone	w tˤ
+ܝܩܐ	between_consonants	j q ʔ
+ܝܩܐ	alone	j q ʔ
+ܝܛ	between_consonants	j tˤ
 ܝܛ	alone	j tˤ
+ܡܢܐ	between_consonants	m n ʔ
+ܡܢܐ	alone	m n ʔ
 ܕܠ	alone	d l
-ܘܢܝ	alone	w n j
-ܒܫ	alone	b ʃ
-ܫܢ	alone	ʃ n
-ܣܬ	alone	s t
-ܬܫ	alone	t ʃ
-ܩܬ	alone	q t
-ܗܝ	alone	h j
+ܛܒ	between_consonants	tˤ b
+ܛܒ	alone	tˤ b
+ܨܠ	alone	sˤ l
+ܩܛ	between_consonants	q tˤ
 ܩܛ	alone	q tˤ
+ܬܫ	between_consonants	t ʃ
+ܬܫ	alone	t ʃ
+ܦܫ	between_consonants	p ʃ
 ܦܫ	alone	p ʃ
-ܫܚ	alone	ʃ ħ
-ܢܢ	alone	n n
-ܘܦܐ	alone	w p ʔ
-ܨܪ	alone	sˤ r
-ܚܙ	alone	ħ z
+ܣܬ	between_consonants	s t
+ܣܬ	alone	s t
+ܒܫ	between_consonants	b ʃ
+ܒܫ	alone	b ʃ
+ܗܝ	between_consonants	h j
+ܗܝ	alone	h j
+ܩܬ	between_consonants	q t
+ܩܬ	alone	q t
+ܘܢܝ	between_consonants	w n j
+ܘܢܝ	alone	w n j
+ܫܢ	between_consonants	ʃ n
+ܫܢ	alone	ʃ n
 ܠܕ	alone	l d
-ܥܣܪ	alone	ʕ s r
+ܒܬܐ	between_consonants	b t ʔ
 ܒܬܐ	alone	b t ʔ
+ܚܙ	between_consonants	ħ z
+ܚܙ	alone	ħ z
+ܝܢܝ	between_consonants	j n j
 ܝܢܝ	alone	j n j
-ܘܪܝ	alone	w r j
-ܘܠܐ	alone	w l ʔ
-ܗܒ	alone	h b
-ܡܬܐ	alone	m t ʔ
-ܕܝܐ	alone	d j ʔ
-ܢܒ	alone	n b
+ܨܪ	between_consonants	sˤ r
+ܨܪ	alone	sˤ r
+ܘܦܐ	between_consonants	w p ʔ
+ܘܦܐ	alone	w p ʔ
+ܫܚ	between_consonants	ʃ ħ
+ܫܚ	alone	ʃ ħ
+ܢܢ	between_consonants	n n
+ܢܢ	alone	n n
+ܥܣܪ	between_consonants	ʕ s r
+ܥܣܪ	alone	ʕ s r
+ܚܒ	between_consonants	ħ b
 ܚܒ	alone	ħ b
+ܢܒ	between_consonants	n b
+ܢܒ	alone	n b
+ܕܝܐ	between_consonants	d j ʔ
+ܕܝܐ	alone	d j ʔ
 ܠܓ	alone	l ɡ
+ܡܬܐ	between_consonants	m t ʔ
+ܡܬܐ	alone	m t ʔ
+ܘܪܝ	between_consonants	w r j
+ܘܪܝ	alone	w r j
+ܟܡ	between_consonants	k m
 ܟܡ	alone	k m
-ܢܛ	alone	n tˤ
-ܝܡܐ	alone	j m ʔ
-ܐܫ	alone	ʔ ʃ
-ܢܬܐ	alone	n t ʔ
-ܝܙ	alone	j z
-ܟܣ	alone	k s
-ܪܙ	alone	r z
+ܘܠܐ	between_consonants	w l ʔ
+ܘܠܐ	alone	w l ʔ
+ܗܒ	between_consonants	h b
+ܗܒ	alone	h b
+ܢܘܬ	between_consonants	n w t
 ܢܘܬ	alone	n w t
+ܐܫ	between_consonants	ʔ ʃ
+ܐܫ	alone	ʔ ʃ
+ܝܡܐ	between_consonants	j m ʔ
+ܝܡܐ	alone	j m ʔ
+ܟܣ	between_consonants	k s
+ܟܣ	alone	k s
+ܢܦ	between_consonants	n p
 ܢܦ	alone	n p
-ܝܦ	alone	j p
+ܪܙ	between_consonants	r z
+ܪܙ	alone	r z
 ܐܝܠ	alone	ʔ j l
-ܝܘܢ	alone	j w n
-ܦܩ	alone	p q
-ܢܫ	alone	n ʃ
-ܡܝܐ	alone	m j ʔ
+ܝܦ	between_consonants	j p
+ܝܦ	alone	j p
+ܢܬܐ	between_consonants	n t ʔ
+ܢܬܐ	alone	n t ʔ
+ܢܛ	between_consonants	n tˤ
+ܢܛ	alone	n tˤ
+ܝܙ	between_consonants	j z
+ܝܙ	alone	j z
+ܕܒ	between_consonants	d b
 ܕܒ	alone	d b
-ܚܘܪ	alone	ħ w r
-ܣܒ	alone	s b
-ܚܫ	alone	ħ ʃ
-ܒܕ	alone	b d
+ܝܥ	between_consonants	j ʕ
 ܝܥ	alone	j ʕ
-ܢܣ	alone	n s
+ܒܕ	between_consonants	b d
+ܒܕ	alone	b d
+ܡܝܐ	between_consonants	m j ʔ
+ܡܝܐ	alone	m j ʔ
+ܚܫ	between_consonants	ħ ʃ
+ܚܫ	alone	ħ ʃ
+ܦܩ	between_consonants	p q
+ܦܩ	alone	p q
+ܚܘܪ	between_consonants	ħ w r
+ܚܘܪ	alone	ħ w r
+ܢܫ	between_consonants	n ʃ
+ܢܫ	alone	n ʃ
+ܪܨ	between_consonants	r sˤ
 ܪܨ	alone	r sˤ
+ܢܣ	between_consonants	n s
+ܢܣ	alone	n s
+ܝܘܢ	between_consonants	j w n
+ܝܘܢ	alone	j w n
+ܣܒ	between_consonants	s b
+ܣܒ	alone	s b
+ܝܓ	between_consonants	j ɡ
 ܝܓ	alone	j ɡ
+ܩܬܐ	between_consonants	q t ʔ
+ܩܬܐ	alone	q t ʔ
+ܣܩ	between_consonants	s q
+ܣܩ	alone	s q
+ܡܗ	between_consonants	m h
 ܡܗ	alone	m h
+ܝܕܐ	between_consonants	j d ʔ
 ܝܕܐ	alone	j d ʔ
 ܠܥ	alone	l ʕ
-ܣܩ	alone	s q
-ܩܬܐ	alone	q t ʔ
-ܐܐ	alone	ʔ ʔ
-ܝܒܐ	alone	j b ʔ
-ܙܠ	alone	z l
-ܪܝܢ	alone	r j n
-ܗܐ	alone	h ʔ
-ܪܘܬ	alone	r w t
-ܕܩ	alone	d q
-ܦܬܐ	alone	p t ʔ
-ܦܣ	alone	p s
+ܘܩܐ	between_consonants	w q ʔ
 ܘܩܐ	alone	w q ʔ
+ܪܗ	between_consonants	r h
 ܪܗ	alone	r h
-ܒܝܐ	alone	b j ʔ
-ܟܒ	alone	k b
-ܐܦ	alone	ʔ p
-ܐܚ	alone	ʔ ħ
+ܗܐ	between_consonants	h ʔ
+ܗܐ	alone	h ʔ
+ܐܐ	between_consonants	ʔ ʔ
+ܐܐ	alone	ʔ ʔ
+ܕܩ	between_consonants	d q
+ܕܩ	alone	d q
+ܦܣ	between_consonants	p s
+ܦܣ	alone	p s
+ܙܠ	alone	z l
+ܪܝܢ	between_consonants	r j n
+ܪܝܢ	alone	r j n
+ܝܒܐ	between_consonants	j b ʔ
+ܝܒܐ	alone	j b ʔ
+ܪܘܬ	between_consonants	r w t
+ܪܘܬ	alone	r w t
+ܦܬܐ	between_consonants	p t ʔ
+ܦܬܐ	alone	p t ʔ
+ܒܒ	between_consonants	b b
 ܒܒ	alone	b b
+ܙܡ	between_consonants	z m
 ܙܡ	alone	z m
+ܐܚ	between_consonants	ʔ ħ
+ܐܚ	alone	ʔ ħ
+ܩܢܐ	between_consonants	q n ʔ
+ܩܢܐ	alone	q n ʔ
+ܐܘܪ	between_consonants	ʔ w r
+ܐܘܪ	alone	ʔ w r
+ܟܒ	between_consonants	k b
+ܟܒ	alone	k b
+ܒܝܐ	between_consonants	b j ʔ
+ܒܝܐ	alone	b j ʔ
+ܐܦ	between_consonants	ʔ p
+ܐܦ	alone	ʔ p
+ܚܬܐ	between_consonants	ħ t ʔ
+ܚܬܐ	alone	ħ t ʔ
+ܬܢܝ	between_consonants	t n j
 ܬܢܝ	alone	t n j
 ܠܗ	alone	l h
-ܐܘܪ	alone	ʔ w r
+ܐܕ	between_consonants	ʔ d
 ܐܕ	alone	ʔ d
-ܚܬܐ	alone	ħ t ʔ
-ܩܢܐ	alone	q n ʔ
-ܪܘܢ	alone	r w n
-ܣܝܐ	alone	s j ʔ
-ܗܠ	alone	h l
-ܫܟ	alone	ʃ k
-ܓܕ	alone	ɡ d
-ܢܚ	alone	n ħ
-ܪܝܬ	alone	r j t
-ܫܝܐ	alone	ʃ j ʔ
-ܝܫܐ	alone	j ʃ ʔ
+ܛܥ	between_consonants	tˤ ʕ
 ܛܥ	alone	tˤ ʕ
+ܓܕ	between_consonants	ɡ d
+ܓܕ	alone	ɡ d
+ܫܝܐ	between_consonants	ʃ j ʔ
+ܫܝܐ	alone	ʃ j ʔ
+ܢܝܢ	between_consonants	n j n
 ܢܝܢ	alone	n j n
+ܢܚ	between_consonants	n ħ
+ܢܚ	alone	n ħ
+ܪܝܬ	between_consonants	r j t
+ܪܝܬ	alone	r j t
+ܫܟ	between_consonants	ʃ k
+ܫܟ	alone	ʃ k
+ܗܠ	alone	h l
+ܒܩ	between_consonants	b q
 ܒܩ	alone	b q
+ܪܘܢ	between_consonants	r w n
+ܪܘܢ	alone	r w n
+ܣܝܐ	between_consonants	s j ʔ
+ܣܝܐ	alone	s j ʔ
 ܠܝܬ	alone	l j t
-ܣܟ	alone	s k
-ܡܚܪ	alone	m ħ r
-ܢܩ	alone	n q
-ܝܢܘ	alone	j n w
-ܡܢܝ	alone	m n j
-ܡܚܘ	alone	m ħ w
-ܠܠ	alone	l l
-ܡܪܐ	alone	m r ʔ
-ܝܝ	alone	j j
+ܝܫܐ	between_consonants	j ʃ ʔ
+ܝܫܐ	alone	j ʃ ʔ
+ܘܕܐ	between_consonants	w d ʔ
 ܘܕܐ	alone	w d ʔ
+ܝܨ	between_consonants	j sˤ
 ܝܨ	alone	j sˤ
+ܣܟ	between_consonants	s k
+ܣܟ	alone	s k
+ܡܚܘ	between_consonants	m ħ w
+ܡܚܘ	alone	m ħ w
+ܡܢܝ	between_consonants	m n j
+ܡܢܝ	alone	m n j
+ܢܩ	between_consonants	n q
+ܢܩ	alone	n q
+ܠܠ	alone	l l
+ܕܝܢ	between_consonants	d j n
 ܕܝܢ	alone	d j n
-ܣܪܐ	alone	s r ʔ
+ܝܢܘ	between_consonants	j n w
+ܝܢܘ	alone	j n w
+ܝܝ	between_consonants	j j
+ܝܝ	alone	j j
+ܬܦ	between_consonants	t p
 ܬܦ	alone	t p
-ܒܪܐ	alone	b r ʔ
-ܓܠܝ	alone	ɡ l j
-ܢܪ	alone	n r
-ܕܢܐ	alone	d n ʔ
-ܒܢܐ	alone	b n ʔ
-ܫܘܪ	alone	ʃ w r
-ܙܒ	alone	z b
-ܪܒܐ	alone	r b ʔ
-ܩܦ	alone	q p
-ܥܕ	alone	ʕ d
-ܝܘܡ	alone	j w m
+ܡܪܐ	between_consonants	m r ʔ
+ܡܪܐ	alone	m r ʔ
+ܡܚܪ	between_consonants	m ħ r
+ܡܚܪ	alone	m ħ r
+ܣܪܐ	between_consonants	s r ʔ
+ܣܪܐ	alone	s r ʔ
+ܒܛ	between_consonants	b tˤ
 ܒܛ	alone	b tˤ
-ܕܘܪ	alone	d w r
+ܕܢܐ	between_consonants	d n ʔ
+ܕܢܐ	alone	d n ʔ
+ܢܪ	between_consonants	n r
+ܢܪ	alone	n r
+ܡܫܬ	between_consonants	m ʃ t
 ܡܫܬ	alone	m ʃ t
+ܒܪܐ	between_consonants	b r ʔ
+ܒܪܐ	alone	b r ʔ
+ܙܒ	between_consonants	z b
+ܙܒ	alone	z b
+ܓܠܝ	between_consonants	ɡ l j
+ܓܠܝ	alone	ɡ l j
+ܫܘܪ	between_consonants	ʃ w r
+ܫܘܪ	alone	ʃ w r
+ܘܘ	between_consonants	w w
 ܘܘ	alone	w w
-ܕܟ	alone	d k
-ܩܘܪ	alone	q w r
-ܘܚܐ	alone	w ħ ʔ
-ܒܘܪ	alone	b w r
-ܐܓ	alone	ʔ ɡ
-ܗܕ	alone	h d
-ܥܢܐ	alone	ʕ n ʔ
-ܡܫܘ	alone	m ʃ w
-ܠܛ	alone	l tˤ
+ܩܦ	between_consonants	q p
+ܩܦ	alone	q p
+ܝܘܡ	between_consonants	j w m
+ܝܘܡ	alone	j w m
+ܕܘܪ	between_consonants	d w r
+ܕܘܪ	alone	d w r
+ܥܕ	between_consonants	ʕ d
+ܥܕ	alone	ʕ d
+ܪܒܐ	between_consonants	r b ʔ
+ܪܒܐ	alone	r b ʔ
+ܒܢܐ	between_consonants	b n ʔ
+ܒܢܐ	alone	b n ʔ
 ܠܢܐ	alone	l n ʔ
-ܓܫ	alone	ɡ ʃ
-ܬܢܐ	alone	t n ʔ
+ܗܕ	between_consonants	h d
+ܗܕ	alone	h d
+ܕܟ	between_consonants	d k
+ܕܟ	alone	d k
+ܥܢܐ	between_consonants	ʕ n ʔ
+ܥܢܐ	alone	ʕ n ʔ
+ܡܦܪ	between_consonants	m p r
 ܡܦܪ	alone	m p r
-ܠܟ	alone	l k
+ܡܫܘ	between_consonants	m ʃ w
+ܡܫܘ	alone	m ʃ w
+ܩܘܪ	between_consonants	q w r
+ܩܘܪ	alone	q w r
+ܬܢܐ	between_consonants	t n ʔ
+ܬܢܐ	alone	t n ʔ
+ܓܫ	between_consonants	ɡ ʃ
+ܓܫ	alone	ɡ ʃ
+ܘܚܐ	between_consonants	w ħ ʔ
+ܘܚܐ	alone	w ħ ʔ
+ܫܘܬ	between_consonants	ʃ w t
 ܫܘܬ	alone	ʃ w t
-ܢܝܘ	alone	n j w
-ܝܚܐ	alone	j ħ ʔ
-ܒܨ	alone	b sˤ
-ܩܠܐ	alone	q l ʔ
-ܪܒܝ	alone	r b j
-ܕܪܐ	alone	d r ʔ
-ܟܦ	alone	k p
-ܠܝܠ	alone	l j l
-ܓܘܢ	alone	ɡ w n
-ܣܘܪ	alone	s w r
-ܘܪܘ	alone	w r w
-ܡܠܐ	alone	m l ʔ
-ܬܘܪ	alone	t w r
-ܘܕܝ	alone	w d j
-ܣܢܐ	alone	s n ʔ
-ܩܪܐ	alone	q r ʔ
+ܠܛ	alone	l tˤ
+ܐܓ	between_consonants	ʔ ɡ
+ܐܓ	alone	ʔ ɡ
+ܒܘܪ	between_consonants	b w r
+ܒܘܪ	alone	b w r
+ܠܟ	alone	l k
+ܬܓ	between_consonants	t ɡ
 ܬܓ	alone	t ɡ
-ܨܦ	alone	sˤ p
+ܝܚܐ	between_consonants	j ħ ʔ
+ܝܚܐ	alone	j ħ ʔ
+ܬܘܪ	between_consonants	t w r
+ܬܘܪ	alone	t w r
+ܬܝܢ	between_consonants	t j n
 ܬܝܢ	alone	t j n
+ܩܠܐ	between_consonants	q l ʔ
+ܩܠܐ	alone	q l ʔ
+ܩܪܐ	between_consonants	q r ʔ
+ܩܪܐ	alone	q r ʔ
+ܣܘܪ	between_consonants	s w r
+ܣܘܪ	alone	s w r
+ܒܟ	between_consonants	b k
 ܒܟ	alone	b k
-ܢܘܢ	alone	n w n
-ܙܓ	alone	z ɡ
-ܡܘܢ	alone	m w n
+ܓܘܢ	between_consonants	ɡ w n
+ܓܘܢ	alone	ɡ w n
+ܨܦ	between_consonants	sˤ p
+ܨܦ	alone	sˤ p
+ܢܝܘ	between_consonants	n j w
+ܢܝܘ	alone	n j w
+ܘܕܝ	between_consonants	w d j
+ܘܕܝ	alone	w d j
+ܟܦ	between_consonants	k p
+ܟܦ	alone	k p
+ܕܪܐ	between_consonants	d r ʔ
+ܕܪܐ	alone	d r ʔ
+ܣܢܐ	between_consonants	s n ʔ
+ܣܢܐ	alone	s n ʔ
+ܪܒܝ	between_consonants	r b j
+ܪܒܝ	alone	r b j
+ܘܪܘ	between_consonants	w r w
+ܘܪܘ	alone	w r w
+ܠܝܠ	alone	l j l
+ܒܨ	between_consonants	b sˤ
+ܒܨ	alone	b sˤ
+ܡܠܐ	between_consonants	m l ʔ
+ܡܠܐ	alone	m l ʔ
+ܛܪܐ	between_consonants	tˤ r ʔ
 ܛܪܐ	alone	tˤ r ʔ
-ܒܣ	alone	b s
-ܦܘܪ	alone	p w r
-ܠܦܐ	alone	l p ʔ
-ܒܚ	alone	b ħ
-ܝܝܐ	alone	j j ʔ
-ܡܘܪ	alone	m w r
-ܘܨ	alone	w sˤ
-ܫܩ	alone	ʃ q
-ܙܩ	alone	z q
-ܝܟܐ	alone	j k ʔ
-ܝܗ	alone	j h
-ܗܢ	alone	h n
-ܒܗ	alone	b h
+ܙܕ	between_consonants	z d
 ܙܕ	alone	z d
+ܦܘܪ	between_consonants	p w r
+ܦܘܪ	alone	p w r
+ܘܨ	between_consonants	w sˤ
+ܘܨ	alone	w sˤ
+ܘܠܝ	between_consonants	w l j
 ܘܠܝ	alone	w l j
-ܦܢܐ	alone	p n ʔ
+ܫܩ	between_consonants	ʃ q
+ܫܩ	alone	ʃ q
+ܡܪܝ	between_consonants	m r j
 ܡܪܝ	alone	m r j
+ܝܝܐ	between_consonants	j j ʔ
+ܝܝܐ	alone	j j ʔ
+ܒܚ	between_consonants	b ħ
+ܒܚ	alone	b ħ
+ܗܢ	between_consonants	h n
+ܗܢ	alone	h n
+ܝܟܐ	between_consonants	j k ʔ
+ܝܟܐ	alone	j k ʔ
+ܡܘܪ	between_consonants	m w r
+ܡܘܪ	alone	m w r
+ܠܦܐ	alone	l p ʔ
+ܙܩ	between_consonants	z q
+ܙܩ	alone	z q
+ܦܢܐ	between_consonants	p n ʔ
+ܦܢܐ	alone	p n ʔ
+ܡܘܢ	between_consonants	m w n
+ܡܘܢ	alone	m w n
+ܙܓ	between_consonants	z ɡ
+ܙܓ	alone	z ɡ
+ܝܗ	between_consonants	j h
+ܝܗ	alone	j h
+ܒܣ	between_consonants	b s
+ܒܣ	alone	b s
+ܦܪܝ	between_consonants	p r j
 ܦܪܝ	alone	p r j
-ܡܫܚ	alone	m ʃ ħ
-ܚܢܐ	alone	ħ n ʔ
+ܢܘܢ	between_consonants	n w n
+ܢܘܢ	alone	n w n
+ܒܗ	between_consonants	b h
+ܒܗ	alone	b h
+ܟܢܐ	between_consonants	k n ʔ
 ܟܢܐ	alone	k n ʔ
-ܢܕܐ	alone	n d ʔ
-ܣܬܐ	alone	s t ʔ
-ܩܡ	alone	q m
-ܬܪܝ	alone	t r j
-ܘܣܝ	alone	w s j
-ܒܠܐ	alone	b l ʔ
-ܝܡܝ	alone	j m j
-ܫܛ	alone	ʃ tˤ
-ܬܪܐ	alone	t r ʔ
-ܫܦ	alone	ʃ p
-ܕܫ	alone	d ʃ
-ܝܠܝ	alone	j l j
-ܘܪܕ	alone	w r d
-ܢܢܐ	alone	n n ʔ
-ܕܬ	alone	d t
+ܬܬ	between_consonants	t t
 ܬܬ	alone	t t
-ܙܢ	alone	z n
-ܘܒܐ	alone	w b ʔ
-ܘܫܐ	alone	w ʃ ʔ
-ܬܝܐ	alone	t j ʔ
+ܫܛ	between_consonants	ʃ tˤ
+ܫܛ	alone	ʃ tˤ
+ܕܫ	between_consonants	d ʃ
+ܕܫ	alone	d ʃ
+ܚܢܐ	between_consonants	ħ n ʔ
+ܚܢܐ	alone	ħ n ʔ
+ܟܕ	between_consonants	k d
 ܟܕ	alone	k d
-ܓܠܐ	alone	ɡ l ʔ
-ܙܥ	alone	z ʕ
+ܡܝܪ	between_consonants	m j r
 ܡܝܪ	alone	m j r
-ܢܟ	alone	n k
-ܥܝܢ	alone	ʕ j n
-ܩܪܝ	alone	q r j
-ܢܥ	alone	n ʕ
-ܡܫܪ	alone	m ʃ r
-ܬܥ	alone	t ʕ
-ܠܝܡ	alone	l j m
-ܩܝܐ	alone	q j ʔ
-ܦܚ	alone	p ħ
-ܦܝܐ	alone	p j ʔ
-ܫܘܥ	alone	ʃ w ʕ
-ܝܪܘ	alone	j r w
-ܪܝܫ	alone	r j ʃ
+ܓܠܐ	between_consonants	ɡ l ʔ
+ܓܠܐ	alone	ɡ l ʔ
+ܘܫܐ	between_consonants	w ʃ ʔ
+ܘܫܐ	alone	w ʃ ʔ
+ܕܬ	between_consonants	d t
+ܕܬ	alone	d t
+ܘܒܐ	between_consonants	w b ʔ
+ܘܒܐ	alone	w b ʔ
+ܒܠܐ	between_consonants	b l ʔ
+ܒܠܐ	alone	b l ʔ
+ܩܡ	between_consonants	q m
+ܩܡ	alone	q m
+ܡܫܚ	between_consonants	m ʃ ħ
+ܡܫܚ	alone	m ʃ ħ
+ܙܥ	between_consonants	z ʕ
+ܙܥ	alone	z ʕ
+ܘܣܝ	between_consonants	w s j
+ܘܣܝ	alone	w s j
+ܘܪܕ	between_consonants	w r d
+ܘܪܕ	alone	w r d
+ܢܢܐ	between_consonants	n n ʔ
+ܢܢܐ	alone	n n ʔ
+ܢܕܐ	between_consonants	n d ʔ
+ܢܕܐ	alone	n d ʔ
+ܫܦ	between_consonants	ʃ p
+ܫܦ	alone	ʃ p
+ܝܠܝ	between_consonants	j l j
+ܝܠܝ	alone	j l j
+ܙܢ	between_consonants	z n
+ܙܢ	alone	z n
+ܝܡܝ	between_consonants	j m j
+ܝܡܝ	alone	j m j
+ܣܬܐ	between_consonants	s t ʔ
+ܣܬܐ	alone	s t ʔ
+ܬܪܐ	between_consonants	t r ʔ
+ܬܪܐ	alone	t r ʔ
+ܬܪܝ	between_consonants	t r j
+ܬܪܝ	alone	t r j
+ܬܝܐ	between_consonants	t j ʔ
+ܬܝܐ	alone	t j ʔ
+ܓܒ	between_consonants	ɡ b
 ܓܒ	alone	ɡ b
-ܡܠܝ	alone	m l j
-ܓܝܐ	alone	ɡ j ʔ
-ܣܝܢ	alone	s j n
 ܒܘܠ	alone	b w l
+ܢܟ	between_consonants	n k
+ܢܟ	alone	n k
+ܣܝܢ	between_consonants	s j n
+ܣܝܢ	alone	s j n
+ܣܛܢ	between_consonants	s tˤ n
 ܣܛܢ	alone	s tˤ n
-ܛܪܘ	alone	tˤ r w
-ܟܝܐ	alone	k j ʔ
-ܫܡܫ	alone	ʃ m ʃ
+ܢܥ	between_consonants	n ʕ
+ܢܥ	alone	n ʕ
+ܩܝܐ	between_consonants	q j ʔ
+ܩܝܐ	alone	q j ʔ
+ܦܚ	between_consonants	p ħ
+ܦܚ	alone	p ħ
+ܩܪܝ	between_consonants	q r j
+ܩܪܝ	alone	q r j
+ܫܘܥ	between_consonants	ʃ w ʕ
+ܫܘܥ	alone	ʃ w ʕ
+ܦܝܐ	between_consonants	p j ʔ
+ܦܝܐ	alone	p j ʔ
+ܝܪܘ	between_consonants	j r w
+ܝܪܘ	alone	j r w
+ܬܥ	between_consonants	t ʕ
+ܬܥ	alone	t ʕ
+ܡܠܝ	between_consonants	m l j
+ܡܠܝ	alone	m l j
+ܠܝܡ	alone	l j m
+ܥܝܢ	between_consonants	ʕ j n
+ܥܝܢ	alone	ʕ j n
+ܓܝܐ	between_consonants	ɡ j ʔ
+ܓܝܐ	alone	ɡ j ʔ
+ܪܝܫ	between_consonants	r j ʃ
+ܪܝܫ	alone	r j ʃ
+ܡܫܪ	between_consonants	m ʃ r
+ܡܫܪ	alone	m ʃ r
+ܒܙ	between_consonants	b z
 ܒܙ	alone	b z
-ܡܬܪ	alone	m t r
-ܡܝܬ	alone	m j t
-ܪܘܣ	alone	r w s
-ܒܪܝ	alone	b r j
-ܐܙ	alone	ʔ z
-ܥܒܕ	alone	ʕ b d
-ܡܣܪ	alone	m s r
-ܠܝܘ	alone	l j w
-ܪܓܘ	alone	r ɡ w
-ܢܕܝ	alone	n d j
-ܥܒܪ	alone	ʕ b r
-ܘܥܐ	alone	w ʕ ʔ
-ܛܡ	alone	tˤ m
-ܬܘܢ	alone	t w n
-ܚܛ	alone	ħ tˤ
-ܨܢ	alone	sˤ n
-ܥܙ	alone	ʕ z
-ܩܘܦ	alone	q w p
-ܕܬܐ	alone	d t ʔ
-ܪܟܐ	alone	r k ʔ
-ܡܩܪ	alone	m q r
-ܣܠ	alone	s l
-ܪܛܐ	alone	r tˤ ʔ
-ܝܡܢ	alone	j m n
-ܠܣ	alone	l s
-ܡܣܡ	alone	m s m
-ܥܘܪ	alone	ʕ w r
+ܚܦ	between_consonants	ħ p
 ܚܦ	alone	ħ p
+ܪܟܐ	between_consonants	r k ʔ
+ܪܟܐ	alone	r k ʔ
+ܣܠ	alone	s l
+ܐܙ	between_consonants	ʔ z
+ܐܙ	alone	ʔ z
+ܬܘܢ	between_consonants	t w n
+ܬܘܢ	alone	t w n
+ܡܝܬ	between_consonants	m j t
+ܡܝܬ	alone	m j t
+ܟܝܐ	between_consonants	k j ʔ
+ܟܝܐ	alone	k j ʔ
+ܥܒܕ	between_consonants	ʕ b d
+ܥܒܕ	alone	ʕ b d
+ܝܡܢ	between_consonants	j m n
+ܝܡܢ	alone	j m n
+ܢܕܝ	between_consonants	n d j
+ܢܕܝ	alone	n d j
+ܫܡܫ	between_consonants	ʃ m ʃ
+ܫܡܫ	alone	ʃ m ʃ
+ܥܙ	between_consonants	ʕ z
+ܥܙ	alone	ʕ z
+ܕܬܐ	between_consonants	d t ʔ
+ܕܬܐ	alone	d t ʔ
+ܠܣ	alone	l s
+ܪܘܣ	between_consonants	r w s
+ܪܘܣ	alone	r w s
+ܩܘܦ	between_consonants	q w p
+ܩܘܦ	alone	q w p
+ܪܕܐ	between_consonants	r d ʔ
 ܪܕܐ	alone	r d ʔ
-ܡܕܝ	alone	m d j
+ܛܡ	between_consonants	tˤ m
+ܛܡ	alone	tˤ m
+ܡܬܪ	between_consonants	m t r
+ܡܬܪ	alone	m t r
+ܥܘܪ	between_consonants	ʕ w r
+ܥܘܪ	alone	ʕ w r
+ܡܣܡ	between_consonants	m s m
+ܡܣܡ	alone	m s m
+ܪܛܐ	between_consonants	r tˤ ʔ
+ܪܛܐ	alone	r tˤ ʔ
+ܠܝܘ	alone	l j w
+ܘܥܐ	between_consonants	w ʕ ʔ
+ܘܥܐ	alone	w ʕ ʔ
+ܥܒܪ	between_consonants	ʕ b r
+ܥܒܪ	alone	ʕ b r
+ܒܪܝ	between_consonants	b r j
+ܒܪܝ	alone	b r j
+ܨܢ	between_consonants	sˤ n
+ܨܢ	alone	sˤ n
+ܚܛ	between_consonants	ħ tˤ
+ܚܛ	alone	ħ tˤ
 ܠܡܐ	alone	l m ʔ
-ܨܚ	alone	sˤ ħ
+ܡܕܝ	between_consonants	m d j
+ܡܕܝ	alone	m d j
+ܪܓܘ	between_consonants	r ɡ w
+ܪܓܘ	alone	r ɡ w
+ܡܩܪ	between_consonants	m q r
+ܡܩܪ	alone	m q r
+ܡܣܪ	between_consonants	m s r
+ܡܣܪ	alone	m s r
+ܛܪܘ	between_consonants	tˤ r w
+ܛܪܘ	alone	tˤ r w
+ܡܘܙ	between_consonants	m w z
 ܡܘܙ	alone	m w z
-ܕܘܟ	alone	d w k
-ܣܚ	alone	s ħ
-ܝܠܘ	alone	j l w
-ܒܝܪ	alone	b j r
-ܘܪܢ	alone	w r n
-ܢܘܣ	alone	n w s
-ܘܢܕ	alone	w n d
-ܡܚܡ	alone	m ħ m
-ܘܟܬ	alone	w k t
-ܗܡ	alone	h m
-ܬܠܬ	alone	t l t
-ܒܢܝ	alone	b n j
-ܪܓܐ	alone	r ɡ ʔ
-ܟܘܪ	alone	k w r
-ܩܒ	alone	q b
-ܢܨ	alone	n sˤ
-ܝܪܝ	alone	j r j
-ܪܢܝ	alone	r n j
-ܦܛ	alone	p tˤ
-ܫܓ	alone	ʃ ɡ
-ܒܝܬ	alone	b j t
-ܦܪܐ	alone	p r ʔ
-ܛܦ	alone	tˤ p
-ܡܝܢ	alone	m j n
-ܢܕܘ	alone	n d w
-ܝܩܘ	alone	j q w
-ܡܘܕ	alone	m w d
-ܛܝܢ	alone	tˤ j n
-ܘܣܐ	alone	w s ʔ
-ܝܦܐ	alone	j p ʔ
-ܘܙܐ	alone	w z ʔ
-ܘܥܬ	alone	w ʕ t
-ܩܘܡ	alone	q w m
-ܘܠܦ	alone	w l p
+ܢܡ	between_consonants	n m
 ܢܡ	alone	n m
+ܕܘܟ	between_consonants	d w k
+ܕܘܟ	alone	d w k
+ܘܟܬ	between_consonants	w k t
+ܘܟܬ	alone	w k t
+ܝܛܐ	between_consonants	j tˤ ʔ
 ܝܛܐ	alone	j tˤ ʔ
+ܩܘܡ	between_consonants	q w m
+ܩܘܡ	alone	q w m
+ܘܪܢ	between_consonants	w r n
+ܘܪܢ	alone	w r n
+ܪܢܝ	between_consonants	r n j
+ܪܢܝ	alone	r n j
+ܦܛ	between_consonants	p tˤ
+ܦܛ	alone	p tˤ
+ܘܙܐ	between_consonants	w z ʔ
+ܘܙܐ	alone	w z ʔ
+ܡܓܪ	between_consonants	m ɡ r
 ܡܓܪ	alone	m ɡ r
+ܛܝܢ	between_consonants	tˤ j n
+ܛܝܢ	alone	tˤ j n
+ܘܢܕ	between_consonants	w n d
+ܘܢܕ	alone	w n d
+ܢܘܣ	between_consonants	n w s
+ܢܘܣ	alone	n w s
+ܒܝܬ	between_consonants	b j t
+ܒܝܬ	alone	b j t
+ܫܓ	between_consonants	ʃ ɡ
+ܫܓ	alone	ʃ ɡ
+ܢܕܘ	between_consonants	n d w
+ܢܕܘ	alone	n d w
+ܝܦܐ	between_consonants	j p ʔ
+ܝܦܐ	alone	j p ʔ
+ܡܚܡ	between_consonants	m ħ m
+ܡܚܡ	alone	m ħ m
+ܗܡ	between_consonants	h m
+ܗܡ	alone	h m
+ܢܨ	between_consonants	n sˤ
+ܢܨ	alone	n sˤ
+ܘܠܦ	between_consonants	w l p
+ܘܠܦ	alone	w l p
+ܨܚ	between_consonants	sˤ ħ
+ܨܚ	alone	sˤ ħ
+ܘܣܐ	between_consonants	w s ʔ
+ܘܣܐ	alone	w s ʔ
+ܪܓܐ	between_consonants	r ɡ ʔ
+ܪܓܐ	alone	r ɡ ʔ
+ܘܥܬ	between_consonants	w ʕ t
+ܘܥܬ	alone	w ʕ t
+ܬܠܬ	between_consonants	t l t
+ܬܠܬ	alone	t l t
+ܝܩܘ	between_consonants	j q w
+ܝܩܘ	alone	j q w
+ܩܒ	between_consonants	q b
+ܩܒ	alone	q b
 ܪܠ	alone	r l
-ܓܙ	alone	ɡ z
-ܥܝܐ	alone	ʕ j ʔ
-ܒܥܐ	alone	b ʕ ʔ
-ܓܪܐ	alone	ɡ r ʔ
-ܚܡܐ	alone	ħ m ʔ
-ܝܙܐ	alone	j z ʔ
-ܡܐܐ	alone	m ʔ ʔ
-ܦܨ	alone	p sˤ
-ܝܕܝ	alone	j d j
-ܫܠܝ	alone	ʃ l j
-ܟܬܐ	alone	k t ʔ
-ܘܣܬ	alone	w s t
-ܣܓ	alone	s ɡ
-ܬܫܥ	alone	t ʃ ʕ
-ܓܘܪ	alone	ɡ w r
-ܚܝܐ	alone	ħ j ʔ
-ܪܒܥ	alone	r b ʕ
-ܚܩ	alone	ħ q
-ܒܪܬ	alone	b r t
-ܛܘܢ	alone	tˤ w n
-ܣܘܟ	alone	s w k
-ܟܫ	alone	k ʃ
-ܪܐܝ	alone	r ʔ j
-ܦܟ	alone	p k
-ܫܪܝ	alone	ʃ r j
-ܒܝܥ	alone	b j ʕ
-ܘܠܬ	alone	w l t
-ܢܐܝ	alone	n ʔ j
-ܡܙܡ	alone	m z m
-ܟܠܐ	alone	k l ʔ
-ܫܒܐ	alone	ʃ b ʔ
-ܪܕܝ	alone	r d j
-ܐܨ	alone	ʔ sˤ
-ܒܘܬ	alone	b w t
-ܝܫܘ	alone	j ʃ w
-ܬܘܬ	alone	t w t
-ܒܝܢ	alone	b j n
+ܣܚ	between_consonants	s ħ
+ܣܚ	alone	s ħ
+ܟܘܪ	between_consonants	k w r
+ܟܘܪ	alone	k w r
+ܝܪܝ	between_consonants	j r j
+ܝܪܝ	alone	j r j
+ܝܠܘ	between_consonants	j l w
+ܝܠܘ	alone	j l w
+ܛܦ	between_consonants	tˤ p
+ܛܦ	alone	tˤ p
+ܦܪܐ	between_consonants	p r ʔ
+ܦܪܐ	alone	p r ʔ
+ܒܝܪ	between_consonants	b j r
+ܒܝܪ	alone	b j r
+ܒܢܝ	between_consonants	b n j
+ܒܢܝ	alone	b n j
+ܡܘܕ	between_consonants	m w d
+ܡܘܕ	alone	m w d
+ܡܝܢ	between_consonants	m j n
+ܡܝܢ	alone	m j n
+ܝܨܐ	between_consonants	j sˤ ʔ
 ܝܨܐ	alone	j sˤ ʔ
-ܪܪ	alone	r r
-ܟܟ	alone	k k
-ܩܫ	alone	q ʃ
-ܘܗ	alone	w h
-ܚܙܘ	alone	ħ z w
-ܘܝܬ	alone	w j t
-ܠܫ	alone	l ʃ
-ܛܘܪ	alone	tˤ w r
-ܚܟ	alone	ħ k
-ܬܡܢ	alone	t m n
-ܡܩܘ	alone	m q w
-ܬܠܝ	alone	t l j
+ܒܘܬ	between_consonants	b w t
+ܒܘܬ	alone	b w t
+ܪܝܘ	between_consonants	r j w
+ܪܝܘ	alone	r j w
+ܡܫܠ	alone	m ʃ l
+ܫܠܡ	between_consonants	ʃ l m
 ܫܠܡ	alone	ʃ l m
+ܘܠܬ	between_consonants	w l t
+ܘܠܬ	alone	w l t
+ܬܫܥ	between_consonants	t ʃ ʕ
+ܬܫܥ	alone	t ʃ ʕ
+ܪܒܥ	between_consonants	r b ʕ
+ܪܒܥ	alone	r b ʕ
+ܓܪܐ	between_consonants	ɡ r ʔ
+ܓܪܐ	alone	ɡ r ʔ
+ܩܫ	between_consonants	q ʃ
+ܩܫ	alone	q ʃ
+ܫܪܝ	between_consonants	ʃ r j
+ܫܪܝ	alone	ʃ r j
+ܒܝܢ	between_consonants	b j n
+ܒܝܢ	alone	b j n
+ܘܝܬ	between_consonants	w j t
+ܘܝܬ	alone	w j t
+ܚܙܘ	between_consonants	ħ z w
+ܚܙܘ	alone	ħ z w
+ܥܝܐ	between_consonants	ʕ j ʔ
+ܥܝܐ	alone	ʕ j ʔ
+ܦܨ	between_consonants	p sˤ
+ܦܨ	alone	p sˤ
+ܓܙ	between_consonants	ɡ z
+ܓܙ	alone	ɡ z
+ܟܠܐ	between_consonants	k l ʔ
+ܟܠܐ	alone	k l ʔ
+ܝܫܘ	between_consonants	j ʃ w
+ܝܫܘ	alone	j ʃ w
+ܟܬܐ	between_consonants	k t ʔ
+ܟܬܐ	alone	k t ʔ
+ܡܫܐ	between_consonants	m ʃ ʔ
+ܡܫܐ	alone	m ʃ ʔ
+ܡܐܐ	between_consonants	m ʔ ʔ
+ܡܐܐ	alone	m ʔ ʔ
+ܛܘܪ	between_consonants	tˤ w r
+ܛܘܪ	alone	tˤ w r
+ܣܘܟ	between_consonants	s w k
+ܣܘܟ	alone	s w k
+ܪܐܝ	between_consonants	r ʔ j
+ܪܐܝ	alone	r ʔ j
+ܫܘܫ	between_consonants	ʃ w ʃ
+ܫܘܫ	alone	ʃ w ʃ
+ܚܡܐ	between_consonants	ħ m ʔ
+ܚܡܐ	alone	ħ m ʔ
+ܓܘܪ	between_consonants	ɡ w r
+ܓܘܪ	alone	ɡ w r
+ܪܪ	between_consonants	r r
+ܪܪ	alone	r r
+ܒܪܬ	between_consonants	b r t
+ܒܪܬ	alone	b r t
+ܫܠܝ	between_consonants	ʃ l j
+ܫܠܝ	alone	ʃ l j
+ܡܩܘ	between_consonants	m q w
+ܡܩܘ	alone	m q w
+ܦܟ	between_consonants	p k
+ܦܟ	alone	p k
+ܚܟ	between_consonants	ħ k
+ܚܟ	alone	ħ k
+ܪܕܝ	between_consonants	r d j
+ܪܕܝ	alone	r d j
+ܠܫ	alone	l ʃ
+ܘܣܬ	between_consonants	w s t
+ܘܣܬ	alone	w s t
+ܬܘܬ	between_consonants	t w t
+ܬܘܬ	alone	t w t
+ܫܒܐ	between_consonants	ʃ b ʔ
+ܫܒܐ	alone	ʃ b ʔ
+ܚܩ	between_consonants	ħ q
+ܚܩ	alone	ħ q
+ܛܘܢ	between_consonants	tˤ w n
+ܛܘܢ	alone	tˤ w n
+ܘܗ	between_consonants	w h
+ܘܗ	alone	w h
+ܝܕܝ	between_consonants	j d j
+ܝܕܝ	alone	j d j
+ܟܟ	between_consonants	k k
+ܟܟ	alone	k k
+ܚܝܐ	between_consonants	ħ j ʔ
+ܚܝܐ	alone	ħ j ʔ
+ܬܠܝ	between_consonants	t l j
+ܬܠܝ	alone	t l j
+ܬܡܢ	between_consonants	t m n
+ܬܡܢ	alone	t m n
+ܐܨ	between_consonants	ʔ sˤ
+ܐܨ	alone	ʔ sˤ
+ܒܥܐ	between_consonants	b ʕ ʔ
+ܒܥܐ	alone	b ʕ ʔ
+ܟܫ	between_consonants	k ʃ
+ܟܫ	alone	k ʃ
+ܣܓ	between_consonants	s ɡ
+ܣܓ	alone	s ɡ

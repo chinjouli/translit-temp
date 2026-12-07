@@ -24,6 +24,7 @@ import unicodedata
 from functools import lru_cache
 
 import alphabet
+import eng_spelling
 import indic_roman
 import roman
 import source
@@ -35,6 +36,11 @@ SOURCE_ROMAN = {**{s: "eng-Indic" for s in alphabet.BRAHMIC},
                 "Hang": "eng-Hang", "Arab": "eng-Arab"}
 ENG_SOURCE = _rules(DATA / "default/eng-source.txt")  # English into any script
 ENG_TO_INDIC = _rules(DATA / "default/eng-to-indic.txt")  # English loans in Indic
+# English reduced vowels as spelled (eng_spelling), per target: all (True) or schwa
+# only; chosen on attested loans (scripts/loan_check.py, loanword_check.py --spelled)
+SPELLED = {**dict.fromkeys(["heb-Hebr", "ara-Arab", "ben-Beng", "rus-Cyrl", "ukr-Cyrl",
+                            "kaz-Cyrl"], True),
+           "jpn-Kana": "schwa", "yid-Hebr": "schwa"}  # -er stays ー, ער
 CONJUNCT = 0.05  # per silent inherent vowel, English loans only (कम्प over कमप)
 HIATUS = 0.1  # per independent vowel after a consonant, English loans only (ডঅ)
 ALIASES = {"kor": "kor-Hang", "pinyin": "cmn-Latn2", "bopomofo": "cmn-Bopo2",
@@ -103,12 +109,14 @@ def converter(target, src=None):
         rules = [ENG_SOURCE, ENG_TO_INDIC if hindustani else None,
                  _rules(DATA / code / "from-eng.txt")]
         rules = [r for r in rules if r]
+        post = _rules(DATA / code / "from-eng-post.txt")  # loan-only letters (ॉ)
 
         def english(ipa):
             ipa = unicodedata.normalize("NFD", ipa)
             for r in rules:
                 ipa = r.apply(ipa)
-            return conv(ipa)
+            out = conv(ipa)
+            return unicodedata.normalize("NFC", post.apply(out)) if post else out
         return english
     if code == "kor-Hang":
         from korean import to_hangul
@@ -120,14 +128,20 @@ def converter(target, src=None):
     return alphabet.converter(code)
 
 
-def spell(target, src, word, stress=True):
+def spell(target, src, word, stress=True, spelled=None):
     """A `src` word in `target`'s script. Indic words into English are romanized
     from their spelling (indic_roman: indic_transliteration + epitran's schwa
-    deletion; Tamil, which the library voices, goes through the IPA table)."""
+    deletion; Tamil, which the library voices, goes through the IPA table). English
+    reduced vowels take their spelled vowel for SPELLED targets (eng_spelling)."""
     code, script = resolve(src), resolve(src).split("-")[-1]
     if resolve(target) == "eng-Roman" and script in indic_roman.SCHEME:
         return indic_roman.romanize(code, word)
-    return converter(target, src)(source.to_ipa(reader(src), word, stress))
+    ipa = source.to_ipa(reader(src), word, stress)
+    english = reader(src) == "eng-Latn"
+    mode = SPELLED.get(resolve(target)) if spelled is None else spelled
+    if english and mode is not None and mode is not False:
+        ipa = eng_spelling.spelled(word, ipa, rhotic=mode is True)
+    return converter(target, src)(ipa)
 
 
 if __name__ == "__main__":

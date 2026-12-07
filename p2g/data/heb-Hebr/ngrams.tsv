@@ -1,0 +1,1138 @@
+gram	context	phones
+י	between_consonants	i
+י	alone	j
+ו	between_consonants	u
+ו	alone	v
+ה	between_consonants	h
+ה	alone	a
+ר	between_consonants	ʁ
+ר	alone	ʁ
+ל	alone	l
+מ	between_consonants	m
+מ	alone	m
+א	between_consonants	a
+א	alone	ʔ
+ב	between_consonants	b
+ב	alone	b
+ת	between_consonants	t
+ת	alone	t
+ש	between_consonants	ʃ
+ש	alone	ʃ
+נ	between_consonants	n
+נ	alone	n
+ח	between_consonants	χ
+ח	alone	χ
+ק	between_consonants	k
+ק	alone	k
+ד	between_consonants	d
+ד	alone	d
+פ	between_consonants	f
+פ	alone	p
+ע	between_consonants	ʕ
+ע	alone	ʕ
+ס	between_consonants	s
+ס	alone	s
+ן	between_consonants	n
+ן	alone	n
+ט	between_consonants	t
+ט	alone	t
+כ	between_consonants	χ
+כ	alone	k
+ג	between_consonants	ɡ
+ג	alone	ɡ
+צ	between_consonants	t͡s
+צ	alone	t͡s
+ם	between_consonants	m
+ם	alone	m
+ז	between_consonants	z
+ז	alone	z
+ור	between_consonants	u ʁ
+ור	alone	v ʁ
+ות	between_consonants	u t
+ות	alone	v t
+רי	between_consonants	ʁ i
+רי	alone	ʁ i
+רו	between_consonants	ʁ u
+רו	alone	ʁ u
+יה	between_consonants	i h
+יה	alone	j a
+ני	between_consonants	n i
+ני	alone	n i
+ון	between_consonants	u n
+ון	alone	v n
+מו	between_consonants	m u
+מו	alone	m u
+יר	between_consonants	i ʁ
+יר	alone	j ʁ
+ול	alone	v l
+לי	alone	l i
+ף	between_consonants	f
+ף	alone	f
+או	between_consonants	a u
+או	alone	ʔ u
+יי	between_consonants	a j
+יי	alone	a j
+לו	alone	l u
+נו	between_consonants	n u
+נו	alone	n u
+יו	between_consonants	j u
+יו	alone	j u
+בו	between_consonants	b u
+בו	alone	b u
+ית	between_consonants	i t
+ית	alone	j t
+בי	between_consonants	b i
+בי	alone	b i
+אי	between_consonants	a i
+אי	alone	ʔ i
+מי	between_consonants	m i
+מי	alone	m i
+ים	between_consonants	i m
+ים	alone	j m
+שו	between_consonants	ʃ u
+שו	alone	ʃ u
+קו	between_consonants	k u
+קו	alone	k u
+פר	between_consonants	f ʁ
+פר	alone	p ʁ
+יל	alone	j l
+יב	between_consonants	i b
+יב	alone	j b
+לה	alone	l a
+רה	between_consonants	ʁ h
+רה	alone	ʁ a
+בר	between_consonants	b ʁ
+בר	alone	b ʁ
+ונ	between_consonants	u n
+ונ	alone	v n
+הת	between_consonants	h t
+הת	alone	h t
+נה	between_consonants	n h
+נה	alone	n a
+תי	between_consonants	t i
+תי	alone	t i
+וד	between_consonants	u d
+וד	alone	v d
+וב	between_consonants	u b
+וב	alone	v b
+אב	between_consonants	a b
+אב	alone	ʔ b
+פי	between_consonants	f i
+פי	alone	p i
+די	between_consonants	d i
+די	alone	d i
+חו	between_consonants	χ u
+חו	alone	χ u
+יק	between_consonants	i k
+יק	alone	j k
+ך	between_consonants	χ
+ך	alone	χ
+ינ	between_consonants	i n
+ינ	alone	j n
+ץ	between_consonants	t͡s
+ץ	alone	t͡s
+ומ	between_consonants	u m
+ומ	alone	v m
+ום	between_consonants	u m
+ום	alone	v m
+אל	alone	ʔ l
+יש	between_consonants	i ʃ
+יש	alone	j ʃ
+שי	between_consonants	ʃ i
+שי	alone	ʃ i
+טי	between_consonants	t i
+טי	alone	t i
+צי	between_consonants	t͡s i
+צי	alone	t͡s i
+מה	between_consonants	m h
+מה	alone	m a
+וו	between_consonants	u
+וו	alone	v
+הו	between_consonants	h u
+הו	alone	h u
+חי	between_consonants	χ i
+חי	alone	χ i
+דו	between_consonants	d u
+דו	alone	d u
+אר	between_consonants	a ʁ
+אר	alone	ʔ ʁ
+פו	between_consonants	f u
+פו	alone	p u
+ין	between_consonants	i n
+ין	alone	j n
+כו	between_consonants	χ u
+כו	alone	k u
+תו	between_consonants	t u
+תו	alone	t u
+בה	between_consonants	b h
+בה	alone	b a
+מש	between_consonants	m ʃ
+מש	alone	m ʃ
+וק	between_consonants	u k
+וק	alone	v k
+סי	between_consonants	s i
+סי	alone	s i
+וס	between_consonants	u s
+וס	alone	v s
+וש	between_consonants	u ʃ
+וש	alone	v ʃ
+קר	between_consonants	k ʁ
+קר	alone	k ʁ
+קי	between_consonants	k i
+קי	alone	k i
+אה	between_consonants	a h
+אה	alone	ʔ a
+שת	between_consonants	ʃ t
+שת	alone	ʃ t
+מר	between_consonants	m ʁ
+מר	alone	m ʁ
+טו	between_consonants	t u
+טו	alone	t u
+יד	between_consonants	i d
+יד	alone	j d
+יפ	between_consonants	i f
+יפ	alone	j f
+חל	alone	χ l
+׳	between_consonants	׳
+׳	alone	׳
+יא	between_consonants	i ʔ
+יא	alone	j a
+רב	between_consonants	ʁ b
+רב	alone	ʁ b
+בל	alone	b l
+טר	between_consonants	t ʁ
+טר	alone	t ʁ
+עי	between_consonants	ʕ j
+עי	alone	ʕ j
+וא	between_consonants	u ʔ
+וא	alone	v a
+גו	between_consonants	ɡ u
+גו	alone	ɡ u
+כי	between_consonants	χ i
+כי	alone	k i
+יט	between_consonants	i t
+יט	alone	j t
+ער	between_consonants	ʕ ʁ
+ער	alone	ʕ ʁ
+יז	between_consonants	i z
+יז	alone	j z
+רא	between_consonants	ʁ a
+רא	alone	ʁ a
+מל	alone	m l
+עו	between_consonants	ʕ v
+עו	alone	ʕ v
+הש	between_consonants	h ʃ
+הש	alone	h ʃ
+וי	between_consonants	u j
+וי	alone	v i
+וח	between_consonants	u χ
+וח	alone	v χ
+יח	between_consonants	i χ
+יח	alone	j χ
+קל	alone	k l
+דה	between_consonants	d h
+דה	alone	d a
+ימ	between_consonants	i m
+ימ	alone	j m
+דר	between_consonants	d ʁ
+דר	alone	d ʁ
+לב	alone	l b
+זי	between_consonants	z i
+זי	alone	z i
+קה	between_consonants	k h
+קה	alone	k a
+גי	between_consonants	ɡ i
+גי	alone	ɡ i
+שמ	between_consonants	ʃ m
+שמ	alone	ʃ m
+אש	between_consonants	a ʃ
+אש	alone	ʔ ʃ
+של	alone	ʃ l
+יס	between_consonants	i s
+יס	alone	j s
+עה	between_consonants	ʕ h
+עה	alone	ʕ a
+חר	between_consonants	χ ʁ
+חר	alone	χ ʁ
+פל	alone	p l
+כל	alone	k l
+רג	between_consonants	ʁ ɡ
+רג	alone	ʁ ɡ
+וט	between_consonants	u t
+וט	alone	v t
+אנ	between_consonants	a n
+אנ	alone	ʔ n
+הי	between_consonants	h i
+הי	alone	h i
+סו	between_consonants	s u
+סו	alone	s u
+מנ	between_consonants	m n
+מנ	alone	m n
+הל	alone	h l
+שב	between_consonants	ʃ b
+שב	alone	ʃ b
+תר	between_consonants	t ʁ
+תר	alone	t ʁ
+יכ	between_consonants	i χ
+יכ	alone	j χ
+חמ	between_consonants	χ m
+חמ	alone	χ m
+בד	between_consonants	b d
+בד	alone	b d
+ופ	between_consonants	u f
+ופ	alone	v f
+שר	between_consonants	ʃ ʁ
+שר	alone	ʃ ʁ
+וה	between_consonants	u h
+וה	alone	v a
+כר	between_consonants	χ ʁ
+כר	alone	k ʁ
+מח	between_consonants	m χ
+מח	alone	m χ
+יצ	between_consonants	i t͡s
+יצ	alone	j t͡s
+וע	between_consonants	u ʕ
+וע	alone	v ʕ
+נט	between_consonants	n t
+נט	alone	n t
+גר	between_consonants	ɡ ʁ
+גר	alone	ɡ ʁ
+יע	between_consonants	j ʕ
+יע	alone	j ʕ
+רפ	between_consonants	ʁ f
+רפ	alone	ʁ f
+לק	alone	l k
+פש	between_consonants	f ʃ
+פש	alone	p ʃ
+וכ	between_consonants	u χ
+וכ	alone	v χ
+גל	alone	ɡ l
+וף	between_consonants	u f
+וף	alone	v f
+תא	between_consonants	t a
+תא	alone	t a
+מא	between_consonants	m a
+מא	alone	m a
+פה	between_consonants	f h
+פה	alone	p a
+צר	between_consonants	t͡s ʁ
+צר	alone	t͡s ʁ
+שה	between_consonants	ʃ h
+שה	alone	ʃ a
+מז	between_consonants	m z
+מז	alone	m z
+שק	between_consonants	ʃ k
+שק	alone	ʃ k
+תל	alone	t l
+למ	alone	l m
+גב	between_consonants	ɡ b
+גב	alone	ɡ b
+נג	between_consonants	n ɡ
+נג	alone	n ɡ
+נד	between_consonants	n d
+נד	alone	n d
+צו	between_consonants	t͡s u
+צו	alone	t͡s u
+זר	between_consonants	z ʁ
+זר	alone	z ʁ
+חש	between_consonants	χ ʃ
+חש	alone	χ ʃ
+מצ	between_consonants	m t͡s
+מצ	alone	m t͡s
+רח	between_consonants	ʁ χ
+רח	alone	ʁ χ
+בע	between_consonants	b ʕ
+בע	alone	b ʕ
+רד	between_consonants	ʁ d
+רד	alone	ʁ d
+הר	between_consonants	h ʁ
+הר	alone	h ʁ
+נות	between_consonants	n u t
+נות	alone	n u t
+זו	between_consonants	z u
+זו	alone	z u
+יום	between_consonants	j u m
+יום	alone	j u m
+כנ	between_consonants	χ n
+כנ	alone	k n
+רמ	between_consonants	ʁ m
+רמ	alone	ʁ m
+אח	between_consonants	a χ
+אח	alone	ʔ χ
+צה	between_consonants	t͡s h
+צה	alone	t͡s a
+שכ	between_consonants	ʃ χ
+שכ	alone	ʃ χ
+וג	between_consonants	u ɡ
+וג	alone	v ɡ
+על	alone	ʕ l
+כת	between_consonants	χ t
+כת	alone	k t
+ספ	between_consonants	s f
+ספ	alone	s f
+מע	between_consonants	m ʕ
+מע	alone	m ʕ
+שא	between_consonants	ʃ a
+שא	alone	ʃ a
+סט	between_consonants	s t
+סט	alone	s t
+רק	between_consonants	ʁ k
+רק	alone	ʁ k
+לח	alone	l χ
+ורה	between_consonants	u ʁ h
+ורה	alone	v ʁ a
+רכ	between_consonants	ʁ χ
+רכ	alone	ʁ χ
+מת	between_consonants	m t
+מת	alone	m t
+יבו	between_consonants	i b u
+יבו	alone	j b u
+שט	between_consonants	ʃ t
+שט	alone	ʃ t
+נש	between_consonants	n ʃ
+נש	alone	n ʃ
+אס	between_consonants	a s
+אס	alone	ʔ s
+מס	between_consonants	m s
+מס	alone	m s
+מד	between_consonants	m d
+מד	alone	m d
+הב	between_consonants	h b
+הב	alone	h b
+אפ	between_consonants	a f
+אפ	alone	ʔ f
+יג	between_consonants	i ɡ
+יג	alone	j ɡ
+בנ	between_consonants	b n
+בנ	alone	b n
+כה	between_consonants	χ h
+כה	alone	k a
+טה	between_consonants	t h
+טה	alone	t a
+מב	between_consonants	m b
+מב	alone	m b
+אור	between_consonants	a u ʁ
+אור	alone	ʔ u ʁ
+חב	between_consonants	χ b
+חב	alone	χ b
+נא	between_consonants	n a
+נא	alone	n a
+בש	between_consonants	b ʃ
+בש	alone	b ʃ
+דל	alone	d l
+פת	between_consonants	f t
+פת	alone	p t
+וני	between_consonants	u n i
+וני	alone	v n i
+תח	between_consonants	t χ
+תח	alone	t χ
+רת	between_consonants	ʁ t
+רת	alone	ʁ t
+רנ	between_consonants	ʁ n
+רנ	alone	ʁ n
+בק	between_consonants	b k
+בק	alone	b k
+תפ	between_consonants	t f
+תפ	alone	t f
+חנ	between_consonants	χ n
+חנ	alone	χ n
+נית	between_consonants	n i t
+נית	alone	n i t
+צל	alone	t͡s l
+טל	alone	t l
+וצ	between_consonants	u t͡s
+וצ	alone	v t͡s
+רע	between_consonants	ʁ ʕ
+רע	alone	ʁ ʕ
+פס	between_consonants	f s
+פס	alone	p s
+בא	between_consonants	b a
+בא	alone	b a
+מט	between_consonants	m t
+מט	alone	m t
+חד	between_consonants	χ d
+חד	alone	χ d
+כב	between_consonants	χ b
+כב	alone	k b
+שפ	between_consonants	ʃ f
+שפ	alone	ʃ f
+זם	between_consonants	z m
+זם	alone	z m
+סנ	between_consonants	s n
+סנ	alone	s n
+תן	between_consonants	t n
+תן	alone	t n
+מג	between_consonants	m ɡ
+מג	alone	m ɡ
+קד	between_consonants	k d
+קד	alone	k d
+יים	between_consonants	a j m
+יים	alone	a j m
+עד	between_consonants	ʕ d
+עד	alone	ʕ d
+ג׳	between_consonants	d͡ʒ
+ג׳	alone	d͡ʒ
+תק	between_consonants	t k
+תק	alone	t k
+חת	between_consonants	χ t
+חת	alone	χ t
+יך	between_consonants	i χ
+יך	alone	j χ
+קש	between_consonants	k ʃ
+קש	alone	k ʃ
+פק	between_consonants	f k
+פק	alone	p k
+צח	between_consonants	t͡s χ
+צח	alone	t͡s χ
+לת	alone	l t
+רון	between_consonants	ʁ u n
+רון	alone	ʁ u n
+סת	between_consonants	s t
+סת	alone	s t
+יף	between_consonants	i f
+יף	alone	j f
+רש	between_consonants	ʁ ʃ
+רש	alone	ʁ ʃ
+רות	between_consonants	ʁ u t
+רות	alone	ʁ u t
+מפ	between_consonants	m f
+מפ	alone	m f
+אמ	between_consonants	a m
+אמ	alone	ʔ m
+ינה	between_consonants	i n h
+ינה	alone	j n a
+לא	alone	l a
+לד	alone	l d
+קע	between_consonants	k ʕ
+קע	alone	k ʕ
+מכ	between_consonants	m χ
+מכ	alone	m χ
+תב	between_consonants	t b
+תב	alone	t b
+קט	between_consonants	k t
+קט	alone	k t
+ונה	between_consonants	u n h
+ונה	alone	v n a
+וז	between_consonants	u z
+וז	alone	v z
+וץ	between_consonants	u t͡s
+וץ	alone	v t͡s
+צב	between_consonants	t͡s b
+צב	alone	t͡s b
+יהו	between_consonants	i h u
+יהו	alone	j h u
+נת	between_consonants	n t
+נת	alone	n t
+תמ	between_consonants	t m
+תמ	alone	t m
+גד	between_consonants	ɡ d
+גד	alone	ɡ d
+לש	alone	l ʃ
+ירו	between_consonants	i ʁ u
+ירו	alone	j ʁ u
+מק	between_consonants	m k
+מק	alone	m k
+ורי	between_consonants	u ʁ i
+ורי	alone	v ʁ i
+נס	between_consonants	n s
+נס	alone	n s
+בול	alone	b u l
+ימו	between_consonants	i m u
+ימו	alone	j m u
+מון	between_consonants	m u n
+מון	alone	m u n
+נק	between_consonants	n k
+נק	alone	n k
+הפ	between_consonants	h f
+הפ	alone	h f
+רס	between_consonants	ʁ s
+רס	alone	ʁ s
+כא	between_consonants	χ a
+כא	alone	k a
+לם	alone	l m
+דע	between_consonants	d ʕ
+דע	alone	d ʕ
+חה	between_consonants	χ h
+חה	alone	χ a
+תנ	between_consonants	t n
+תנ	alone	t n
+דק	between_consonants	d k
+דק	alone	d k
+צפ	between_consonants	t͡s f
+צפ	alone	t͡s f
+ירה	between_consonants	i ʁ h
+ירה	alone	j ʁ a
+נח	between_consonants	n χ
+נח	alone	n χ
+אות	between_consonants	a u t
+אות	alone	ʔ u t
+רט	between_consonants	ʁ t
+רט	alone	ʁ t
+צא	between_consonants	t͡s a
+צא	alone	t͡s a
+יין	between_consonants	a j n
+יין	alone	a j n
+ינו	between_consonants	i n u
+ינו	alone	j n u
+יזם	between_consonants	i z m
+יזם	alone	j z m
+דב	between_consonants	d b
+דב	alone	d b
+ייה	between_consonants	a j h
+ייה	alone	a j a
+דש	between_consonants	d ʃ
+דש	alone	d ʃ
+זב	between_consonants	z b
+זב	alone	z b
+גז	between_consonants	ɡ z
+גז	alone	ɡ z
+טן	between_consonants	t n
+טן	alone	t n
+שע	between_consonants	ʃ ʕ
+שע	alone	ʃ ʕ
+תה	between_consonants	t h
+תה	alone	t a
+את	between_consonants	a t
+את	alone	ʔ t
+השת	between_consonants	h ʃ t
+השת	alone	h ʃ t
+יון	between_consonants	j u n
+יון	alone	j u n
+לנ	alone	l n
+רצ	between_consonants	ʁ t͡s
+רצ	alone	ʁ t͡s
+בב	between_consonants	b b
+בב	alone	b b
+אד	between_consonants	a d
+אד	alone	ʔ d
+יץ	between_consonants	i t͡s
+יץ	alone	j t͡s
+כח	between_consonants	χ χ
+כח	alone	k χ
+קצ	between_consonants	k t͡s
+קצ	alone	k t͡s
+חק	between_consonants	χ k
+חק	alone	χ k
+לכ	alone	l χ
+עק	between_consonants	ʕ k
+עק	alone	ʕ k
+שור	between_consonants	ʃ u ʁ
+שור	alone	ʃ u ʁ
+ריה	between_consonants	ʁ i h
+ריה	alone	ʁ i a
+לל	alone	l l
+ניי	between_consonants	n a j
+ניי	alone	n a j
+שנ	between_consonants	ʃ n
+שנ	alone	ʃ n
+סה	between_consonants	s h
+סה	alone	s a
+בת	between_consonants	b t
+בת	alone	b t
+צ׳	between_consonants	t͡ʃ
+צ׳	alone	t͡ʃ
+׳י	between_consonants	׳ j
+׳י	alone	׳ j
+טמ	between_consonants	t m
+טמ	alone	t m
+הס	between_consonants	h s
+הס	alone	h s
+בן	between_consonants	b n
+בן	alone	b n
+פור	between_consonants	f u ʁ
+פור	alone	p u ʁ
+זה	between_consonants	z h
+זה	alone	z a
+ישו	between_consonants	i ʃ u
+ישו	alone	j ʃ u
+אצ	between_consonants	a t͡s
+אצ	alone	ʔ t͡s
+נמ	between_consonants	n m
+נמ	alone	n m
+קנ	between_consonants	k n
+קנ	alone	k n
+ידה	between_consonants	i d h
+ידה	alone	j d a
+דמ	between_consonants	d m
+דמ	alone	d m
+שח	between_consonants	ʃ χ
+שח	alone	ʃ χ
+סק	between_consonants	s k
+סק	alone	s k
+עש	between_consonants	ʕ ʃ
+עש	alone	ʕ ʃ
+טב	between_consonants	t b
+טב	alone	t b
+יבה	between_consonants	i b h
+יבה	alone	j b a
+קב	between_consonants	k b
+קב	alone	k b
+לט	alone	l t
+ווא	between_consonants	u ʔ
+ווא	alone	v a
+ולי	between_consonants	u l i
+ולי	alone	v l i
+כול	alone	k u l
+עמ	between_consonants	ʕ m
+עמ	alone	ʕ m
+אג	between_consonants	a ɡ
+אג	alone	ʔ ɡ
+גמ	between_consonants	ɡ m
+גמ	alone	ɡ m
+תיי	between_consonants	t a j
+תיי	alone	t a j
+ולו	between_consonants	u l u
+ולו	alone	v l u
+נפ	between_consonants	n f
+נפ	alone	n f
+בט	between_consonants	b t
+בט	alone	b t
+ארי	between_consonants	a ʁ i
+ארי	alone	ʔ ʁ i
+גה	between_consonants	ɡ h
+גה	alone	ɡ a
+פרו	between_consonants	f ʁ u
+פרו	alone	p ʁ u
+ילו	between_consonants	i l u
+ילו	alone	j l u
+פרי	between_consonants	f ʁ i
+פרי	alone	p ʁ i
+זמ	between_consonants	z m
+זמ	alone	z m
+מן	between_consonants	m n
+מן	alone	m n
+עט	between_consonants	ʕ t
+עט	alone	ʕ t
+נן	between_consonants	n n
+נן	alone	n n
+תכ	between_consonants	t χ
+תכ	alone	t χ
+פע	between_consonants	f ʕ
+פע	alone	p ʕ
+אכ	between_consonants	a χ
+אכ	alone	ʔ χ
+תש	between_consonants	t ʃ
+תש	alone	t ʃ
+בוד	between_consonants	b u d
+בוד	alone	b u d
+דן	between_consonants	d n
+דן	alone	d n
+ציה	between_consonants	t͡s i h
+ציה	alone	t͡s i a
+נטי	between_consonants	n t i
+נטי	alone	n t i
+אלי	between_consonants	a l i
+אלי	alone	ʔ l i
+יפו	between_consonants	i f u
+יפו	alone	j f u
+קול	alone	k u l
+קור	between_consonants	k u ʁ
+קור	alone	k u ʁ
+ליה	alone	l i a
+ניה	between_consonants	n i h
+ניה	alone	n i a
+ירי	between_consonants	i ʁ j
+ירי	alone	j ʁ i
+יוו	between_consonants	j u
+יוו	alone	j u
+מות	between_consonants	m u t
+מות	alone	m u t
+נב	between_consonants	n b
+נב	alone	n b
+גש	between_consonants	ɡ ʃ
+גש	alone	ɡ ʃ
+פח	between_consonants	f χ
+פח	alone	p χ
+סמ	between_consonants	s m
+סמ	alone	s m
+רף	between_consonants	ʁ f
+רף	alone	ʁ f
+ברי	between_consonants	b ʁ i
+ברי	alone	b ʁ i
+בור	between_consonants	b u ʁ
+בור	alone	b u ʁ
+ורו	between_consonants	u ʁ u
+ורו	alone	v ʁ u
+חס	between_consonants	χ s
+חס	alone	χ s
+פן	between_consonants	f n
+פן	alone	p n
+בני	between_consonants	b n i
+בני	alone	b n i
+כן	between_consonants	χ n
+כן	alone	k n
+טור	between_consonants	t u ʁ
+טור	alone	t u ʁ
+רן	between_consonants	ʁ n
+רן	alone	ʁ n
+מונ	between_consonants	m u n
+מונ	alone	m u n
+יקה	between_consonants	i k h
+יקה	alone	j k a
+ולה	between_consonants	u l h
+ולה	alone	v l a
+תג	between_consonants	t ɡ
+תג	alone	t ɡ
+שלו	between_consonants	ʃ l u
+שלו	alone	ʃ l u
+בז	between_consonants	b z
+בז	alone	b z
+פצ	between_consonants	f t͡s
+פצ	alone	p t͡s
+ריס	between_consonants	ʁ i s
+ריס	alone	ʁ i s
+ספר	between_consonants	s f ʁ
+ספר	alone	s f ʁ
+בח	between_consonants	b χ
+בח	alone	b χ
+ומו	between_consonants	u m u
+ומו	alone	v m u
+נע	between_consonants	n ʕ
+נע	alone	n ʕ
+ניו	between_consonants	n j u
+ניו	alone	n j u
+עב	between_consonants	ʕ b
+עב	alone	ʕ b
+הוד	between_consonants	h u d
+הוד	alone	h u d
+ודה	between_consonants	u d h
+ודה	alone	v d a
+צע	between_consonants	t͡s ʕ
+צע	alone	t͡s ʕ
+לפ	alone	l f
+דם	between_consonants	d m
+דם	alone	d m
+הג	between_consonants	h ɡ
+הג	alone	h ɡ
+קומ	between_consonants	k u m
+קומ	alone	k u m
+ליל	alone	l i l
+ילה	between_consonants	i l h
+ילה	alone	j l a
+גן	between_consonants	ɡ n
+גן	alone	ɡ n
+ומי	between_consonants	u m i
+ומי	alone	v m i
+מני	between_consonants	m n i
+מני	alone	m n i
+פט	between_consonants	f t
+פט	alone	p t
+אז	between_consonants	a z
+אז	alone	ʔ z
+שם	between_consonants	ʃ m
+שם	alone	ʃ m
+התא	between_consonants	h t a
+התא	alone	h t a
+יסט	between_consonants	i s t
+יסט	alone	j s t
+טרי	between_consonants	t ʁ i
+טרי	alone	t ʁ i
+פנ	between_consonants	f n
+פנ	alone	p n
+אלו	between_consonants	a l u
+אלו	alone	ʔ l u
+לון	alone	l u n
+התי	between_consonants	h t i
+התי	alone	h t i
+סב	between_consonants	s b
+סב	alone	s b
+צנ	between_consonants	t͡s n
+צנ	alone	t͡s n
+ותי	between_consonants	u t i
+ותי	alone	v t i
+ואה	between_consonants	u ʔ h
+ואה	alone	v a a
+ילי	between_consonants	i l j
+ילי	alone	j l i
+מנו	between_consonants	m n u
+מנו	alone	m n u
+גע	between_consonants	ɡ ʕ
+גע	alone	ɡ ʕ
+זל	alone	z l
+אבו	between_consonants	a b u
+אבו	alone	ʔ b u
+הד	between_consonants	h d
+הד	alone	h d
+חור	between_consonants	χ u ʁ
+חור	alone	χ u ʁ
+דור	between_consonants	d u ʁ
+דור	alone	d u ʁ
+לר	alone	l ʁ
+לבי	alone	l b i
+חנו	between_consonants	χ n u
+חנו	alone	χ n u
+הח	between_consonants	h χ
+הח	alone	h χ
+ווה	between_consonants	u h
+ווה	alone	v a
+ביר	between_consonants	b i ʁ
+ביר	alone	b i ʁ
+יקו	between_consonants	i k u
+יקו	alone	j k u
+פא	between_consonants	f a
+פא	alone	p a
+רית	between_consonants	ʁ i t
+רית	alone	ʁ i t
+כות	between_consonants	χ u t
+כות	alone	k u t
+עז	between_consonants	ʕ z
+עז	alone	ʕ z
+יפה	between_consonants	i f h
+יפה	alone	j f a
+סד	between_consonants	s d
+סד	alone	s d
+סר	between_consonants	s ʁ
+סר	alone	s ʁ
+נז	between_consonants	n z
+נז	alone	n z
+הק	between_consonants	h k
+הק	alone	h k
+ודי	between_consonants	u d i
+ודי	alone	v d i
+יות	between_consonants	j u t
+יות	alone	j u t
+התח	between_consonants	h t χ
+התח	alone	h t χ
+מוס	between_consonants	m u s
+מוס	alone	m u s
+הצ	between_consonants	h t͡s
+הצ	alone	h t͡s
+ישה	between_consonants	i ʃ h
+ישה	alone	j ʃ a
+המ	between_consonants	h m
+המ	alone	h m
+חיי	between_consonants	χ a j
+חיי	alone	χ a j
+שד	between_consonants	ʃ d
+שד	alone	ʃ d
+קמ	between_consonants	k m
+קמ	alone	k m
+אט	between_consonants	a t
+אט	alone	ʔ t
+ווי	between_consonants	u j
+ווי	alone	v i
+סטר	between_consonants	s t ʁ
+סטר	alone	s t ʁ
+אק	between_consonants	a k
+אק	alone	ʔ k
+תרו	between_consonants	t ʁ u
+תרו	alone	t ʁ u
+תול	alone	t u l
+רך	between_consonants	ʁ χ
+רך	alone	ʁ χ
+תע	between_consonants	t ʕ
+תע	alone	t ʕ
+לג	alone	l ɡ
+מוש	between_consonants	m u ʃ
+מוש	alone	m u ʃ
+וטי	between_consonants	u t i
+וטי	alone	v t i
+דנ	between_consonants	d n
+דנ	alone	d n
+לך	alone	l χ
+ייר	between_consonants	a j ʁ
+ייר	alone	a j ʁ
+ננ	between_consonants	n n
+ננ	alone	n n
+וך	between_consonants	u χ
+וך	alone	v χ
+פיר	between_consonants	f i ʁ
+פיר	alone	p i ʁ
+עת	between_consonants	ʕ t
+עת	alone	ʕ t
+ביה	between_consonants	b i h
+ביה	alone	b i a
+הכ	between_consonants	h χ
+הכ	alone	h χ
+ענ	between_consonants	ʕ n
+ענ	alone	ʕ n
+שות	between_consonants	ʃ u t
+שות	alone	ʃ u t
+דג	between_consonants	d ɡ
+דג	alone	d ɡ
+לול	alone	l u l
+למו	alone	l m u
+מוד	between_consonants	m u d
+מוד	alone	m u d
+נון	between_consonants	n u n
+נון	alone	n u n
+רוב	between_consonants	ʁ u b
+רוב	alone	ʁ u b
+רפי	between_consonants	ʁ f i
+רפי	alone	ʁ f i
+פרס	between_consonants	f ʁ s
+פרס	alone	p ʁ s
+ג׳י	between_consonants	d͡ʒ i
+ג׳י	alone	d͡ʒ i
+יכו	between_consonants	i χ u
+יכו	alone	j χ u
+סל	alone	s l
+לע	alone	l ʕ
+אבי	between_consonants	a b i
+אבי	alone	ʔ b i
+לום	alone	l u m
+ורא	between_consonants	u ʁ a
+ורא	alone	v ʁ a
+חצ	between_consonants	χ t͡s
+חצ	alone	χ t͡s
+טיפ	between_consonants	t i f
+טיפ	alone	t i f
+ציפ	between_consonants	t͡s i f
+ציפ	alone	t͡s i f
+ריו	between_consonants	ʁ j u
+ריו	alone	ʁ j u
+חז	between_consonants	χ z
+חז	alone	χ z
+נור	between_consonants	n u ʁ
+נור	alone	n u ʁ
+שמי	between_consonants	ʃ m i
+שמי	alone	ʃ m i
+מיו	between_consonants	m j u
+מיו	alone	m j u
+מיל	alone	m i l
+גם	between_consonants	ɡ m
+גם	alone	ɡ m
+דיר	between_consonants	d i ʁ
+דיר	alone	d i ʁ
+חפ	between_consonants	χ f
+חפ	alone	χ f
+קפ	between_consonants	k f
+קפ	alone	k f
+חלו	between_consonants	χ l u
+חלו	alone	χ l u
+מין	between_consonants	m i n
+מין	alone	m i n
+ביל	alone	b i l
+כמ	between_consonants	χ m
+כמ	alone	k m
+יאל	alone	j a l
+עצ	between_consonants	ʕ t͡s
+עצ	alone	ʕ t͡s
+רוש	between_consonants	ʁ u ʃ
+רוש	alone	ʁ u ʃ
+קלי	between_consonants	k l i
+קלי	alone	k l i
+יחו	between_consonants	i χ u
+יחו	alone	j χ u
+נצ	between_consonants	n t͡s
+נצ	alone	n t͡s
+הע	between_consonants	h ʕ
+הע	alone	h ʕ
+סף	between_consonants	s f
+סף	alone	s f
+אול	alone	ʔ u l
+שון	between_consonants	ʃ u n
+שון	alone	ʃ u n
+גול	alone	ɡ u l
+לית	alone	l i t
+רדי	between_consonants	ʁ d i
+רדי	alone	ʁ d i
+סח	between_consonants	s χ
+סח	alone	s χ
+היר	between_consonants	h i ʁ
+היר	alone	h i ʁ
+רמו	between_consonants	ʁ m u
+רמו	alone	ʁ m u
+רומ	between_consonants	ʁ u m
+רומ	alone	ʁ u m
+מור	between_consonants	m u ʁ
+מור	alone	m u ʁ
+ערו	between_consonants	ʕ ʁ u
+ערו	alone	ʕ ʁ u
+לימ	alone	l i m
+בון	between_consonants	b u n
+בון	alone	b u n
+עכ	between_consonants	ʕ χ
+עכ	alone	ʕ χ
+אבד	between_consonants	a b d
+אבד	alone	ʔ b d
+לבו	alone	l b u
+טינ	between_consonants	t i n
+טינ	alone	t i n
+ניז	between_consonants	n i z
+ניז	alone	n i z
+כלב	between_consonants	χ l b
+כלב	alone	k l b
+ואר	between_consonants	u ʔ ʁ
+ואר	alone	v a ʁ
+ריא	between_consonants	ʁ i ʔ
+ריא	alone	ʁ i ʔ
+רגל	alone	ʁ ɡ l
+שוו	between_consonants	ʃ u
+שוו	alone	ʃ u
+גנ	between_consonants	ɡ n
+גנ	alone	ɡ n
+ואי	between_consonants	u ʔ i
+ואי	alone	v a i
+וצי	between_consonants	u t͡s i
+וצי	alone	v t͡s i
+ברו	between_consonants	b ʁ u
+ברו	alone	b ʁ u
+צד	between_consonants	t͡s d
+צד	alone	t͡s d
+כד	between_consonants	χ d
+כד	alone	k d
+חם	between_consonants	χ m
+חם	alone	χ m
+טרו	between_consonants	t ʁ u
+טרו	alone	t ʁ u
+אן	between_consonants	a n
+אן	alone	ʔ n
+רור	between_consonants	ʁ u ʁ
+רור	alone	ʁ u ʁ
+הסת	between_consonants	h s t
+הסת	alone	h s t
+פיל	alone	p i l
+דפ	between_consonants	d f
+דפ	alone	d f
+נכ	between_consonants	n χ
+נכ	alone	n χ
+קרי	between_consonants	k ʁ i
+קרי	alone	k ʁ i
+ממ	between_consonants	m m
+ממ	alone	m m
+משו	between_consonants	m ʃ u
+משו	alone	m ʃ u
+דת	between_consonants	d t
+דת	alone	d t
+זיק	between_consonants	z i k
+זיק	alone	z i k
+כפ	between_consonants	χ f
+כפ	alone	k f
+כתו	between_consonants	χ t u
+כתו	alone	k t u
+תוב	between_consonants	t u b
+תוב	alone	t u b
+ונו	between_consonants	u n u
+ונו	alone	v n u
+חמא	between_consonants	χ m a
+חמא	alone	χ m a
+אלה	between_consonants	a l h
+אלה	alone	ʔ l a
+גא	between_consonants	ɡ a
+גא	alone	ɡ a
+כור	between_consonants	χ u ʁ
+כור	alone	k u ʁ
+יבר	between_consonants	i b ʁ
+יבר	alone	j b ʁ
+ברה	between_consonants	b ʁ h
+ברה	alone	b ʁ a
+עונ	between_consonants	ʕ v n
+עונ	alone	ʕ v n
+נר	between_consonants	n ʁ
+נר	alone	n ʁ
+שקל	alone	ʃ k l
+וקה	between_consonants	u k h
+וקה	alone	v k a
+ומר	between_consonants	u m ʁ
+ומר	alone	v m ʁ
+סיפ	between_consonants	s i f
+סיפ	alone	s i f
+רצי	between_consonants	ʁ t͡s i
+רצי	alone	ʁ t͡s i
+אנט	between_consonants	a n t
+אנט	alone	ʔ n t
+קרו	between_consonants	k ʁ u
+קרו	alone	k ʁ u
+קס	between_consonants	k s
+קס	alone	k s

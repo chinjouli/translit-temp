@@ -1,0 +1,6 @@
+% nasal vowels are vowel + n (restaurant רסטורן, רעסטאָראַן)
+ɑ̃ -> ɑn / _
+ɛ̃ -> ɛn / _
+ɔ̃ -> ɔn / _
+œ̃ -> ɛn / _
+ã -> an / _

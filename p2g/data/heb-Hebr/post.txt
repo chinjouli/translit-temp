@@ -1,0 +1,3 @@
+% foreign words write t k as ט ק (טלפון, קפה), not native ת כ
+ת -> ט / _
+כ -> ק / _

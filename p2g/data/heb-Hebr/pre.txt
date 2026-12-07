@@ -1,0 +1,34 @@
+% nasal vowels are vowel + n (restaurant רסטורן, רעסטאָראַן)
+ɑ̃ -> ɑn / _
+ɛ̃ -> ɛn / _
+ɔ̃ -> ɔn / _
+œ̃ -> ɛn / _
+ã -> an / _
+% Hebrew loan spelling (קומפיוטר, אינטרנט, בננה, פיצה): r-coloured vowels are ר
+ɜ˞ -> ɛʁ / _
+ə˞ -> ɛʁ / _
+ɚ -> ɛʁ / _
+ɝ -> ɛʁ / _
+% a foreign ai is אי (טאי צ'י, סמוראי): its glide is a full i
+i̯ -> i / a _
+ɪ̯ -> i / a _
+% o u are ו, i is י, diphthongs keep their glide
+oʊ -> u / _
+eɪ -> ej / _
+[oɔɒʊ] -> u / _
+ɪ -> i / _
+% an initial vowel takes א
+a -> ʔa / # _
+e -> ʔe / # _
+ɛ -> ʔɛ / # _
+ə -> ʔə / # _
+æ -> ʔæ / # _
+ɑ -> ʔɑ / # _
+ʌ -> ʔʌ / # _
+i -> ʔi / # _
+u -> ʔu / # _
+% a e and schwa are unwritten inside a word, final ones are ה; a before i stays
+% (טאי צ'י, סמוראי), English aɪ is יי (from-eng.txt: מובייל)
+[aeɛəæɑʌɐ]ː? -> a / _ #
+aː? -> 0 / . _ (?=[^iɪj])
+[eɛəæɑʌɐ]ː? -> 0 / . _ (?=.)

@@ -58,6 +58,7 @@ MIN_CONTEXT = 20  # alignment contexts seen fewer times use the pooled counts
 MIN_SHARE = 0.02  # aligned spellings rarer than this per phone chunk are not tried
 BRAHMIC = {"Deva", "Beng", "Guru", "Gujr", "Orya", "Taml", "Telu", "Knda", "Mlym",
            "Sinh"}  # abugidas spelled here: a vowel sign or virama needs a consonant
+ABJADS = {"Hebr", "Arab", "Syrc"}  # vowels may be unwritten
 ABUGIDAS = {"Thai", "Laoo", "Khmr", "Mymr", "Ethi", "Tibt", "Hang", "Hira", "Kana"}
 VOWEL_LETTERS = {"A", "AA", "I", "II", "U", "UU", "E", "EE", "AI", "O", "OO", "AU",
                  "AE", "AAE"}  # independent vowels, by Unicode name after "LETTER "
@@ -278,6 +279,10 @@ class Alphabet:
                 if (forward(self.code, vcv) == reads[v] + reads[c] + reads[v]
                         and forward(self.code, cvc) == reads[c] + reads[v] + reads[c]):
                     return v, c
+        if self.code.split("-")[-1] in ABJADS:  # no vowel letter alone (Hebrew ו = v)
+            for c in consonants[:3]:
+                if forward(self.code, c * 3) == reads[c] * 3:
+                    return None, c  # between consonants only: לול = lul
         return None, None
 
     def _readings(self):

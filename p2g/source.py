@@ -126,3 +126,4 @@ def normalize(code, ipa):
         ipa = ipa.replace(rhotic, "ɜ˞")
     phones = flite_to_data(segments(ipa, keep_length=True))
     return "".join(clean_english([" "] + phones)[1:])
+

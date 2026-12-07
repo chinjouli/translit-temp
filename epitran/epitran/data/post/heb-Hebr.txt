@@ -1,0 +1,7 @@
+% Unpointed Modern Hebrew: ו and י after a consonant are vowels (כתיב מלא writes
+% consonantal v as וו), א after a consonant is a, final ה is a
+::cons:: = b|v|ɡ|d|h|z|χ|t|j|k|l|m|n|s|ʔ|p|f|ʁ|ʃ|ʒ|θ|t͡s|t͡ʃ|d͡ʒ
+v -> u / (::cons::) _
+j -> i / (::cons::) _ (::cons::|#)
+ʔ -> a / (::cons::) _
+h -> a / _ #

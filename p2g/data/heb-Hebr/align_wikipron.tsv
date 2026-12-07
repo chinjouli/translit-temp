@@ -1,0 +1,687 @@
+phones	letters	context	count
+u	ו	C_C	982
+i	י	C_C	690
+a	ה	C_#	469
+ʔ	א	#_C	219
+ʁ	ר	C_C	203
+m	מ	#_C	173
+ʁ	ר	C_V	165
+ʁ	ר	C_#	141
+t	ת	V_#	139
+n	ן	C_#	135
+n	ן	V_#	132
+l	ל	C_C	130
+m	ם	V_#	118
+l	ל	C_#	117
+l	ל	C_V	109
+i	י	C_#	105
+n	נ	C_C	104
+n	נ	C_V	104
+m	מ	C_V	97
+χ	ח	#_C	92
+m	מ	C_C	89
+h i	ה	#_C	88
+ʁ	ר	V_#	83
+b	ב	#_C	78
+ʔ	א	#_V	77
+ʁ	ר	V_C	77
+χ	ח	C_C	77
+v	ב	C_C	76
+ʃ	ש	V_C	75
+m	ם	C_#	75
+ʃ	ש	#_C	74
+k	ק	C_C	73
+ʃ	ש	C_C	72
+d	ד	C_C	71
+k	ק	#_C	71
+ɡ	ג	C_C	70
+d	ד	C_V	70
+l	ל	V_C	68
+t	ת	V_C	68
+v	ב	C_V	67
+p	פ	#_C	67
+l	ל	V_#	65
+t	ת	C_#	65
+ʁ	ר	V_V	65
+n	נ	V_V	65
+m i	מ	#_C	64
+j	י	#_C	64
+j	י	C_V	62
+t	ת	#_C	61
+t	ט	C_C	60
+k	כ	#_C	59
+k	ק	C_V	59
+ʔ	ע	#_C	58
+t	ט	C_V	56
+s	ס	#_C	56
+l	ל	V_V	56
+d	ד	C_#	55
+m	מ	V_C	55
+k	ק	C_#	55
+v	ב	C_#	54
+ʃ	ש	C_#	53
+t	ת	C_V	53
+n	נ	#_C	52
+f	פ	C_C	52
+ʃ	ש	C_V	51
+b	ב	C_C	50
+m	מ	#_V	49
+h	ה	#_C	49
+n	נ	V_C	48
+l	ל	#_C	48
+u	ה	C_#	47
+u	ו	C_#	47
+s	ס	C_C	47
+b	ב	C_V	46
+f	ף	C_#	46
+t	ת	C_C	45
+p	פ	C_C	44
+d	ד	#_C	43
+j	י	V_V	42
+ɡ	ג	#_C	42
+t͡s	צ	C_C	41
+χ	ח	C_#	41
+ʁ	ר	#_C	40
+m	מ	V_V	40
+k	ק	V_C	39
+k	ק	#_V	38
+ʃ	ש	#_V	37
+z	ז	C_C	37
+f	פ	C_V	37
+a	א	C_#	36
+χ	ח	#_V	36
+ʔ i	ה	#_C	35
+t͡s	צ	#_C	35
+z	ז	V_C	34
+d	ד	V_#	34
+n	נ	#_V	34
+χ	כ	C_C	34
+s	ס	V_C	33
+s	ס	C_V	33
+b	ב	#_V	32
+k	ק	V_#	32
+χ	כ	C_V	32
+h	ה	C_C	31
+v	ב	V_#	31
+χ	ח	C_V	31
+χ	כ	V_C	31
+f	פ	V_C	31
+a	ע	C_#	31
+χ	ך	C_#	31
+d	ד	V_C	31
+d	ד	V_V	31
+v	ב	V_C	31
+s	ס	C_#	30
+f	ף	V_#	30
+j	י	#_V	29
+ɡ	ג	C_V	29
+ʔ	א	C_C	29
+t͡s	צ	C_V	29
+ʃ	ש	V_#	28
+n i	נ	#_C	28
+ʔ	א	C_V	28
+s	ס	V_#	28
+t	ט	C_#	28
+t	ט	#_C	28
+ʁ	ר	#_V	27
+z	ז	#_C	26
+j	י	V_C	26
+ɡ	ג	#_V	26
+ʔ	ע	C_C	25
+h	ה	C_V	24
+a j	י	C_V	24
+k	ק	V_V	24
+k	כ	#_V	24
+k	כ	C_C	23
+l	ל	#_V	23
+p	פ	#_V	23
+t	ת	#_V	23
+s	ס	#_V	23
+ɡ	ג	V_C	22
+d	ד	#_V	22
+t͡s	צ	#_V	21
+z	ז	C_V	21
+s	ת	C_#	21
+t	ט	V_V	20
+t	ט	V_#	20
+ʃ	ש	V_V	20
+t	ט	V_C	20
+v	ב	V_V	19
+t͡s	ץ	C_#	19
+ʔ	ע	C_V	19
+ʔ	ע	#_V	19
+ʕ	ע	#_C	19
+t͡s	ץ	V_#	19
+p	פ	C_V	19
+a	א	C_C	19
+t͡s	צ	V_C	18
+h	ה	#_V	17
+b	ב	V_C	17
+χ	ח	V_#	17
+t	ט	#_V	17
+t͡s	צ	V_V	16
+s	ש	#_C	16
+ʔ u	א	#_C	16
+h	ח	C_C	16
+t	ת	V_V	16
+χ	ך	V_#	16
+b	ב	V_V	16
+z	ז	#_V	15
+z	ז	V_#	15
+l i	ל	#_C	15
+ʃ i	ש	#_C	15
+j	יי	C_C	15
+i	י	C_V	15
+f	פ	V_V	15
+a	ע	V_#	15
+ʕ	ע	C_C	14
+ʔ i	א	#_C	14
+ɡ	ג	C_#	14
+ʔ	ה	#_C	14
+s	ס	V_V	14
+u	ו	C_V	14
+j	י	V_#	13
+v	וו	C_C	13
+a	י	C_C	13
+k	כ	C_V	13
+χ	ח	V_C	12
+ʕ	ע	C_#	12
+p	פ	V_C	12
+h	ח	#_C	12
+ɡ	ג	V_V	12
+b i	ב	#_C	12
+i	י	V_C	12
+χ	ח	V_V	11
+z	ז	C_#	11
+j	י	C_C	11
+p	פ	V_V	11
+ʔ	ה	#_V	10
+t i	ת	#_C	10
+a j	י	C_#	10
+a j	י	C_C	10
+a	ע	C_C	10
+j i	י	#_C	10
+a	ה	V_#	10
+s	צ	#_C	9
+v	ו	#_C	9
+z	ז	V_V	9
+v	וו	C_V	9
+χ	כ	V_V	9
+i	יא	C_#	8
+i	א	C_C	8
+ʔ	אי	#_C	8
+s	ת	V_#	8
+h	ח	C_V	8
+h	ה	V_C	8
+s	ש	C_V	8
+f	פ	#_C	8
+h	ח	C_#	8
+j i	י	V_C	8
+p i	פ	#_C	8
+ʁ u	ר	#_C	7
+ʔ	ע	V_V	7
+k	כ	V_C	7
+h	ח	#_V	7
+s	ש	C_C	7
+m u	מ	#_C	7
+ʁ i	ר	C_C	7
+ɡ	ג	V_#	7
+b	ב	C_#	6
+k u	ק	#_C	6
+v	ו	V_V	6
+v	ו	C_V	6
+s	ש	V_C	6
+ʔ i	ע	#_C	6
+h	ח	V_C	6
+f	פ	#_V	6
+b	ב	V_#	6
+ʔ	א	V_C	6
+ʕ	ע	V_V	5
+ʃ u	ש	#_C	5
+ʃ ʃ	ש	V_V	5
+b u	ב	#_C	5
+h u	ח	#_C	5
+ʕ i	ע	#_C	5
+ʕ	ע	#_V	5
+n u	נ	#_C	5
+ʕ	ע	V_#	5
+b b	ב	V_V	5
+ʔ	א	C_#	5
+u	א	C_#	5
+j u	י	#_C	5
+v	ו	#_V	5
+ʁ i	ר	#_C	5
+h	ה	C_#	5
+t i	ט	#_C	5
+h	ח	V_#	5
+u	וא	C_V	5
+χ i	ח	#_C	5
+z i	ז	#_C	5
+u	וא	C_#	4
+ʃ u	ש	V_C	4
+j u	י	C_C	4
+k i	כ	#_C	4
+k u	כ	#_C	4
+i	יא	C_C	4
+d u	ד	#_C	4
+s	ת	V_C	4
+a	י	C_#	4
+ʁ	רא	C_C	4
+j j	י	V_V	4
+h	ה	V_V	4
+t͡s i	צ	#_C	4
+a	עה	C_#	4
+j	י	C_#	4
+s	ץ	C_#	4
+d u	ד	C_C	4
+ʕ	ע	C_V	4
+h i	ה	C_C	4
+k	כ	V_V	4
+s u	צ	#_C	4
+v	ווא	C_V	4
+v	ו	C_C	4
+t s	צ	#_C	4
+d i	ד	#_C	4
+t͡ʃ	צ׳	#_C	4
+ɡ i	ג	#_C	4
+t	תא	V_C	3
+m i	מ	C_C	3
+m	מא	#_V	3
+i p	ף	C_#	3
+n	ע	C_#	3
+n i	נ	C_C	3
+v	ווא	C_C	3
+t͡ʃ	צ׳	V_V	3
+ʔ	א	V_V	3
+b u	ב	V_C	3
+l i	ל	C_C	3
+ʔ	ע	V_C	3
+v	וו	V_C	3
+u	וא	C_C	3
+s i	ס	#_C	3
+i	י	V_#	3
+d͡ʒ	ג׳	C_C	3
+t	תי	#_C	3
+v	וו	V_V	3
+d͡ʒ	ג׳	#_C	3
+t u	ט	C_C	3
+h u	ה	C_C	3
+f i	פ	#_C	3
+s	ש	#_V	3
+s	ש	C_#	3
+d͡ʒ	ג׳	#_V	3
+l u	ל	C_C	3
+h u	ח	C_C	3
+a	א	C_V	3
+m	מא	C_C	3
+t	תא	#_V	3
+l	לי	C_C	3
+t͡s u	צ	#_C	3
+a	י	C_V	3
+s	ת	V_V	2
+p	פי	#_C	2
+m m	מ	V_C	2
+j u	יי	C_C	2
+j ʁ	ר	V_#	2
+b u	ב	C_C	2
+j ʃ	ש	V_C	2
+ʕ u	ע	#_C	2
+ʃ	שא	C_C	2
+n u	נ	V_C	2
+s i	ס	C_C	2
+i ʒ	ז׳	C_C	2
+a	עה	V_#	2
+ʁ u	ר	C_C	2
+h	ה	V_#	2
+s	צ	V_C	2
+k i	ק	C_C	2
+n u	נ	C_C	2
+k i	ק	#_C	2
+j i	י	C_C	2
+u	א	C_C	2
+n	ע	V_C	2
+m m	מ	V_V	2
+b	בי	#_C	2
+d u	ד	V_C	2
+n	ע	#_C	2
+ʔ	אה	#_V	2
+v	ו	C_#	2
+h	ח	V_V	2
+m a	ם	C_#	2
+t s	צ	V_V	2
+s u	ת	V_C	2
+i m	ם	C_#	2
+χ u	ח	#_C	2
+p u	פ	#_C	2
+a j	יי	C_C	2
+k	כי	#_C	2
+j	יי	V_C	2
+l u	ל	#_C	2
+t͡s i	צ	C_C	2
+ʔ	הי	#_C	2
+s u	ש	#_C	2
+t͡ʃ	צ׳	#_V	2
+v v	ו	V_C	2
+h u	ה	#_C	2
+k a	ק	#_C	2
+l u	ה	C_#	2
+z	זי	#_C	2
+ʔ a	ע	#_C	2
+ɡ	גי	#_C	2
+l	לא	C_V	2
+ʃ	שי	#_C	2
+ʁ	רי	C_C	2
+ʁ	רא	C_V	2
+ʕ	ע	V_C	2
+ʔ u	א	V_C	2
+j a	י׳	C_#	2
+s	ץ	V_#	2
+n	נא	#_V	2
+u	ו	V_C	2
+v a	ו	#_C	2
+z u	ז	C_C	2
+ʔ	א	V_#	2
+j	יא	C_C	2
+ʁ	רא	V_C	2
+v i	וו	C_C	2
+a	ה	C_C	2
+ʁ	רי	#_C	2
+h j	יה	V_C	1
+s	סט	V_C	1
+ʔ j	ע	#_C	1
+i t	וט	C_C	1
+ʕ m	חמ	#_V	1
+χ s	חז	C_C	1
+l	אל	C_#	1
+v	וכ	#_C	1
+χ u	ו׳	C_#	1
+j ʁ	רא	V_V	1
+m i	מ	V_C	1
+i n	ה	C_C	1
+n a	ן	C_#	1
+m	עם	C_#	1
+n a	ינ	C_C	1
+s	ת	C_V	1
+j χ	ח	V_#	1
+ʁ j	ו	V_C	1
+j h	רח	C_#	1
+ʕ u	ע	C_C	1
+h u	ח	V_C	1
+f u	פ	C_C	1
+ʕ u	ע	V_C	1
+l j	ל	#_C	1
+v u	ב	C_C	1
+i ʃ	וש	C_V	1
+ʃ ʃ	ש	C_C	1
+h j	ה	#_C	1
+t	תע	V_C	1
+n	ע	C_V	1
+ɡ u	ק	C_C	1
+t u	ת	#_C	1
+j ʃ	אש	C_V	1
+i k	י	C_C	1
+t t	ת	V_V	1
+d͡ʒ l	גל	C_V	1
+i s	ות	C_#	1
+f	אפ	C_C	1
+t	תא	V_V	1
+h	הע	#_V	1
+p i	פע	#_C	1
+j n	ן	V_#	1
+χ u	ח	V_C	1
+i s	ת	C_C	1
+ʔ d	את	#_#	1
+h s	חץ	#_#	1
+s s	ש	C_C	1
+l u	ול	V_C	1
+k j	כ	#_C	1
+s j	ות	C_C	1
+m	מע	C_C	1
+t	תע	#_V	1
+ʕ s	עצ	#_C	1
+ʔ m	ע	#_V	1
+u d	מ	C_V	1
+i m	׳	C_#	1
+χ j	ח	C_C	1
+u χ	חו	C_C	1
+b b	ב	C_C	1
+v v	ו	C_#	1
+ʃ	שי	C_C	1
+ʃ u	ו	V_C	1
+v v	ש	V_C	1
+j h	ה	V_C	1
+s i	שו	#_C	1
+d ʒ	ג	#_V	1
+u n	נ	C_C	1
+v	ווע	C_V	1
+n u	נ	V_V	1
+u n	ח	V_C	1
+t ʁ	תג	#_C	1
+s ʕ	צע	C_#	1
+n i	ע	#_C	1
+ʔ u	אח	#_#	1
+i m	ה	C_C	1
+ʔ t	א	#_C	1
+n	ע	C_C	1
+ʕ ʁ	חר	#_V	1
+s	שי	#_C	1
+i s	ת	C_#	1
+j a	ה	V_#	1
+k	קע	#_C	1
+ʃ	שא	#_V	1
+ɡ ɡ	ג	V_C	1
+χ u	כ	V_C	1
+k k	כ	V_V	1
+s s	יצ	V_V	1
+k	כא	#_C	1
+ʁ u	ר	V_C	1
+t	תא	C_V	1
+j m	ם	V_#	1
+u t	תי	C_C	1
+ʁ d	גד	V_C	1
+s	ש	V_V	1
+s s	י	V_V	1
+i h	צח	C_#	1
+ʔ a	ה	#_C	1
+j v	ב	V_#	1
+u h	חו	C_C	1
+b u	א	C_#	1
+v i	בו	V_C	1
+ɡ	גא	C_V	1
+k	כא	V_V	1
+h ɡ	חק	V_#	1
+i s	ת	V_C	1
+j n	ן	C_#	1
+u	ה	C_C	1
+h u	ה	V_#	1
+s u	צא	#_C	1
+i t͡s	צע	C_C	1
+z	זיא	V_V	1
+b i	ב	C_C	1
+u u	עה	C_#	1
+d	דא	#_C	1
+t s	צי	#_C	1
+k	קי	V_C	1
+z u	ז	#_C	1
+l k	לך	V_#	1
+j h	וה	C_V	1
+b	בה	#_V	1
+t u	ת	C_C	1
+ʕ ɡ	ע	#_C	1
+ʃ	שא	V_V	1
+j	ה	C_#	1
+d͡ʒ	ג	#_C	1
+m u	מ	C_C	1
+b u	בע	C_V	1
+t t	א	C_V	1
+i m	ת	C_C	1
+s u	תא	V_#	1
+ʃ	שא	C_V	1
+m	מה	V_C	1
+j	יי	C_V	1
+s h	צח	V_V	1
+i m	מע	C_V	1
+n	נא	C_C	1
+ʕ	עא	C_C	1
+t s	ץ	V_#	1
+ʔ a	א	#_C	1
+ɡ ʃ	קש	#_C	1
+l a	ל	C_V	1
+t͡ʃ	צ׳	C_C	1
+t͡ʃ	ץ׳	C_#	1
+h	הי	#_C	1
+χ	כא	C_C	1
+k	קע	C_C	1
+u	א	V_C	1
+f i	פ	C_C	1
+j u	וא	V_V	1
+s u	סי	#_C	1
+s h	צח	C_V	1
+i ɡ	יק	C_#	1
+m d	ל	C_#	1
+f	פ׳	C_C	1
+ʕ	עי	#_C	1
+t i	ת	C_C	1
+h t	הי	C_C	1
+v	טבא	C_C	1
+ʃ	שע	#_C	1
+i m	ם	V_#	1
+i ɡ	גע	C_C	1
+s h	צח	C_#	1
+i χ	הכ	C_C	1
+χ	כא	V_C	1
+j d	ד	V_#	1
+d i	ד	C_C	1
+h j	ה	V_C	1
+i χ	ך	C_#	1
+j a	י	#_V	1
+l	יהל	V_#	1
+ʔ ʃ	ש	#_C	1
+t͡s	צה	V_V	1
+k l	כ	#_C	1
+i	יא	C_V	1
+t͡s u	צ	#_V	1
+u	ה	V_C	1
+t	טיי	C_C	1
+j j	יא	V_C	1
+i n	נא	C_V	1
+χ u	ח	C_C	1
+t͡ʃ	צ׳	C_V	1
+m	מא	#_C	1
+ʃ	ישה	V_V	1
+χ i	כ	V_C	1
+ʔ i	או	V_C	1
+m z	מ	#_C	1
+n	ני	#_C	1
+ɡ u	ק	#_C	1
+h u	ה	V_C	1
+ɡ u	ג	#_C	1
+l f	א	C_#	1
+i ʁ	רע	C_V	1
+s	ת	C_C	1
+t	טא	C_C	1
+ɡ i	ג	C_C	1
+s i	תו	V_C	1
+f	פי	C_C	1
+d͡ʒ	ג׳	V_V	1
+χ a	ח	C_#	1
+l l	ל	V_C	1
+d d	ד	V_C	1
+i v	בע	C_C	1
+s	סי	C_C	1
+s s	אצ	C_C	1
+b	בא	#_V	1
+t u	ט	#_C	1
+m	מה	#_V	1
+i f	פ	C_C	1
+m	מה	#_C	1
+v	או	C_C	1
+z z	ז	V_V	1
+j	יה	C_V	1
+k j	כ	C_C	1
+s u	ת	V_V	1
+u n	ן	V_#	1
+h i	ח	#_C	1
+l l	ל	V_V	1
+u z	ז	C_V	1
+s i	ש	#_C	1
+m s	מ	#_C	1
+t͡s	תשו	#_V	1
+u	א	C_V	1
+h	הא	C_C	1
+d͡ʒ	ג׳	V_C	1
+t	תו	#_V	1
+u	ה	C_V	1
+u	ו	V_#	1
+m i	מ	#_V	1
+u	יעו	V_C	1
+i ʁ	רא	C_V	1
+z	זא	C_C	1
+m	מי	C_C	1
+i v	בע	C_V	1
+m	מי	#_C	1
+ɡ	גע	V_V	1
+d͡ʒ	ג׳	C_V	1
+i z	זע	C_C	1
+i d	דה	C_V	1
+ʃ	שה	C_V	1
+ʁ	ריא	C_V	1
+l	לל	C_V	1
+v v	ו	C_V	1
+t	טע	#_V	1
+m m	מ	#_#	1
+h n	ה	#_C	1
+ʔ i	הע	#_C	1
+t͡ʃ	יץ׳	V_#	1
+b b	ב	C_V	1
+t a	ת	#_C	1
+ʁ	ער	V_#	1
+χ	חי	#_C	1
+v	אנה	#_#	1
+j	יע	#_C	1
+j	יא	#_C	1
+d a	ד	#_C	1
+t s	צ	C_C	1
+p u	פ	C_C	1
+t	תיא	#_V	1
+h i	הע	#_C	1
+l	לי	#_C	1
+m	מא	C_V	1
+ʁ	ריא	#_V	1
+d ʒ	ג׳	#_V	1
+i f	פא	C_C	1
+n	נא	V_V	1
+s	שע	#_V	1
+m u	מ	V_C	1
+t i	ט	V_C	1
+s	ש	V_#	1
+l	אל	C_V	1
+s	סא	#_C	1
+s u	צה	V_#	1
+χ u	כ	C_C	1
+m	מי	V_C	1
+χ i	ח	C_C	1
+k	כי	C_C	1
+n	נא	V_C	1
+t s	צ	C_V	1
+j	או	C_C	1
+s	צ	#_V	1
+l	לא	C_C	1
+t͡s	צי	#_C	1
+p p	ף	C_#	1
+a j	יא	C_#	1
+t u	תע	#_V	1
+χ t	ח	#_#	1
+p u	ה	C_#	1
+j	יא	V_C	1
+n	ענ	C_C	1
+ʕ s	חת	#_V	1
+f	פיא	C_V	1
+ɡ	גא	#_C	1
+ʁ	רא	#_C	1
+p	פ	V_#	1
+ʔ u	ו	#_C	1
+s	סי	#_C	1
+ʃ u	ש	C_C	1
+v	ווא	#_C	1
+s h	ש	V_C	1

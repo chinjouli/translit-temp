@@ -1,0 +1,5 @@
+% American ɑ (doctor, coffee) is ו, as Hebrew borrows these words (דוקטור, קפה is the exception)
+ɑ -> o / _
+% English aɪ eɪ are יי (ספיידרמן, בייגל, טריין), not אי as in foreign ai
+aɪ -> aj / _
+eɪ -> aj / _

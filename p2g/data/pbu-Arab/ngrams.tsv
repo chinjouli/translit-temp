@@ -1,601 +1,1122 @@
 gram	context	phones
+و	between_consonants	o
 و	alone	ʔ o
+ا	between_consonants	ɑ
 ا	alone	ʔ ɑ
 ل	alone	l
+ن	between_consonants	n
 ن	alone	n
+ر	between_consonants	r
 ر	alone	r
+ه	between_consonants	h
 ه	alone	a
+م	between_consonants	m
 م	alone	m
+ي	between_consonants	i :
 ي	alone	ʔ i :
+ې	between_consonants	e
 ې	alone	ʔ e
+د	between_consonants	d
 د	alone	d
+ک	between_consonants	k
 ک	alone	k
+ب	between_consonants	b
 ب	alone	b
+س	between_consonants	s
 س	alone	s
+ت	between_consonants	t
 ت	alone	t
+ی	between_consonants	i :
 ی	alone	ʔ i :
+پ	between_consonants	p
 پ	alone	p
+ګ	between_consonants	ɡ u
 ګ	alone	ɡ
+ړ	between_consonants	ɽ
 ړ	alone	ɽ
+غ	between_consonants	ɣ
 غ	alone	ɣ
+ان	between_consonants	ɑ n
 ان	alone	ʔ ɑ n
-ور	alone	w r
+خ	between_consonants	x
 خ	alone	x
+ور	between_consonants	o r
+ور	alone	w r
+ون	between_consonants	o n
 ون	alone	w n
-ول	alone	w l
+ښ	between_consonants	x
 ښ	alone	x
+ول	alone	w l
+ز	between_consonants	z
 ز	alone	z
+ځ	between_consonants	z
 ځ	alone	z
+ټ	between_consonants	ʈ
 ټ	alone	ʈ
+او	between_consonants	a w
 او	alone	ɑ w
+ار	between_consonants	ɑ r
 ار	alone	ʔ ɑ r
+ډ	between_consonants	ɖ
 ډ	alone	ɖ
+ش	between_consonants	ʃ
 ش	alone	ʃ
+څ	between_consonants	s
 څ	alone	s
 ال	alone	ʔ ɑ l
+ج	between_consonants	d͡ʒ
 ج	alone	d͡ʒ
 لو	alone	l o
-ۍ	alone	ʔ ə i
+رو	between_consonants	r o
 رو	alone	r o
+ۍ	between_consonants	ə i
+ۍ	alone	ʔ ə i
+ست	between_consonants	s t
 ست	alone	s t
+نګ	between_consonants	ŋ ɡ u
 نګ	alone	ŋ ɡ
-ند	alone	n d
-ږ	alone	ʐ
 دل	alone	d l
+نه	between_consonants	n h
 نه	alone	n a
-وا	alone	w ɑ
+ږ	between_consonants	ʐ
+ږ	alone	ʐ
+ند	between_consonants	n d
+ند	alone	n d
+ما	between_consonants	m ɑ
 ما	alone	m ɑ
+وا	between_consonants	w ɑ
+وا	alone	w ɑ
+تا	between_consonants	t ɑ
 تا	alone	t ɑ
+با	between_consonants	b ɑ
 با	alone	b ɑ
+وړ	between_consonants	o ɽ
 وړ	alone	w ɽ
-پو	alone	p o
-غو	alone	ɣ o
+يا	between_consonants	i : ɑ
 يا	alone	ʔ i : ɑ
-کو	alone	k o
-ڼ	alone	ɳ
+غو	between_consonants	ɣ o
+غو	alone	ɣ o
+پو	between_consonants	p o
+پو	alone	p o
+ېد	between_consonants	e d
 ېد	alone	ʔ e d
-تل	alone	t l
+کو	between_consonants	k o
+کو	alone	k o
+ڼ	between_consonants	ɳ
+ڼ	alone	ɳ
+ام	between_consonants	ɑ m
 ام	alone	ʔ ɑ m
+تل	alone	t l
+تو	between_consonants	t o
 تو	alone	t o
-وس	alone	w s
+چ	between_consonants	t͡ʃ
 چ	alone	t͡ʃ
+وس	between_consonants	o s
+وس	alone	w s
+اس	between_consonants	ɑ s
 اس	alone	ʔ ɑ s
-ژ	alone	d͡ʒ
-در	alone	d r
 ېدل	alone	ʔ e d l
 لم	alone	l m
-مې	alone	m e
-ېر	alone	ʔ e r
+در	between_consonants	d r
+در	alone	d r
+ژ	between_consonants	d͡ʒ
+ژ	alone	d͡ʒ
+ګر	between_consonants	ɡ r
 ګر	alone	ɡ r
+ين	between_consonants	i : n
 ين	alone	ʔ i : n
+ره	between_consonants	r h
 ره	alone	r a
+مې	between_consonants	m e
+مې	alone	m e
+دو	between_consonants	d o
 دو	alone	d o
+ېر	between_consonants	e r
+ېر	alone	ʔ e r
+وه	between_consonants	o h
 وه	alone	w a
+وم	between_consonants	o m
 وم	alone	w m
-پا	alone	p ɑ
+سو	between_consonants	s o
 سو	alone	s o
-من	alone	m n
-مر	alone	m r
+پا	between_consonants	p ɑ
+پا	alone	p ɑ
+نډ	between_consonants	ɳ ɖ
 نډ	alone	ɳ ɖ
-رې	alone	r e
-را	alone	r ɑ
-ړه	alone	ɽ a
-ني	alone	n i :
+مر	between_consonants	m r
+مر	alone	m r
+من	between_consonants	m n
+من	alone	m n
 لا	alone	l ɑ
+را	between_consonants	r ɑ
+را	alone	r ɑ
+ړه	between_consonants	ɽ h
+ړه	alone	ɽ a
+رې	between_consonants	r e
+رې	alone	r e
+کی	between_consonants	k i :
 کی	alone	k i :
-نو	alone	n o
+ني	between_consonants	n i :
+ني	alone	n i :
+ري	between_consonants	r i :
 ري	alone	r i :
+کا	between_consonants	k ɑ
 کا	alone	k ɑ
-وب	alone	w b
-ېل	alone	ʔ e l
-وي	alone	w i :
-وو	alone	wː
-که	alone	k a
-بر	alone	b r
-اړ	alone	ʔ ɑ ɽ
-نځ	alone	n z
-خو	alone	x o
-مو	alone	m o
+نو	between_consonants	n o
+نو	alone	n o
 لس	alone	l s
+که	between_consonants	k h
+که	alone	k a
+مو	between_consonants	m o
+مو	alone	m o
+نځ	between_consonants	n z
+نځ	alone	n z
+خو	between_consonants	x o
+خو	alone	x o
+وب	between_consonants	o b
+وب	alone	w b
+اړ	between_consonants	ɑ ɽ
+اړ	alone	ʔ ɑ ɽ
+وو	between_consonants	uː
+وو	alone	wː
+ېل	alone	ʔ e l
+بر	between_consonants	b r
+بر	alone	b r
+وي	between_consonants	w i :
+وي	alone	w i :
+اک	between_consonants	ɑ k
 اک	alone	ʔ ɑ k
+تان	between_consonants	t ɑ n
 تان	alone	t ɑ n
+اي	between_consonants	ɑ i :
 اي	alone	ʔ ɑ i :
+ته	between_consonants	t h
 ته	alone	t a
+وک	between_consonants	o k
 وک	alone	w k
-رل	alone	r l
+بو	between_consonants	b o
 بو	alone	b o
-سپ	alone	s p
-وت	alone	w t
-نی	alone	n i :
-يو	alone	ʔ i : o
-لي	alone	l i :
 له	alone	l a
+رل	alone	r l
+نی	between_consonants	n i :
+نی	alone	n i :
+لي	alone	l i :
+سپ	between_consonants	s p
+سپ	alone	s p
+وت	between_consonants	o t
+وت	alone	w t
+يو	between_consonants	i : u
+يو	alone	ʔ i : o
+پوه	between_consonants	p o h
 پوه	alone	p o a
-به	alone	b a
-اور	alone	ɑ w r
-دا	alone	d ɑ
-لی	alone	l i :
 بل	alone	b l
-ستا	alone	s t ɑ
-بد	alone	b d
-سې	alone	s e
-دې	alone	d e
-ړی	alone	ɽ i :
-پر	alone	p r
+نا	between_consonants	n ɑ
 نا	alone	n ɑ
-ات	alone	ʔ ɑ t
-ښت	alone	x t
+ستا	between_consonants	s t ɑ
+ستا	alone	s t ɑ
+سې	between_consonants	s e
+سې	alone	s e
+به	between_consonants	b h
+به	alone	b a
+دا	between_consonants	d ɑ
+دا	alone	d ɑ
+بد	between_consonants	b d
+بد	alone	b d
+پر	between_consonants	p r
+پر	alone	p r
+نک	between_consonants	ŋ k
 نک	alone	ŋ k
-مل	alone	m l
-ړو	alone	ɽ o
-پې	alone	p e
-ۀ	alone	ʔ ə
-ګا	alone	ɡ ɑ
-ری	alone	r i :
-رګ	alone	r ɡ
-ښا	alone	x ɑ
-ټو	alone	ʈ o
+اور	between_consonants	a w r
+اور	alone	ɑ w r
+دې	between_consonants	d e
+دې	alone	d e
+ات	between_consonants	ɑ t
+ات	alone	ʔ ɑ t
+ړی	between_consonants	ɽ i :
+ړی	alone	ɽ i :
+ښت	between_consonants	x t
+ښت	alone	x t
+لی	alone	l i :
+ف	between_consonants	f
 ف	alone	f
+مل	alone	m l
+ری	between_consonants	r i :
+ری	alone	r i :
+ۀ	between_consonants	ə
+ۀ	alone	ʔ ə
+پې	between_consonants	p e
+پې	alone	p e
+ښا	between_consonants	x ɑ
+ښا	alone	x ɑ
+رګ	between_consonants	r ɡ u
+رګ	alone	r ɡ
+ګا	between_consonants	ɡ ɑ
+ګا	alone	ɡ ɑ
+ړو	between_consonants	ɽ o
+ړو	alone	ɽ o
+وې	between_consonants	w e
 وې	alone	w e
-وند	alone	w n d
-لې	alone	l e
-ده	alone	d a
-اد	alone	ʔ ɑ d
+ټو	between_consonants	ʈ o
+ټو	alone	ʈ o
+رم	between_consonants	r m
 رم	alone	r m
-ېړ	alone	ʔ e ɽ
-بن	alone	b n
-رن	alone	r n
-وی	alone	w i :
-آ	alone	ʔ ɑ
-ګل	alone	ɡ u l
-څا	alone	s ɑ
-اپ	alone	ʔ ɑ p
-بي	alone	b i :
-پل	alone	p l
-غا	alone	ɣ ɑ
+مان	between_consonants	m ɑ n
 مان	alone	m ɑ n
+غا	between_consonants	ɣ ɑ
+غا	alone	ɣ ɑ
+پل	alone	p l
+څا	between_consonants	s ɑ
+څا	alone	s ɑ
+آ	between_consonants	ɑ
+آ	alone	ʔ ɑ
+لې	alone	l e
+اپ	between_consonants	ɑ p
+اپ	alone	ʔ ɑ p
+وی	between_consonants	w i :
+وی	alone	w i :
+اد	between_consonants	ɑ d
+اد	alone	ʔ ɑ d
+بن	between_consonants	b n
+بن	alone	b n
+ده	between_consonants	d h
+ده	alone	d a
+رن	between_consonants	r n
+رن	alone	r n
+وند	between_consonants	o n d
+وند	alone	w n d
+ګل	alone	ɡ u l
+ېړ	between_consonants	e ɽ
+ېړ	alone	ʔ e ɽ
+بي	between_consonants	b i :
+بي	alone	b i :
+يم	between_consonants	i : m
 يم	alone	ʔ i : m
-ستل	alone	s t l
-اب	alone	ʔ ɑ b
-يل	alone	ʔ i : l
-تون	alone	t o n
-ګړ	alone	ɡ ɽ
-ځو	alone	z o
-ود	alone	w d
-وټ	alone	w ʈ
-وږ	alone	w ʐ
-الو	alone	ʔ ɑ l o
-انګ	alone	ʔ ɑ ŋ ɡ
-رک	alone	r k
-بې	alone	b e
-پي	alone	p i :
+تي	between_consonants	t i :
 تي	alone	t i :
-ېښ	alone	ʔ e x
-هن	alone	h n
-سم	alone	s m
-تن	alone	t n
-رغ	alone	r ɣ
+بې	between_consonants	b e
+بې	alone	b e
 کل	alone	k l
+پي	between_consonants	p i :
+پي	alone	p i :
+يل	alone	ʔ i : l
+انګ	between_consonants	ɑ ŋ ɡ u
+انګ	alone	ʔ ɑ ŋ ɡ
+وږ	between_consonants	u ʐ
+وږ	alone	w ʐ
+تن	between_consonants	t n
+تن	alone	t n
+مب	between_consonants	m b
 مب	alone	m b
-ای	alone	ɑ i
-شو	alone	ʃ o
-هې	alone	h e
-لۍ	alone	l ə i
-نم	alone	m m
-ى	alone	ʔ i :
-اڼ	alone	ʔ ɑ ɳ
+رغ	between_consonants	r ɣ
+رغ	alone	r ɣ
+اب	between_consonants	ɑ b
+اب	alone	ʔ ɑ b
+وټ	between_consonants	o ʈ
+وټ	alone	w ʈ
+تون	between_consonants	t o n
+تون	alone	t o n
+ځو	between_consonants	z o
+ځو	alone	z o
+ګړ	between_consonants	ɡ ɽ
+ګړ	alone	ɡ ɽ
+ېښ	between_consonants	e x
+ېښ	alone	ʔ e x
+الو	between_consonants	ɑ l o
+الو	alone	ʔ ɑ l o
+رک	between_consonants	r k
+رک	alone	r k
+سم	between_consonants	s m
+سم	alone	s m
+ود	between_consonants	o d
+ود	alone	w d
+ستل	alone	s t l
+هن	between_consonants	h n
+هن	alone	h n
+رس	between_consonants	r s
 رس	alone	r s
-ـ	alone	ـ
-درو	alone	d r o
-ګو	alone	ɡ o
-تر	alone	t r
-ګه	alone	ɡ a
-ونه	alone	w a n a
-نيا	alone	n i : ɑ
-يه	alone	ʔ i : a
-هو	alone	h o
-ڼه	alone	ɳ a
-ق	alone	q
+هې	between_consonants	h e
+هې	alone	h e
+ارو	between_consonants	ɑ r o
 ارو	alone	ʔ ɑ r o
-رول	alone	r o l
-مي	alone	m i :
-ټک	alone	ʈ k
+ط	between_consonants	t
 ط	alone	t
-غل	alone	ɣ l
-ولس	alone	w l s
-اغ	alone	ʔ ɑ ɣ
-وهن	alone	w h n
-کر	alone	k r
+هو	between_consonants	h o
+هو	alone	h o
+شو	between_consonants	ʃ o
+شو	alone	ʃ o
+ى	between_consonants	i :
+ى	alone	ʔ i :
+زا	between_consonants	z ɑ
 زا	alone	z ɑ
-ډا	alone	ɖ ɑ
+ټک	between_consonants	ʈ k
+ټک	alone	ʈ k
+ګو	between_consonants	ɡ o
+ګو	alone	ɡ o
+ق	between_consonants	q
+ق	alone	q
+لۍ	alone	l ə i
+ګه	between_consonants	ɡ h
+ګه	alone	ɡ a
+ڼه	between_consonants	ɳ h
+ڼه	alone	ɳ a
+مي	between_consonants	m i :
+مي	alone	m i :
+اڼ	between_consonants	ɑ ɳ
+اڼ	alone	ʔ ɑ ɳ
+نم	between_consonants	m m
+نم	alone	m m
+ونه	between_consonants	o n h
+ونه	alone	w a n a
+ونک	between_consonants	o ŋ k
 ونک	alone	w ŋ k
+اغ	between_consonants	ɑ ɣ
+اغ	alone	ʔ ɑ ɣ
+غل	alone	ɣ l
+اني	between_consonants	ɑ n i :
 اني	alone	ʔ ɑ n i :
+نيا	between_consonants	n i : ɑ
+نيا	alone	n i : ɑ
+ـ	between_consonants	ـ
+ـ	alone	ـ
+ډا	between_consonants	ɖ ɑ
+ډا	alone	ɖ ɑ
+يه	between_consonants	i : h
+يه	alone	ʔ i : a
+رول	alone	r o l
+کر	between_consonants	k r
+کر	alone	k r
+درو	between_consonants	d r o
+درو	alone	d r o
+زم	between_consonants	z m
 زم	alone	z m
-می	alone	m i :
-وست	alone	w s t
-ېږ	alone	ʔ e ʐ
-ېو	alone	ʔ e o
-ړۍ	alone	ɽ ə i
-شي	alone	ʃ i :
-ړل	alone	ɽ l
-لت	alone	l t
-وښ	alone	w x
-پن	alone	p n
-ښک	alone	x k
-الي	alone	ʔ ɑ l i :
-رت	alone	r t
-ها	alone	h ɑ
-کن	alone	k n
-وغ	alone	w ɣ
-ورو	alone	w r o
-ير	alone	ʔ i : r
-خت	alone	x t
-غون	alone	ɣ o n
-يس	alone	ʔ i : s
-هنه	alone	h n a
+ولس	between_consonants	o l s
+ولس	alone	w l s
+ای	between_consonants	a i
+ای	alone	ɑ i
+تر	between_consonants	t r
+تر	alone	t r
+وهن	between_consonants	o h n
+وهن	alone	w h n
+پس	between_consonants	p s
 پس	alone	p s
-کي	alone	k i :
-واک	alone	w ɑ k
-سه	alone	s a
+وغ	between_consonants	o ɣ
+وغ	alone	w ɣ
+ښک	between_consonants	x k
+ښک	alone	x k
+خي	between_consonants	x i :
 خي	alone	x i :
-جن	alone	d͡ʒ a n
+لت	alone	l t
+اخ	between_consonants	ɑ x
 اخ	alone	ʔ ɑ x
+ړل	alone	ɽ l
+ېو	between_consonants	e u
+ېو	alone	ʔ e o
+رت	between_consonants	r t
+رت	alone	r t
+می	between_consonants	m i :
+می	alone	m i :
+ها	between_consonants	h ɑ
+ها	alone	h ɑ
+سه	between_consonants	s h
+سه	alone	s a
+جن	between_consonants	d͡ʒ a n
+جن	alone	d͡ʒ a n
+شي	between_consonants	ʃ i :
+شي	alone	ʃ i :
+دي	between_consonants	d i :
 دي	alone	d i :
-ورل	alone	w r l
-لوب	alone	l o b
-ژو	alone	d͡ʒ o
-دی	alone	d i :
-وخ	alone	w x
-پار	alone	p ɑ r
-وول	alone	wː l
+يس	between_consonants	i : s
+يس	alone	ʔ i : s
+ړۍ	between_consonants	ɽ ə i
+ړۍ	alone	ɽ ə i
+خت	between_consonants	x t
+خت	alone	x t
+ير	between_consonants	i : r
+ير	alone	ʔ i : r
+پن	between_consonants	p n
+پن	alone	p n
+وښ	between_consonants	o x
+وښ	alone	w x
+غون	between_consonants	ɣ o n
+غون	alone	ɣ o n
+کي	between_consonants	k i :
+کي	alone	k i :
+واک	between_consonants	w ɑ k
+واک	alone	w ɑ k
+کن	between_consonants	k n
+کن	alone	k n
+وست	between_consonants	o s t
+وست	alone	w s t
+الي	between_consonants	ɑ l i :
+الي	alone	ʔ ɑ l i :
+ورو	between_consonants	o r u
+ورو	alone	w r o
+ېږ	between_consonants	e ʐ
+ېږ	alone	ʔ e ʐ
+هنه	between_consonants	h n h
+هنه	alone	h n a
+اري	between_consonants	ɑ r i :
+اري	alone	ʔ ɑ r i :
+وز	between_consonants	o z
+وز	alone	w z
+څن	between_consonants	s a n
+څن	alone	s a n
+چو	between_consonants	t͡ʃ o
 چو	alone	t͡ʃ o
 لک	alone	l k
-ډی	alone	ɖ i :
-نده	alone	n d a
-ډو	alone	ɖ o
-وز	alone	w z
+ورل	alone	w r l
+روغ	between_consonants	r o ɣ
+روغ	alone	r o ɣ
+از	between_consonants	ɑ z
+از	alone	ʔ ɑ z
+ع	between_consonants	ʔ
 ع	alone	ʔ
-جګ	alone	d͡ʒ ɡ
-اش	alone	ʔ ɑ ʃ
+اوړ	between_consonants	a w ɽ
 اوړ	alone	ɑ w ɽ
-يي	alone	ʔ i : i :
-اري	alone	ʔ ɑ r i :
+ونی	between_consonants	o n i :
+ونی	alone	w n i :
+مون	between_consonants	m o n
+مون	alone	m o n
+غر	between_consonants	ɣ r
+غر	alone	ɣ r
+ژب	between_consonants	d͡ʒ b
+ژب	alone	d͡ʒ b
+ډو	between_consonants	ɖ o
+ډو	alone	ɖ o
+شت	between_consonants	ʃ t
+شت	alone	ʃ t
+دی	between_consonants	d i :
+دی	alone	d i :
+نس	between_consonants	n s
 نس	alone	n s
+رځ	between_consonants	r z
+رځ	alone	r z
+غه	between_consonants	ɣ h
+غه	alone	ɣ a
+جګ	between_consonants	d͡ʒ ɡ u
+جګ	alone	d͡ʒ ɡ
+ژو	between_consonants	d͡ʒ o
+ژو	alone	d͡ʒ o
+وول	alone	wː l
+پار	between_consonants	p ɑ r
+پار	alone	p ɑ r
+ټه	between_consonants	ʈ h
 ټه	alone	ʈ a
+اڼه	between_consonants	ɑ ɳ h
+اڼه	alone	ʔ ɑ ɳ a
+يد	between_consonants	i : d
+يد	alone	ʔ i : d
+اه	between_consonants	ɑ h
+اه	alone	ʔ ɑ a
+لوب	alone	l o b
+اوس	between_consonants	a w s
+اوس	alone	ɑ w s
+وال	alone	w ɑ l
+اتل	alone	ʔ ɑ t l
+اش	between_consonants	ɑ ʃ
+اش	alone	ʔ ɑ ʃ
+يي	between_consonants	i : i :
+يي	alone	ʔ i : i :
+مال	alone	m ɑ l
+سي	between_consonants	s i :
+سي	alone	s i :
+خپ	between_consonants	x p
+خپ	alone	x p
+ډی	between_consonants	ɖ i :
+ډی	alone	ɖ i :
+نده	between_consonants	n d h
+نده	alone	n d a
+وخ	between_consonants	o x
+وخ	alone	w x
+لن	alone	l n
+کړ	between_consonants	k ɽ
+کړ	alone	k ɽ
+ګی	between_consonants	ɡ i :
+ګی	alone	ɡ i :
+سا	between_consonants	s ɑ
+سا	alone	s ɑ
 مېل	alone	m e l
 ځل	alone	z l
-اوس	alone	ɑ w s
-سي	alone	s i :
-کړ	alone	k ɽ
-غر	alone	ɣ r
-څن	alone	s a n
-روغ	alone	r o ɣ
-لن	alone	l n
-اڼه	alone	ʔ ɑ ɳ a
-مون	alone	m o n
-رځ	alone	r z
-غه	alone	ɣ a
-مال	alone	m ɑ l
-اه	alone	ʔ ɑ a
-اتل	alone	ʔ ɑ t l
-ژب	alone	d͡ʒ b
-شت	alone	ʃ t
-ونی	alone	w n i :
-وال	alone	w ɑ l
-سا	alone	s ɑ
-ګی	alone	ɡ i :
-يد	alone	ʔ i : d
-از	alone	ʔ ɑ z
-خپ	alone	x p
-وبه	alone	w b a
-لر	alone	l r
-ژون	alone	d͡ʒ o n
-رد	alone	r d
-اوو	alone	ɑ w o
-اې	alone	ʔ ɑ e
-په	alone	p a
-نۍ	alone	n ə i
-څک	alone	s k
-رېد	alone	r e d
-بند	alone	b n d
-اسې	alone	ʔ ɑ s e
-ړن	alone	ɽ n
+زی	between_consonants	z i :
 زی	alone	z i :
+رست	between_consonants	r s t
 رست	alone	r s t
-ړول	alone	ɽ o l
-وان	alone	w ɑ n
-يک	alone	ʔ i : k
-يی	alone	ʔ i : i :
-يون	alone	ʔ i : u n
-چا	alone	t͡ʃ ɑ
-یو	alone	j o
-ورې	alone	w r e
-اګ	alone	ʔ ɑ ɡ
-څر	alone	s r
-ږم	alone	ʐ m
-کې	alone	k e
-غور	alone	ɣ o r
-وره	alone	w r a
-اوب	alone	ɑ w b
-مړ	alone	m ɽ
-سک	alone	s k
-کال	alone	k ɑ l
-يګ	alone	ʔ i : ɡ
-ځن	alone	z n
-بخ	alone	b x
-خا	alone	x ɑ
-پان	alone	p ɑ n
-غپ	alone	ɣ p
-ستو	alone	s t o
-باد	alone	b ɑ d
-لل	alone	l l
-ډه	alone	ɖ a
-لب	alone	l b
-ېش	alone	ʔ e ʃ
-وبا	alone	w b ɑ
-اسم	alone	ʔ ɑ s m
-اند	alone	ʔ ɑ n d
-لېو	alone	l e o
-تور	alone	t o r
-نما	alone	m m ɑ
-څو	alone	s o
-رز	alone	r z
-ښو	alone	x o
-ځی	alone	z i :
-وون	alone	wː n
-کۍ	alone	k ə i
-ېب	alone	ʔ e b
-بدل	alone	b d l
-ولم	alone	w l m
-دون	alone	d o n
-نکی	alone	ŋ k i :
-نج	alone	n d͡ʒ
-خښ	alone	x x
-اښ	alone	ʔ ɑ x
-مرغ	alone	m r ɣ
-خې	alone	x e
-تاس	alone	t ɑ s
-پښ	alone	p a x
-دان	alone	d ɑ n
-لما	alone	l m ɑ
-کول	alone	k o l
-ښه	alone	x a
-پت	alone	p t
-ومب	alone	w m b
-غم	alone	ɣ m
+ین	between_consonants	i : n
 ین	alone	ʔ i : n
-اټ	alone	ʔ ɑ ʈ
-بڼ	alone	b ɳ
-پړ	alone	p ɽ
-ټوک	alone	ʈ o k
+ډه	between_consonants	ɖ h
+ډه	alone	ɖ a
+بخ	between_consonants	b x
+بخ	alone	b x
+خا	between_consonants	x ɑ
+خا	alone	x ɑ
+اښ	between_consonants	ɑ x
+اښ	alone	ʔ ɑ x
+نګر	between_consonants	ŋ ɡ r
 نګر	alone	ŋ ɡ r
-مېر	alone	m e r
-لګ	alone	l ɡ
-سل	alone	s l
-پخ	alone	p a x
-زد	alone	z d
-اره	alone	ʔ ɑ r a
-تاو	alone	t a w
-ځا	alone	z ɑ
-پېړ	alone	p e ɽ
-ېخ	alone	ʔ e x
-اسپ	alone	ʔ ɑ s p
-وړل	alone	w ɽ l
-ګن	alone	ɡ n
-ايل	alone	ʔ ɑ i : l
-جو	alone	d͡ʒ o
-ځم	alone	z m
-ګور	alone	ɡ o r
-درې	alone	d r e
-درم	alone	d r m
-رمل	alone	r m l
-لتو	alone	l t o
-ښار	alone	x ɑ r
-یر	alone	ʔ i : r
-پنځ	alone	p n z
-جګړ	alone	d͡ʒ ɡ ɽ
-ستر	alone	s t r
-رنګ	alone	r ŋ ɡ
-زو	alone	z o
-ځوا	alone	z w ɑ
-مري	alone	m r i :
-ړم	alone	ɽ m
-غوا	alone	ɣ w ɑ
-وړی	alone	w ɽ i :
-کار	alone	k ɑ r
-سټ	alone	s ʈ
-وګ	alone	w ɡ
-وټه	alone	w ʈ a
-کور	alone	k o r
-اچ	alone	ʔ ɑ t͡ʃ
-مس	alone	m s
-سی	alone	s i :
-زې	alone	z e
-وتل	alone	w t l
-غې	alone	ɣ e
-وار	alone	w ɑ r
-رخ	alone	r x
-خول	alone	x o l
-راو	alone	r a w
-موږ	alone	m u ʐ
-نګه	alone	ŋ ɡ a
-روس	alone	r o s
-وري	alone	w r i :
-زه	alone	z a
-ومر	alone	w m r
-کوا	alone	k w ɑ
-ادو	alone	ʔ ɑ d o
-بک	alone	b k
-کند	alone	k n d
-بېل	alone	b e l
-کړه	alone	k ɽ a
-لنډ	alone	l ɳ ɖ
-ونځ	alone	w n z
-ورځ	alone	w r z
-اپي	alone	ʔ ɑ p i :
-يځ	alone	ʔ i : z
-جا	alone	d͡ʒ ɑ
-ټا	alone	ʈ ɑ
-وما	alone	w m ɑ
-بار	alone	b ɑ r
-تې	alone	t e
-تېر	alone	t e r
-دول	alone	d o l
-شه	alone	ʃ a
-ږه	alone	ʐ a
-يز	alone	ʔ i : z
-وپ	alone	w p
-نډه	alone	ɳ ɖ a
-اغو	alone	ʔ ɑ ɣ o
-وېښ	alone	w e x
-ېښت	alone	ʔ e x t
-څنګ	alone	s a ŋ ɡ
-نګل	alone	ŋ ɡ u l
-مېش	alone	m e ʃ
-يول	alone	ʔ i : u l
-سر	alone	s r
-هل	alone	h l
-رزا	alone	r z ɑ
-ښوو	alone	x uː
-شر	alone	ʃ r
-ګډ	alone	ɡ ɖ
-ووړ	alone	wː ɽ
+رز	between_consonants	r z
+رز	alone	r z
+تور	between_consonants	t o r
+تور	alone	t o r
+لل	alone	l l
+غور	between_consonants	ɣ o r
+غور	alone	ɣ o r
+وره	between_consonants	o r h
+وره	alone	w r a
+بدل	alone	b d l
+لېو	alone	l e o
+غم	between_consonants	ɣ m
+غم	alone	ɣ m
+نۍ	between_consonants	n ə i
+نۍ	alone	n ə i
+ېش	between_consonants	e ʃ
+ېش	alone	ʔ e ʃ
+بڼ	between_consonants	b ɳ
+بڼ	alone	b ɳ
+ځن	between_consonants	z n
+ځن	alone	z n
+تاس	between_consonants	t ɑ s
+تاس	alone	t ɑ s
+ېب	between_consonants	e b
+ېب	alone	ʔ e b
+کۍ	between_consonants	k ə i
+کۍ	alone	k ə i
+ړن	between_consonants	ɽ n
+ړن	alone	ɽ n
+ژون	between_consonants	d͡ʒ o n
+ژون	alone	d͡ʒ o n
+ښو	between_consonants	x o
+ښو	alone	x o
+يک	between_consonants	i : k
+يک	alone	ʔ i : k
+ږم	between_consonants	ʐ m
+ږم	alone	ʐ m
+يون	between_consonants	i : u n
+يون	alone	ʔ i : u n
+مرغ	between_consonants	m r ɣ
+مرغ	alone	m r ɣ
+ځی	between_consonants	z i :
+ځی	alone	z i :
+خې	between_consonants	x e
+خې	alone	x e
+اوب	between_consonants	a w b
+اوب	alone	ɑ w b
+يګ	between_consonants	i : ɡ u
+يګ	alone	ʔ i : ɡ
+نما	between_consonants	m m ɑ
+نما	alone	m m ɑ
+بند	between_consonants	b n d
+بند	alone	b n d
+وبا	between_consonants	o b ɑ
+وبا	alone	w b ɑ
+کې	between_consonants	k e
+کې	alone	k e
+دون	between_consonants	d o n
+دون	alone	d o n
+په	between_consonants	p h
+په	alone	p a
+ورې	between_consonants	o r e
+ورې	alone	w r e
+رېد	between_consonants	r e d
+رېد	alone	r e d
+پړ	between_consonants	p ɽ
+پړ	alone	p ɽ
+خښ	between_consonants	x x
+خښ	alone	x x
+وان	between_consonants	w ɑ n
+وان	alone	w ɑ n
+لما	alone	l m ɑ
+سک	between_consonants	s k
+سک	alone	s k
+لر	alone	l r
+باد	between_consonants	b ɑ d
+باد	alone	b ɑ d
+ومب	between_consonants	o m b
+ومب	alone	w m b
+څر	between_consonants	s r
+څر	alone	s r
+اند	between_consonants	ɑ n d
+اند	alone	ʔ ɑ n d
+پښ	between_consonants	p a x
+پښ	alone	p a x
+رد	between_consonants	r d
+رد	alone	r d
+دان	between_consonants	d ɑ n
+دان	alone	d ɑ n
+نج	between_consonants	n d͡ʒ
+نج	alone	n d͡ʒ
+وبه	between_consonants	o b h
+وبه	alone	w b a
+کول	alone	k o l
+پت	between_consonants	p t
+پت	alone	p t
+کال	alone	k ɑ l
+غپ	between_consonants	ɣ p
+غپ	alone	ɣ p
+ښه	between_consonants	x h
+ښه	alone	x a
+څو	between_consonants	s o
+څو	alone	s o
+اې	between_consonants	ɑ e
+اې	alone	ʔ ɑ e
+چا	between_consonants	t͡ʃ ɑ
+چا	alone	t͡ʃ ɑ
+ولم	between_consonants	o l m
+ولم	alone	w l m
+یو	between_consonants	j o
+یو	alone	j o
+لب	alone	l b
+مړ	between_consonants	m ɽ
+مړ	alone	m ɽ
+پان	between_consonants	p ɑ n
+پان	alone	p ɑ n
+څک	between_consonants	s k
+څک	alone	s k
+ستو	between_consonants	s t o
+ستو	alone	s t o
+نکی	between_consonants	ŋ k i :
+نکی	alone	ŋ k i :
+اګ	between_consonants	ɑ ɡ u
+اګ	alone	ʔ ɑ ɡ
+اسم	between_consonants	ɑ s m
+اسم	alone	ʔ ɑ s m
+اسې	between_consonants	ɑ s e
+اسې	alone	ʔ ɑ s e
+ړول	alone	ɽ o l
+يی	between_consonants	i : i :
+يی	alone	ʔ i : i :
+ټوک	between_consonants	ʈ o k
+ټوک	alone	ʈ o k
+اوو	between_consonants	a w o
+اوو	alone	ɑ w o
+اټ	between_consonants	ɑ ʈ
+اټ	alone	ʔ ɑ ʈ
+وون	between_consonants	uː n
+وون	alone	wː n
 لغ	alone	l ɣ
+بلغ	between_consonants	b l ɣ
 بلغ	alone	b l ɣ
 لغا	alone	l ɣ ɑ
+غار	between_consonants	ɣ ɑ r
 غار	alone	ɣ ɑ r
-چې	alone	t͡ʃ e
-جې	alone	d͡ʒ e
-مه	alone	m a
-منځ	alone	m n z
-وېر	alone	w e r
-ېرو	alone	ʔ e r o
-ارس	alone	ʔ ɑ r s
-ېدو	alone	ʔ e d o
-ځې	alone	z e
-کس	alone	k s
-ښام	alone	x ɑ m
-پی	alone	p i :
-ذ	alone	ذ
-جي	alone	d͡ʒ i :
-پښت	alone	p a x t
-بغ	alone	b ɣ
-لور	alone	l o r
-زي	alone	z i :
-ښي	alone	x i :
-ځي	alone	z i :
-پسه	alone	p s a
-الب	alone	ʔ ɑ l b
-ګې	alone	ɡ e
-شپ	alone	ʃ p
-لار	alone	l ɑ r
-تود	alone	t o d
-ينګ	alone	ʔ i : ŋ ɡ
-وڼ	alone	w ɳ
-څار	alone	s ɑ r
-اړو	alone	ʔ ɑ ɽ o
-پول	alone	p o l
-څه	alone	s a
-وری	alone	w r i :
-پلو	alone	p l o
-لام	alone	l ɑ m
-امب	alone	ʔ ɑ m b
-ډل	alone	ɖ l
-نږ	alone	n ʐ
-ځغ	alone	z ɣ
-ران	alone	r ɑ n
-نځو	alone	n z o
-وکی	alone	w k i :
-ك	alone	k
-جنګ	alone	d͡ʒ ŋ ɡ
-فر	alone	f r
-انس	alone	ʔ ɑ n s
-انځ	alone	ʔ ɑ n z
-نځل	alone	n z l
-لړ	alone	l ɽ
-نګو	alone	ŋ ɡ o
-وړه	alone	w ɽ a
-کون	alone	k o n
-لپ	alone	l p
-زر	alone	z r
-روت	alone	r o t
-غت	alone	ɣ t
-وغت	alone	w ɣ t
-سور	alone	s o r
-ړس	alone	ɽ s
-وسې	alone	w s e
-سېد	alone	s e d
-غړ	alone	ɣ ɽ
-وڅ	alone	w s
-ړي	alone	ɽ i :
-تيا	alone	t i : ɑ
-رج	alone	r d͡ʒ
-سوا	alone	s w ɑ
-پک	alone	p k
-ينه	alone	ʔ i : n a
-پرو	alone	p r o
-وله	alone	w l a
-ګڼ	alone	ɡ ɳ
-تنه	alone	t n a
+یر	between_consonants	i : r
+یر	alone	ʔ i : r
+پلا	between_consonants	p l ɑ
 پلا	alone	p l ɑ
+نډه	between_consonants	ɳ ɖ h
+نډه	alone	ɳ ɖ a
+غت	between_consonants	ɣ t
+غت	alone	ɣ t
+وغت	between_consonants	o ɣ t
+وغت	alone	w ɣ t
+تيا	between_consonants	t i : ɑ
+تيا	alone	t i : ɑ
+لګ	alone	l ɡ
+لړ	alone	l ɽ
+ېخ	between_consonants	e x
+ېخ	alone	ʔ e x
+زر	between_consonants	z r
+زر	alone	z r
+سی	between_consonants	s i :
+سی	alone	s i :
+ص	between_consonants	s
 ص	alone	s
-رون	alone	r o n
+کون	between_consonants	k o n
+کون	alone	k o n
+رزا	between_consonants	r z ɑ
+رزا	alone	r z ɑ
+انه	between_consonants	ɑ n h
 انه	alone	ʔ ɑ n a
-ح	alone	a
-شوم	alone	ʃ o m
+زو	between_consonants	z o
+زو	alone	z o
+لتو	alone	l t o
+اپي	between_consonants	ɑ p i :
+اپي	alone	ʔ ɑ p i :
+ايل	alone	ʔ ɑ i : l
+جي	between_consonants	d͡ʒ i :
+جي	alone	d͡ʒ i :
+سټ	between_consonants	s ʈ
+سټ	alone	s ʈ
+ځم	between_consonants	z m
+ځم	alone	z m
+درې	between_consonants	d r e
+درې	alone	d r e
+نګو	between_consonants	ŋ ɡ o
+نګو	alone	ŋ ɡ o
+ګور	between_consonants	ɡ o r
+ګور	alone	ɡ o r
+راو	between_consonants	r a w
+راو	alone	r a w
+وړل	alone	w ɽ l
+ونځ	between_consonants	o n z
+ونځ	alone	w n z
+ړي	between_consonants	ɽ i :
+ړي	alone	ɽ i :
+لار	alone	l ɑ r
+وګ	between_consonants	o ɡ u
+وګ	alone	w ɡ
+موږ	between_consonants	m u ʐ
+موږ	alone	m u ʐ
+ګڼ	between_consonants	ɡ ɳ
+ګڼ	alone	ɡ ɳ
+ړس	between_consonants	ɽ s
+ړس	alone	ɽ s
+پک	between_consonants	p k
+پک	alone	p k
+لور	alone	l o r
+ووړ	between_consonants	uː ɽ
+ووړ	alone	wː ɽ
+رنګ	between_consonants	r ŋ ɡ u
+رنګ	alone	r ŋ ɡ
+کار	between_consonants	k ɑ r
+کار	alone	k ɑ r
+اره	between_consonants	ɑ r h
+اره	alone	ʔ ɑ r a
+جې	between_consonants	d͡ʒ e
+جې	alone	d͡ʒ e
+امب	between_consonants	ɑ m b
+امب	alone	ʔ ɑ m b
+جو	between_consonants	d͡ʒ o
+جو	alone	d͡ʒ o
+خول	alone	x o l
+وله	between_consonants	o l h
+وله	alone	w l a
+نګه	between_consonants	ŋ ɡ h
+نګه	alone	ŋ ɡ a
+مېش	between_consonants	m e ʃ
+مېش	alone	m e ʃ
+هل	alone	h l
+سوا	between_consonants	s w ɑ
+سوا	alone	s w ɑ
+وار	between_consonants	w ɑ r
+وار	alone	w ɑ r
+ورځ	between_consonants	o r z
+ورځ	alone	w r z
+ينه	between_consonants	i : n h
+ينه	alone	ʔ i : n a
+ډل	alone	ɖ l
+فر	between_consonants	f r
+فر	alone	f r
+ران	between_consonants	r ɑ n
+ران	alone	r ɑ n
+انس	between_consonants	ɑ n s
+انس	alone	ʔ ɑ n s
+ك	between_consonants	k
+ك	alone	k
+اچ	between_consonants	ɑ t͡ʃ
+اچ	alone	ʔ ɑ t͡ʃ
+جګړ	between_consonants	d͡ʒ ɡ ɽ
+جګړ	alone	d͡ʒ ɡ ɽ
+ښار	between_consonants	x ɑ r
+ښار	alone	x ɑ r
+څار	between_consonants	s ɑ r
+څار	alone	s ɑ r
+نګل	alone	ŋ ɡ u l
+جنګ	between_consonants	d͡ʒ ŋ ɡ u
+جنګ	alone	d͡ʒ ŋ ɡ
+څه	between_consonants	s h
+څه	alone	s a
+مه	between_consonants	m h
+مه	alone	m a
+زد	between_consonants	z d
+زد	alone	z d
+دول	alone	d o l
+جا	between_consonants	d͡ʒ ɑ
+جا	alone	d͡ʒ ɑ
+وسې	between_consonants	o s e
+وسې	alone	w s e
+سېد	between_consonants	s e d
+سېد	alone	s e d
+ېدو	between_consonants	e d o
+ېدو	alone	ʔ e d o
+پول	alone	p o l
+سور	between_consonants	s o r
+سور	alone	s o r
+وری	between_consonants	o r i :
+وری	alone	w r i :
+لام	alone	l ɑ m
+کوا	between_consonants	k w ɑ
+کوا	alone	k w ɑ
+اغو	between_consonants	ɑ ɣ o
+اغو	alone	ʔ ɑ ɣ o
+غوا	between_consonants	ɣ w ɑ
+غوا	alone	ɣ w ɑ
+پېړ	between_consonants	p e ɽ
+پېړ	alone	p e ɽ
+ادو	between_consonants	ɑ d o
+ادو	alone	ʔ ɑ d o
+بېل	alone	b e l
+درم	between_consonants	d r m
+درم	alone	d r m
+رمل	alone	r m l
+کور	between_consonants	k o r
+کور	alone	k o r
+پنځ	between_consonants	p n z
+پنځ	alone	p n z
+نځو	between_consonants	n z o
+نځو	alone	n z o
+تاو	between_consonants	t a w
+تاو	alone	t a w
+وټه	between_consonants	o ʈ h
+وټه	alone	w ʈ a
+ارس	between_consonants	ɑ r s
+ارس	alone	ʔ ɑ r s
+وما	between_consonants	o m ɑ
+وما	alone	w m ɑ
+ګې	between_consonants	ɡ e
+ګې	alone	ɡ e
+ږه	between_consonants	ʐ h
+ږه	alone	ʐ a
+ګن	between_consonants	ɡ n
+ګن	alone	ɡ n
+زي	between_consonants	z i :
+زي	alone	z i :
+وېښ	between_consonants	w e x
+وېښ	alone	w e x
+ېښت	between_consonants	e x t
+ېښت	alone	ʔ e x t
+پښت	between_consonants	p a x t
+پښت	alone	p a x t
+ځغ	between_consonants	z ɣ
+ځغ	alone	z ɣ
+وکی	between_consonants	o k i :
+وکی	alone	w k i :
+ښي	between_consonants	x i :
+ښي	alone	x i :
+روس	between_consonants	r o s
+روس	alone	r o s
+يول	alone	ʔ i : u l
+يز	between_consonants	i : z
+يز	alone	ʔ i : z
+شه	between_consonants	ʃ h
+شه	alone	ʃ a
+وېر	between_consonants	w e r
+وېر	alone	w e r
+ېرو	between_consonants	e r o
+ېرو	alone	ʔ e r o
+پی	between_consonants	p i :
+پی	alone	p i :
+ټا	between_consonants	ʈ ɑ
+ټا	alone	ʈ ɑ
+رون	between_consonants	r o n
+رون	alone	r o n
+يځ	between_consonants	i : z
+يځ	alone	ʔ i : z
+مس	between_consonants	m s
+مس	alone	m s
+کند	between_consonants	k n d
+کند	alone	k n d
+ذ	between_consonants	ذ
+ذ	alone	ذ
+ښام	between_consonants	x ɑ m
+ښام	alone	x ɑ m
+څنګ	between_consonants	s a ŋ ɡ u
+څنګ	alone	s a ŋ ɡ
+رج	between_consonants	r d͡ʒ
+رج	alone	r d͡ʒ
+ستر	between_consonants	s t r
+ستر	alone	s t r
+وتل	alone	w t l
+وڅ	between_consonants	o s
+وڅ	alone	w s
+بغ	between_consonants	b ɣ
+بغ	alone	b ɣ
+بک	between_consonants	b k
+بک	alone	b k
+زې	between_consonants	z e
+زې	alone	z e
+کړه	between_consonants	k ɽ h
+کړه	alone	k ɽ a
+سل	alone	s l
+انځ	between_consonants	ɑ n z
+انځ	alone	ʔ ɑ n z
+الب	between_consonants	ɑ l b
+الب	alone	ʔ ɑ l b
+نږ	between_consonants	n ʐ
+نږ	alone	n ʐ
+منځ	between_consonants	m n z
+منځ	alone	m n z
+ځي	between_consonants	z i :
+ځي	alone	z i :
+تود	between_consonants	t o d
+تود	alone	t o d
+لنډ	alone	l ɳ ɖ
+زه	between_consonants	z h
+زه	alone	z a
+وپ	between_consonants	o p
+وپ	alone	w p
+اسپ	between_consonants	ɑ s p
+اسپ	alone	ʔ ɑ s p
+ځوا	between_consonants	z w ɑ
+ځوا	alone	z w ɑ
+تې	between_consonants	t e
+تې	alone	t e
+تېر	between_consonants	t e r
+تېر	alone	t e r
+روت	between_consonants	r o t
+روت	alone	r o t
+ينګ	between_consonants	i : ŋ ɡ u
+ينګ	alone	ʔ i : ŋ ɡ
+وڼ	between_consonants	u ɳ
+وڼ	alone	w ɳ
+غې	between_consonants	ɣ e
+غې	alone	ɣ e
+ومر	between_consonants	o m r
+ومر	alone	w m r
+پرو	between_consonants	p r o
+پرو	alone	p r o
+وړه	between_consonants	o ɽ h
+وړه	alone	w ɽ a
+سر	between_consonants	s r
+سر	alone	s r
+نځل	alone	n z l
+شپ	between_consonants	ʃ p
+شپ	alone	ʃ p
+پسه	between_consonants	p s h
+پسه	alone	p s a
+بار	between_consonants	b ɑ r
+بار	alone	b ɑ r
+پلو	between_consonants	p l o
+پلو	alone	p l o
+غړ	between_consonants	ɣ ɽ
+غړ	alone	ɣ ɽ
+وري	between_consonants	o r i :
+وري	alone	w r i :
+کس	between_consonants	k s
+کس	alone	k s
+وړی	between_consonants	o ɽ i :
+وړی	alone	w ɽ i :
+مري	between_consonants	m r i :
+مري	alone	m r i :
+ړم	between_consonants	ɽ m
+ړم	alone	ɽ m
+ګډ	between_consonants	ɡ ɖ
+ګډ	alone	ɡ ɖ
+مېر	between_consonants	m e r
+مېر	alone	m e r
+ځې	between_consonants	z e
+ځې	alone	z e
+تنه	between_consonants	t n h
+تنه	alone	t n a
+پخ	between_consonants	p a x
+پخ	alone	p a x
+لپ	alone	l p
+رخ	between_consonants	r x
+رخ	alone	r x
+چې	between_consonants	t͡ʃ e
+چې	alone	t͡ʃ e
+شر	between_consonants	ʃ r
+شر	alone	ʃ r
+ښوو	between_consonants	x uː
+ښوو	alone	x uː
+اړو	between_consonants	ɑ ɽ o
+اړو	alone	ʔ ɑ ɽ o
+ځا	between_consonants	z ɑ
+ځا	alone	z ɑ
+سخ	between_consonants	s x
+سخ	alone	s x
+خی	between_consonants	x i :
+خی	alone	x i :
+ونا	between_consonants	o n ɑ
+ونا	alone	w n ɑ
+بهې	between_consonants	b h e
+بهې	alone	b h e
+هېد	between_consonants	h e d
+هېد	alone	h e d
+لال	alone	l ɑ l
+اله	between_consonants	ɑ l h
+اله	alone	ʔ ɑ l a
+بخا	between_consonants	b x ɑ
+بخا	alone	b x ɑ
+ارا	between_consonants	ɑ r ɑ
+ارا	alone	ʔ ɑ r ɑ
+ملګ	between_consonants	m l ɡ u
 ملګ	alone	m l ɡ
 لګر	alone	l ɡ r
-ګرې	alone	ɡ r e
-ېلۍ	alone	ʔ e l ə i
-خل	alone	x l
-ندی	alone	n d i :
-لوس	alone	l o s
-دړ	alone	d ɽ
-ړد	alone	ɽ d
-وين	alone	w i : n
-ږل	alone	ʐ l
-لوړ	alone	l o ɽ
-وى	alone	w i :
-واد	alone	w ɑ d
-ڼۍ	alone	ɳ ə i
-ماڼ	alone	m ɑ ɳ
-دپ	alone	d p
-ورم	alone	w r m
-ګرد	alone	ɡ r d
-ېړۍ	alone	ʔ e ɽ ə i
-شين	alone	ʃ i : n
-سن	alone	s a n
-برا	alone	b r ɑ
-ـت	alone	ـ t
-نۀ	alone	n ə
-انۀ	alone	ʔ ɑ n ə
-اډ	alone	ʔ ɑ ɖ
-ګاډ	alone	ɡ ɑ ɖ
-اډی	alone	ʔ ɑ ɖ i :
-ګند	alone	ɡ n d
+ګری	between_consonants	ɡ r i :
 ګری	alone	ɡ r i :
-څکه	alone	s k a
-جوړ	alone	d͡ʒ o ɽ
+آب	between_consonants	ɑ b
+آب	alone	ʔ ɑ b
+جل	alone	d͡ʒ l
+شوم	between_consonants	ʃ o m
+شوم	alone	ʃ o m
+ومل	alone	w m l
+ونګ	between_consonants	o ŋ ɡ u
+ونګ	alone	w ŋ ɡ
+ارز	between_consonants	ɑ r z
+ارز	alone	ʔ ɑ r z
+زان	between_consonants	z ɑ n
+زان	alone	z ɑ n
+باز	between_consonants	b ɑ z
+باز	alone	b ɑ z
+ډن	between_consonants	ɖ n
+ډن	alone	ɖ n
+پين	between_consonants	p i : n
+پين	alone	p i : n
+نۀ	between_consonants	n ə
+نۀ	alone	n ə
+انۀ	between_consonants	ɑ n ə
+انۀ	alone	ʔ ɑ n ə
+يټ	between_consonants	i : ʈ
+يټ	alone	ʔ i : ʈ
+خل	alone	x l
+ح	between_consonants	h
+ح	alone	a
+مک	between_consonants	m k
 مک	alone	m k
+ځمک	between_consonants	z m k
 ځمک	alone	z m k
-توت	alone	t o t
-ورګ	alone	w r ɡ
-رګا	alone	r ɡ ɑ
-څې	alone	s e
-وډ	alone	w ɖ
-ډۍ	alone	ɖ ə i
-ځه	alone	z a
-دن	alone	d n
-ګړو	alone	ɡ ɽ o
-خوا	alone	x w ɑ
-برګ	alone	b r ɡ
-امر	alone	ʔ ɑ m r
-ريک	alone	r i : k
-يکا	alone	ʔ i : k ɑ
-آر	alone	ʔ ɑ r
-ويي	alone	w i : i :
+واد	between_consonants	w ɑ d
+واد	alone	w ɑ d
+وړي	between_consonants	o ɽ i :
+وړي	alone	w ɽ i :
+اری	between_consonants	ɑ r i :
+اری	alone	ʔ ɑ r i :
+پرت	between_consonants	p r t
+پرت	alone	p r t
+رتو	between_consonants	r t o
+رتو	alone	r t o
+لول	alone	l o l
+رڅ	between_consonants	r s
+رڅ	alone	r s
+ژبا	between_consonants	d͡ʒ b ɑ
+ژبا	alone	d͡ʒ b ɑ
+باړ	between_consonants	b ɑ ɽ
+باړ	alone	b ɑ ɽ
+اړل	alone	ʔ ɑ ɽ l
+ډول	alone	ɖ o l
+ولي	between_consonants	o l i :
+ولي	alone	w l i :
+بړ	between_consonants	b ɽ
+بړ	alone	b ɽ
+ړک	between_consonants	ɽ k
+ړک	alone	ɽ k
+وړک	between_consonants	o ɽ k
+وړک	alone	w ɽ k
+ښکا	between_consonants	x k ɑ
 ښکا	alone	x k ɑ
-زړ	alone	z ɽ
-زړه	alone	z ɽ a
-دود	alone	d o d
-ټر	alone	ʈ r
+ېلۍ	between_consonants	e l ə i
+ېلۍ	alone	ʔ e l ə i
+مبه	between_consonants	m b h
+مبه	alone	m b a
+جوړ	between_consonants	d͡ʒ o ɽ
+جوړ	alone	d͡ʒ o ɽ
+ېون	between_consonants	e u n
+ېون	alone	ʔ e u n
+غټ	between_consonants	ɣ ʈ
+غټ	alone	ɣ ʈ
+يش	between_consonants	i : ʃ
+يش	alone	ʔ i : ʃ
+کت	between_consonants	k t
+کت	alone	k t
+هي	between_consonants	h i :
+هي	alone	h i :
+يله	between_consonants	i : l h
+يله	alone	ʔ i : l a
+هار	between_consonants	h ɑ r
+هار	alone	h ɑ r
+وټک	between_consonants	o ʈ k
+وټک	alone	w ʈ k
+ځنګ	between_consonants	z ŋ ɡ u
+ځنګ	alone	z ŋ ɡ
+اف	between_consonants	ɑ f
+اف	alone	ʔ ɑ f

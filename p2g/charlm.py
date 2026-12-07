@@ -57,8 +57,10 @@ class CharLM:
 
 
 def is_word(text):
-    """Letters and combining marks only: Devanagari कि is a word (isalpha() says no)."""
-    return bool(text) and all(unicodedata.category(c)[0] in "LM" for c in text)
+    """Letters and combining marks only: Devanagari कि is a word (isalpha() says no);
+    also the Hebrew geresh (ג׳ = d͡ʒ in loans)."""
+    return bool(text) and all(unicodedata.category(c)[0] in "LM" or c == "\u05f3"
+                              for c in text)
 
 
 def word_list(code):

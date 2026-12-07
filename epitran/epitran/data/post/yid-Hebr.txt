@@ -1,0 +1,7 @@
+% YIVO Yiddish: silent alef (אי = ɪ), י between consonants is ɪ, final ע (and -ען) is ə
+::cons:: = b|v|ɡ|d|h|z|χ|t|j|k|l|m|n|s|p|f|ʁ|ʃ|ʒ|t͡s|t͡ʃ|d͡ʒ
+j -> ɪ / ʔ _ (::cons::|#)
+ʔ -> 0 / _
+j -> ɪ / (::cons::) _ (::cons::|#)
+ɛ -> ə / _ #
+ɛ -> ə / _ n #
