@@ -4,3 +4,9 @@ t -> tʰ / _ (?![ʰ͡])
 k -> kʰ / _ (?!ʰ)
 % syllabic l after a consonant is ㅡ + ㄹ (apple 애플, table 테이블)
 əl̴ -> l / (?<=[pbtdkɡfvszʰ]) _ #
+% w after a consonant other than k ɡ h is a syllable of its own (twitter 트위터)
+w -> ɯw / (tʰ|pʰ|[dbfvszʃθ]) _
+% final v ɡ carry ㅡ (give 기브, log 로그, blog 블로그)
+0 -> ɯ / [vɡ] _ #
+% centring diphthongs keep their ə as 어 (chair 체어, beer 비어, tour 투어)
+ɹ -> ʌ / [ɛɪʊ] _ (?![aeiouɪʊəɛɔæɑɒʌ])

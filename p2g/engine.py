@@ -7,6 +7,7 @@ Per target language, data lives in data/<code>/ (every file optional):
 """
 
 import csv
+import re
 import unicodedata
 from pathlib import Path
 
@@ -27,6 +28,7 @@ with open(DATA / "default/fallback.csv", encoding="utf-8") as _f:  # shared, ord
 SECONDARY = {"ʲ": "j", "ʷ": "w"}  # kʲ -> k + j, kʷ -> k + w
 FRONT = set("ieɪɛ")  # a split-off j is dropped before these (and before j)
 UNWRITTEN = str.maketrans("", "", "ˠˤ")  # secondary marks no target spells
+UNTIED = re.compile("([tdʈ])(?=[ʃʒszɕʑʂʐ])")  # tʃ dʒ ts tɕ ʈʂ written without a tie
 
 
 class Target:
@@ -52,6 +54,7 @@ class Target:
         """
         ipa = "".join(ipa.split())  # spaced phones (p a ɾ i): rules must see neighbours
         ipa = ipa.translate(UNWRITTEN)  # velarized ɾˠ, pharyngealized tˤ: plain
+        ipa = UNTIED.sub("\\1\u0361", _nfd(ipa))  # one affricate, as segments() reads
         if not keep_length:
             ipa = "".join(c for c in _nfd(ipa) if c not in LENGTH)
         if loan and self.pre:

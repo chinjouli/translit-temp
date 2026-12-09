@@ -84,6 +84,10 @@ def to_ipa(code, word, stress=True):
     English with `stress` also aspirates stressed-syllable stops (flite_ipa)."""
     if code in ENGLISH:
         return normalize(code, flite_ipa(word, stress))
+    if code.startswith("cmn-Latn"):  # tone marks: the map has no à (jiàng = jià+n+g)
+        word = unicodedata.normalize("NFC", "".join(
+            c for c in unicodedata.normalize("NFD", word)
+            if not unicodedata.combining(c) or c == "\u0308"))
     return normalize(code, _epitran(code).transliterate(word))
 
 

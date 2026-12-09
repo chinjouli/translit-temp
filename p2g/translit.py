@@ -95,7 +95,8 @@ def converter(target, src=None):
     """Callable IPA -> spelling for `target` (code or alias). With a `src`, English
     is that language's standard romanization (romanizer); an English source gets
     data/default/eng-source.txt (initial b d g, no nasalization), the Indic loanword
-    conventions (eng-to-indic.txt) and the target's data/<code>/from-eng.txt."""
+    conventions (eng-to-indic.txt) and the target's data/<code>/from-eng.txt; other
+    sources the target's data/<code>/from-<lang>.txt if it has one (kor: from-jpn)."""
     code = resolve(target)
     if code == "eng-Roman" and src:
         return romanizer(src)
@@ -118,6 +119,10 @@ def converter(target, src=None):
             out = conv(ipa)
             return unicodedata.normalize("NFC", post.apply(out)) if post else out
         return english
+    lang = resolve(src).split("-")[0] if src else None
+    if lang and (DATA / code / f"from-{lang}.txt").exists():  # from-jpn, from-cmn
+        rules, conv = _rules(DATA / code / f"from-{lang}.txt"), converter(code)
+        return lambda ipa: conv(rules.apply(unicodedata.normalize("NFD", ipa)))
     if code == "kor-Hang":
         from korean import to_hangul
         return to_hangul

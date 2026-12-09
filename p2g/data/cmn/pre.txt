@@ -68,8 +68,10 @@ tʰɹ -> ʈ͡ʂʰ / _ (?=[uʊ])
 % Word-initial uvular r (French) is heard as ㄏ: relaxant -> ㄏㄜ ㄌㄚ…; between vowels
 % it stays ㄌ (diriger -> ㄉㄧ ㄌㄧ…)
 [ʀʁ] -> x / # _
-% ʒ before e/ɛ cannot be ㄖ (no ㄖㄝ) and is heard as rounded ㄐ: [ʒe] -> ㄐㄩㄝ
-ʒ -> d͡ʒɥ / _ (?=[eɛ])
+% ʒ before e/ɛ cannot be ㄖ (no ㄖㄝ) and is heard as rounded ㄐ: [ʒe] -> ㄐㄩㄝ, and so is
+% d͡ʒ (j -> ㄐㄩㄟ); the lookbehind keeps the ʒ of d͡ʒ whole
+ʒ -> d͡ʒɥ / (?<!͡) _ (?=[eɛ])
+d͡ʒ -> d͡ʒɥ / _ (?=[eɛ])
 % r after a vowel with no vowel following is heard as ㄦ: car -> ㄎㄚ ㄦ, bonjour,
 % Russian цирк, Spanish por
 [ɹʀʁrɾ] -> ə˞ / ([aeiouɪʊəɛɔæɑɒʌɐɤɯɨøœy]) _ (?![ʲʷ]?[aeiouɪʊəɛɔæɑɒʌɐɤɯɨøœɜɚɝy])
@@ -85,6 +87,8 @@ d͡ʒ -> d͡ʒy / _ (?=[ɑɔoʌaəɒɐ])
 % rouge -> ㄏㄨ ㄖㄩ
 ʃ -> ʃy / _ #
 ʒ -> ʒy / _ #
+% a word-final t͡ʃ is released hard, heard as ㄑ (h -> ㄟ ㄑㄩ, watch); d͡ʒ stays ㄐ
+t͡ʃy -> t͡ʃʰy / _ #
 % Word-final weak ə in a longer word is lowered (≈ɐ) and heard as ㄚ: drama -> ㄓㄨㄚ
 % ㄇㄚ, sofa; one-syllable words keep ㄜ (the -> ㄌㄜ). G2P writes both as ə.
 ə -> a / ([aeiouɪʊəɛɔæɑɒʌɐɤɯɨøœɜɚɝy].*) _ #

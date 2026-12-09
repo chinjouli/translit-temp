@@ -1,0 +1,15 @@
+% Japanese into Hangul, 외래어 표기법 (일본어): epitran's initial ら = ɖ is ㄹ (라멘)
+ɖ -> ɾ / _
+% う is ㅜ (우동, 규동), but す ず つ keep ㅡ (스시, 가츠동)
+ɯ -> u / (?<![sz]) _
+% a voiceless stop is lenis at the word start, aspirated inside (가츠동, 야키토리, 벤토)
+k -> kʰ / . _ (?![ʰ͡])
+t -> tʰ / . _ (?![ʰ͡])
+p -> pʰ / . _ (?![ʰ͡])
+t͡ɕ -> t͡ɕʰ / . _ (?!ʰ)
+kʰ -> k / # _
+tʰ -> t / # _
+pʰ -> p / # _
+t͡ɕʰ -> t͡ɕ / # _
+% a final ん is ㅇ (우동, 오뎅)
+ɴ -> ŋ / _ #

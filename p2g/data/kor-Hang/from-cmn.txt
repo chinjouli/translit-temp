@@ -1,0 +1,12 @@
+% Mandarin into Hangul, 외래어 표기법 (중국어): uo is ㅝ (훠궈, 워), the apical vowel
+% ㅡ (하오츠), ao 아오, l a single ㄹ (마라탕), c z ㅊ ㅉ (샹차이)
+u̯ɔ -> wʌ / _
+z̩ -> ɯ / _
+ɻ̩ -> ɯ / _
+ä -> a / _
+au̯ -> ao / _
+l -> ɾ / _
+t͡sʰ -> t͡ɕʰ / _
+t͡s -> t͈͡ɕ / _
+% the glide after j q is not written (따자하오, 창), after x it is (샹차이)
+i̯ -> 0 / (t͡ɕʰ|t͡ɕ) _

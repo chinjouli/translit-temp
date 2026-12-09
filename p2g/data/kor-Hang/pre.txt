@@ -20,14 +20,15 @@
 0 -> ɯ / _ (?=[nml]̩)
 % Stops that will get an epenthetic vowel (before a consonant or word end) are
 % aspirated, as in Korean loanword spelling: 밀크, 캔트, 북 (aspirated codas stay ㄱ)
-::novowel:: = (?![aeiouyɪʊəɛɔæɑɒʌɐɤɯɨøœɜɚɝʰʲʷ͡ːˑ̯̩])
+::novowel:: = (?![aeiouyɪʊəɛɔæɑɒʌɐɤɯɨøœɜɚɝʰʲʷ͡ːˑ̯̩jw])
 p -> pʰ / _ ::novowel::
 t -> tʰ / _ ::novowel::
 k -> kʰ / _ ::novowel::
 % z ts dz take ㅡ, not the ㅣ of ʃ ʒ tʃ dʒ (jazz 재즈, news 뉴스; fish 피시)
 0 -> ɯ / (?:z|t͡s|d͡z) _ (?![aeiouyɪʊəɛɔæɑɒʌɐɤɯɨøœɜʰʲʷːˑ̯̩])
-% l after a consonant: ㅡ + ㄹㄹ (club 클럽, Berlin 베를린)
-0 -> ɯ / ::cons::ʰ? _ (?=l)
+% l after a non-nasal consonant: ㅡ + ㄹㄹ (club 클럽, Berlin 베를린); a nasal is a
+% coda (download 다운로드)
+0 -> ɯ / [pbtdkɡfvszʃʒθðxhɹrɾʁʀçɸʔ]ʰ? _ (?=l)
 % ʃ before a consonant is 슈 (Stimme 슈티메); consonant + j before e is 이에 (오리엔탈)
 0 -> u / ʃ _ (?=::cons::)
 j -> i / ::cons:: _ (?=[eɛ])
